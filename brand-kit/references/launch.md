@@ -27,7 +27,7 @@ The welcome scene is the one place where the name, the character and its world a
 - **One short line** under the name: what the product does, in plain words. No feature list.
 - **One way forward.** Tap anywhere, or one button, continues to the mascot story or straight to the product. Nothing to fill in.
 - **Motion, once.** The mascot can enter and react once, after launch, under about a second and a half. Respect reduced motion: show the still scene.
-- **Store art reuses it.** The welcome scene is also the first store screenshot and the feature graphic, so the name and the character meet there too.
+- **Store art borrows from it.** The feature graphic carries the welcome's mascot, name and line, set on the screenshots' canvas and light, as [store-listing.md](store-listing.md) describes. A feature graphic copied from the welcome scene went out with a store set that a user rejected as not premium.
 
 ## Checks
 

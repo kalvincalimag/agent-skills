@@ -106,6 +106,10 @@ After the user picks, produce the character bible: a construction guide with bas
 
 When the project's notes record an approved character, do not design a new one. Make each new pose or expression by editing the approved master image with a tool that accepts it as a reference, one pose per image. Attach the master to every edit, never an earlier edit, so changes do not pile up. Run the drift check in [references/review.md](references/review.md) on each result, and redo any pose that drifted. The user approves each new pose before it goes into the product. Record approved poses in the project's notes.
 
+## Marketing images
+
+Store screenshots, ads and landing heroes put the character beside a device, flat interface or a photo, where a rendered character can look pasted on. Read [references/marketing.md](references/marketing.md) before placing it there. Use only instances of the approved master art. When the user says the character clashes with a layout, test placements before proposing a restyle, because a restyle changes the brand.
+
 ## Working with other design skills
 
 When another design skill, such as `go-all-out-design`, needs a mascot, it hands off to this skill for the character and keeps ownership of where the mascot appears in the product and what job it does there. This skill's output replaces any mascot rules in the other skill.

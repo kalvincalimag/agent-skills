@@ -64,6 +64,18 @@ A clean pass on the draft lowered strong edges to about 7.5% and raised quiet ar
 
 Clean does not mean generic. Keep one signature identity element on each screen, such as the product's material as the hero surface, a mascot at a meaningful moment, or a crafted object. Remove the rest of the decoration. If removing everything decorative leaves a screen that could belong to any app, the signature element is missing. Restore one; do not restore all.
 
+## Premium is calm, not decorated
+
+After rejecting a first set of store images, a user asked for "premium, clean/sleek vibes". The set they approved read as premium through these qualities, which apply to screens and marketing images alike:
+
+- **Calm light.** One light direction, and soft shadows that all fall the same way.
+- **Quiet type.** One headline style in the interface typeface, short lines, and no badges or claims.
+- **Nothing cramped.** Generous margins, and room around every object inside its frame.
+- **One canvas.** The same canvas on every screen or image in a set.
+- **Photographic realism where photos appear.** A photo is sharp at full size and lit like the rest of the image, and no drawn or rendered character stands beside it.
+
+Premium came from removing and aligning, not from adding effects.
+
 ## Things to avoid
 
 - A tinted canvas, warm or cool, under white cards.

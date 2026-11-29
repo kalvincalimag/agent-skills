@@ -100,7 +100,7 @@ These hold for every direction, alongside the art direction.
 - **Scope.** Add no feature, screen, or control the approved requirements do not include, such as an AI chat bar, streaks, badges, or scores. Propose it separately and flag it as added scope.
 - **One imagery style.** Use one imagery style for content across the product, and one icon style for controls. Do not mix photographs with drawn characters or illustrations on the same screen, or put 3D pictures and line icons side by side in one row.
 - **Quiet numbers.** Show the one number that drives the user's next decision and move the rest into a detail view. On a resting screen, prefer one number to a chart. When a trend is the point, draw the chart as [references/charts.md](references/charts.md) describes. Every chart says what it measures and in what units. Avoid stacked or multi-ring gauges.
-- **Real content.** Use real day names and dates and everyday content for the audience and place, not aspirational stock imagery or slogans. Spell-check every visible string before taking review screenshots.
+- **Real content.** Use real day names and dates and everyday content for the audience and place, not aspirational stock imagery or slogans. Spell-check every visible string before taking review screenshots. Sample data never names a real competitor, brand or person. For sample links, use a host under the reserved `.example` domain.
 - **References inform, never copied.** Take principles from references. Never copy a reference's layout, assets, images, text, palette, or signature components. Before building from a reference's qualities, write down how each quality translates into the product's own world. For example, the reference's black tiles become a material from the product's metaphor, and its accent pill tags become the product's own kind of label. Build the translation, not the original. Before presenting, run the replica check in [references/adversarial-review.md](references/adversarial-review.md).
 - **Ask before spending.** Ask before using paid credits, a paid model, or a paid plan.
 
@@ -116,6 +116,7 @@ Put the direction on its own new page or file. Do not edit, move, or delete exis
 - **Prototype the motion.** Set every prototype transition's curve and duration from [references/aliveness.md](references/aliveness.md). Never leave the tool's default.
 - **Small batches.** Build at most three screens at a time. After each batch, screenshot the screens at their target size and fix clipping, overlap, contrast, and missing elements before continuing. If a build step fails partway, remove what it left behind before retrying.
 - **Review page, review material only.** Samples, explorations, prototype-only copies and scratch layers stay off the page the user reviews; move them to an archive page. Before moving a frame, repoint every prototype link into it to the matching review screen. Delete empty layers that scripts leave behind.
+- **Frames match the build.** Once the product is built, keep the review frames true to it, because store images and handoff reuse them. Use the app's exact strings. When a frame shows a feature the build removed, propose retiring it. After the user agrees, repoint every prototype link into it, delete it and its caption, update every count that included it, such as a section's screen count, and close the gap it leaves.
 - **Captions describe, annotations record.** A caption says what the screen shows. Change notes and build notes go in the frame's annotation, never in the caption.
 - **Look-alikes change together.** Screens that show the same thing in two states, such as a tab and its first-use version, change in the same pass. So do a component and any detached copies of it.
 - **Close gaps, leave overlays alone.** When hiding or resizing a node in a frame without auto layout, move the content below it to close the gap. Never move sheets, menus, scrims, toasts or floating bars while doing so.
@@ -125,8 +126,9 @@ Once the shared parts exist, building or restyling many screens is parallel work
 1. Build the shared parts, variables, and one or two pilot screens yourself, and screenshot them. The pilot is the pattern every worker copies.
 2. Split the remaining screens into groups that share no screens, such as by flow. Give each worker its screens, the pilot's node IDs, the rules from this skill and the project's taste notes, and the checks it must run: screenshots in every mode and a spacing measurement.
 3. Give each shared component and variable one owner. Workers edit only their own screens and assigned components, and report a needed change to a shared part instead of making it.
-4. Do independent work, such as notes and briefs, while the workers run.
-5. Integrate the results yourself. Sweep for consistency: the same element is built the same way on every screen, whichever worker built it. Then update the About and Identity boards and the captions.
+4. Make paid generation calls, such as AI images, yourself, where the user's approval is in the conversation, and give workers the result, such as its node ID. A worker's call can be refused because the approval is not in its context. [references/claude-code.md](references/claude-code.md) has the Claude Code detail.
+5. Do independent work, such as notes and briefs, while the workers run.
+6. Integrate the results yourself. Sweep for consistency: the same element is built the same way on every screen, whichever worker built it. Then update the About and Identity boards and the captions.
 
 Do not split a small correction or a single screen across workers. Without a parallel tool, work in the same order sequentially.
 

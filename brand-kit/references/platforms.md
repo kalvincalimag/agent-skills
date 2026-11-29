@@ -1,6 +1,6 @@
 # Platform rules for marks and launch screens
 
-These rules change with each OS release. Check the linked pages before a mark ships, and record the date you checked them in the project's notes.
+These rules change with each OS release. Check the linked pages before a mark or a store image ships, and record the date you checked them in the project's notes.
 
 ## iPhone and iPad
 
@@ -35,4 +35,11 @@ These rules change with each OS release. Check the linked pages before a mark sh
 ## Stores
 
 - The store listing shows the icon beside the app's name, so the name is learned there. The icon itself needs no text.
-- Store screenshots and feature graphics are where the wide lockup and the animated welcome belong.
+- Make the screenshots and the feature graphic as [store-listing.md](store-listing.md) describes. The feature graphic carries the mascot and the wordmark, and needs no mark, because the store shows the icon beside it.
+- **Google Play preview assets** ([Add preview assets](https://support.google.com/googleplay/android-developer/answer/9866151)):
+  - Phone screenshots: 9:16 or 16:9, each side 320 to 3,840 px, and the long side at most 2.3 times the short side. To be eligible for recommendation, upload at least four at 1080 px or more on the short side, such as 1080 × 1920. JPEG or 24-bit PNG with no alpha, up to 8 MB each.
+  - Feature graphic: 1024 × 500, JPEG or 24-bit PNG with no alpha, up to 15 MB. Keep the focal point toward the centre, and avoid a pure white, black or dark grey background. Google shows its cut-off zones only as a picture, so lay that picture over the graphic before upload.
+  - Store icon: 512 × 512, 32-bit PNG, up to 1 MB.
+  - Taglines take no more than 20% of the image.
+  - Highly recommended, not required: no people interacting with the device in screenshots, "for example, fingers tapping on the device", and no device imagery in the feature graphic. Breaking them "will not impact your store listing page", but "may result in changes to how your preview assets appear on Google Play or limit promotional opportunities".
+  - Google's store listing best practices say "Don't add images or text that indicate store performance or ranking".

@@ -1,6 +1,6 @@
 ---
 name: brand-kit
-description: Use when making or judging a product's first impression from its mascot or signature object - the logo and app icon, the launch screen, the first-open welcome scene, and the short onboarding story with the mascot's first greeting. Asks for the mascot's master art and the apps the user admires, then produces a square mark people recognise at 20 px, launch and welcome screens that meet Apple and Android rules, and a wordless mascot moment that leads into the real product without a tour. Covers colour choice against the market and rivals, making art from the master instead of drawing it in code, a size sheet and home-screen test, and labelled options for the user to pick. Not for designing the mascot character itself, which is `mascot-design`, or for the product's everyday screens.
+description: Use when making or judging a product's first impression from its mascot or signature object - the logo and app icon, the launch screen, the first-open welcome scene, the short onboarding story with the mascot's first greeting, and the app-store listing images (screenshots and feature graphic). Asks for the mascot's master art and the apps the user admires, then produces a square mark people recognise at 20 px, launch and welcome screens that meet Apple and Android rules, a wordless mascot moment that leads into the real product without a tour, and a premium store image set built from the real screens. Covers colour choice against the market and rivals, making art from the master instead of drawing it in code, a size sheet and home-screen test, the store's own asset rules, and labelled options for the user to pick. Not for designing the mascot character itself, which is `mascot-design`, or for the product's everyday screens.
 ---
 
 # Brand kit
@@ -13,6 +13,7 @@ Read the reference for each piece before making it:
 - [references/mark.md](references/mark.md): the logo, app icon and its colour.
 - [references/launch.md](references/launch.md): the launch screen and the first-open welcome scene.
 - [references/onboarding.md](references/onboarding.md): the mascot story and the first greeting.
+- [references/store-listing.md](references/store-listing.md): the store screenshots and feature graphic, the first impression before install.
 - [references/platforms.md](references/platforms.md): Apple and Android rules, before anything ships.
 - [references/review.md](references/review.md): tests and presenting, before showing anything.
 
@@ -23,7 +24,7 @@ Before drawing, gather these. Check the project's notes first and ask only for w
 1. **The source.** The mascot's master image and its approved poses. With no mascot, offer `mascot-design` to make one, or use the product's single most specific object.
 2. **The name**, and whether the mascot shares it.
 3. **Colours and type** the product already uses, especially its accent.
-4. **Two or more apps the user admires,** with store screenshots of their icon, launch screen and onboarding. Ask what they like in each.
+4. **Two or more apps the user admires,** with store screenshots of their icon, launch screen, onboarding and store listing. Ask what they like in each.
 5. **Target markets and direct rivals,** for the colour and rival checks.
 6. **Platforms:** iPhone, Android, web.
 7. **Earlier decisions** that bind the work, such as "no tour", a fixed accent, or a rejected colour.
@@ -37,9 +38,10 @@ Before drawing, gather these. Check the project's notes first and ask only for w
 | Wordmark | The name in a chunky rounded display face, used only for the name | Welcome scene, store art, website |
 | Lockup | Mark beside the wordmark | Only where there is width |
 | Launch screen | The first screen's empty frame, no logo or text (the user chooses; see launch.md) | Every app start |
-| Welcome scene | The mascot in its world, the wordmark, one short line | First open only, and store art |
+| Welcome scene | The mascot in its world, the wordmark, one short line | First open only |
 | Mascot story | Two to four wordless beats | First open only, skippable |
 | Greeting | The mascot says hello once, by name | The first real screen |
+| Store listing images | Real screens with short captions, and a feature graphic with the mascot, the name and one line | The store page, before install |
 
 ## Order of work
 
@@ -48,6 +50,7 @@ Before drawing, gather these. Check the project's notes first and ask only for w
 3. **Welcome scene and wordmark** ([launch.md](references/launch.md)).
 4. **Mascot story** ([onboarding.md](references/onboarding.md)).
 5. **Greeting** on the first real screen ([onboarding.md](references/onboarding.md)).
+6. **Store listing images,** once the screens they show match the build ([store-listing.md](references/store-listing.md)).
 
 Show the user each piece and get a pick before building the next one on top of it.
 
@@ -81,4 +84,5 @@ Show the user each piece and get a pick before building the next one on top of i
 - The silhouette, wordmark and lockup are built from the mark, the launch screen is the one the user chose, and the platform rules are met.
 - The welcome scene and the story show the mascot in the product's own world, can be skipped, and end on the real product.
 - The mascot greets the user once, by name.
+- The store images are one family of real screens with short captions, meet the store's hard requirements, and break only the store advice the user chose to break.
 - A fresh reviewer tried to break each piece, and the user picked every one.
