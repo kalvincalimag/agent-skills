@@ -26,6 +26,7 @@ Reusable skills in the open [Agent Skills](https://agentskills.io) format. They 
 | `new-brain` | Create a local knowledge brain from brain-template, improving the template first |
 | `sync-skills` | Sync the skills folder with this repository, and check every skill |
 | `disk-cleanup` | Free disk space safely: measure first, keep live and unsaved work, list the user's choices |
+| `demo-recording` | Demo videos a viewer understands muted: numbered steps, a caption under every shot, honest labels |
 
 ## Install
 
