@@ -30,7 +30,7 @@ Every animation passes three questions, in order. Record the answers for the rev
 
    | Frequency | Decision |
    | --- | --- |
-   | 100+ times a day, such as tab switches and core navigation | Continuity only, as "Fluid navigation" below describes: nothing slides whole screens or delays content |
+   | 100+ times a day, such as tab switches and core navigation | Continuity only, as "Fluid navigation" below describes: nothing slides whole screens, and the first content shows within about 150 ms |
    | Keyboard shortcuts | No animation |
    | Tens of times a day, such as list rows and frequent toggles | Opacity or color only, 150 ms or less, or none |
    | Occasional, such as sheets, menus, dialogs, and toasts | Standard animation |
@@ -64,12 +64,12 @@ Keep interface animation under 300 ms unless a large surface needs more.
 
 ## Shape of the motion
 
-- **Press feedback.** Every pressable element scales to 0.95 to 0.98 while pressed.
+- **Press feedback.** Every pressable element scales to 0.95 to 0.98 while pressed. A floating glass control, such as a round main-action button, may instead swell slightly and brighten, as the platform's glass controls do.
 - **Nothing appears from nothing.** Start entrances at a scale of 0.9 to 0.97 with zero opacity, never at scale 0.
 - **Grow from the trigger.** Menus, popovers, and anchored sheets grow from the control that opened them. Centered dialogs stay centered.
 - **Leave the way it came.** A surface exits along the path it entered.
 - **Slow where the user decides, fast where the system responds.** A hold to confirm a destructive action fills over about 2 s, linear. Release snaps back in about 200 ms.
-- **Stagger groups lightly.** 30 to 80 ms between items, never blocking input. On lists the user opens many times a day, use the low end and stagger only the rows visible at first, so the last one lands within about 250 ms.
+- **Stagger groups lightly.** 30 to 80 ms between items, never blocking input. Stagger only what is visible at first. On a list the user opens many times a day, the first item lands within about 150 ms and the last within about 500 ms.
 - **Bridge crossfades.** When a crossfade shows two objects overlapping, add a slight blur, about 2 px, during the change so it reads as one object changing.
 - **Match the identity.** The motion's character follows the metaphor and voice. A playful direction can be bouncier, and a dense tool stays crisp. Expressive motion belongs to the screen's one surprise.
 
@@ -77,11 +77,14 @@ Keep interface animation under 300 ms unless a large surface needs more.
 
 Fluid, or liquid, motion means the interface reads as one continuous object that reshapes itself, rather than a series of separate screens swapped in. The first rule: containers persist, contents change. An element present before and after a change, such as the tab bar, a header capsule, a page title's position, or a signature band, stays in place and only its contents change. Nothing that persists leaves and re-enters.
 
-- **Tab switch.** The selected-tab indicator glides to the new tab and stretches slightly along the way, about 250 to 300 ms on a spring with no bounce. The new tab's content cross-fades in within 150 to 200 ms, with no slide. Elements shared by both tabs hold still. Short lists may rise a few points into place with a light stagger, capped so the last row lands within about 250 ms. Input is never blocked.
+- **Tab switch.** The selected-tab indicator glides to the new tab and stretches slightly along the way, about 250 to 300 ms on a spring with no bounce; the icons it passes over may swell a little, as if seen through a lens. The old tab's content leaves at once, within a frame or two, so two screens never show through each other. The new tab then assembles in reading order: the title within about 150 ms, then each section 50 to 80 ms after the one above it, each fading in as it rises a few points. A plain whole-screen cross-fade is correct but reads as lifeless; the reading-order build is what makes navigation feel alive. Elements shared by both tabs hold still, and input works throughout.
 - **Header actions that change per screen.** Keep the capsule that holds them, and morph the icons inside it: the old set blurs out while the new set blurs in, as "Bridge crossfades" describes.
 - **Push into detail.** The new screen enters from the trailing edge, and the old one moves back about a third of the width and dims slightly. The back gesture tracks the finger and can be abandoned midway.
-- **Sheets.** The sheet rises on the sheet curve, and the screen behind it dims and may shrink slightly, so the depth shows which layer is active.
+- **Sheets.** The sheet covers most of its travel in the first 200 ms, then settles softly with no bounce, about 450 ms in all. The screen behind dims in step with the sheet's travel and may shrink slightly, so the depth shows which layer is active.
 - **A main action that opens a menu.** The menu grows from the button, and the button's glyph turns into a close glyph, such as a plus rotating 45 degrees into an ×, so the same control closes it.
+- **Steps in a flow.** The progress bar fills, each step's content changes as a tab's does, and buttons that stay hold still while only their labels change, such as Not now becoming Previous.
+- **Land ready.** When a transition ends where the next act is typing, focus the field so the keyboard rises with the transition, not after it.
+- **Launch.** The launch screen dissolves into the first screen, already drawn behind it, over about 300 ms. Never cut from a splash to an empty frame.
 - **Content that arrives later.** A skeleton in the final layout holds the space, and the content replaces it in place without moving anything around it. This follows the 300 ms rule under "Reject these patterns".
 
 ## Scroll-driven motion
@@ -99,7 +102,7 @@ Animate only transform and opacity where possible, because they run on the compo
 
 ## Learn from a reference recording
 
-When the user shares a screen recording as a motion reference, study it frame by frame before designing any motion. Extract frames at 15 to 30 frames per second around each transition, for example with ffmpeg into contact sheets. For each transition, write down what persists, what enters and from where, what leaves and to where, the order of the moves, and the approximate duration counted in frames. Translate those moves into the product's own navigation; do not copy a reference's signature animation.
+When the user shares a screen recording as a motion reference, study it frame by frame before designing any motion. Extract frames at 15 to 30 frames per second around each transition, for example with ffmpeg into contact sheets. For each transition, write down what persists, what enters and from where, what leaves and to where, the order of the moves, and the approximate duration counted in frames. Count frames from the tap to the first visible change, and to the last element settling, rather than judging speed by eye. A phone's screen recording usually carries no interface sound and never carries haptics, so take those from the platform's conventions, not the recording. Translate those moves into the product's own navigation; do not copy a reference's signature animation.
 
 ## Gestures
 
