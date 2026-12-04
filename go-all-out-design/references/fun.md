@@ -38,7 +38,7 @@ Look at these moments first. For each one, apply one move from the table, or rec
 | Choosing between options | Make each option concrete. Show what it looks like or does, offer a friendly default, and show the result before the user confirms. |
 | First use and empty states | Invite one easy first action with the product's character or objects. Offer a sample to play with. |
 | Waiting | Show what is happening in the product's own world, with real steps and an honest end. |
-| Finishing something meaningful | A short, earned moment the first time, quieter after. The character reacts or the object completes. Never for trivial actions. |
+| Finishing something meaningful | A short, earned moment the first time, quieter after. Confirm in three channels on the same frame: the object moves, such as a check that pops past full size and settles; a haptic fires; and the character reacts, with a hop or its pose in the confirmation. The last item of a list is a finish, not another tick. Never for trivial actions. |
 | Repeated chores, such as checking items off | Make the repeated action satisfying and fast: a crisp check, a haptic, a strike-through, a count going down. No extra steps. |
 | Mistakes and warnings | Warm, blame-free wording and an obvious way out. A character may help, and never mocks. |
 | Personal progress | Show the user's own progress as an object that grows or fills, in plain words, not scores or rankings. |

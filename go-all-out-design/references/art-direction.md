@@ -42,6 +42,10 @@ When the user asks for a reference's canvas or neutral colors, take the exact va
 3. Sample across a card's edge as well, to learn how the reference separates surfaces: a border, a shadow, or tone alone.
 4. If the reference shows only one theme, derive the other from the same relationships and label it derived. Never present a derived value as sampled.
 
+### Measure a reference's type
+
+When the user says the text feels bigger or smaller than a reference, measure instead of guessing. Put the reference screenshot and the product's matching screen side by side at the same scale, using each device's logical width rather than its pixels. Measure the page title, a row title, and secondary text in both, convert to points, and set the type tokens from the measurements. Change the shared type scale and the tests that pin it together.
+
 The canvas is flat by default. Add a subtle monochrome grain only when the metaphor needs a physical surface.
 
 - **Accent:** one restrained warm family, such as orange, amber, rust, or a warm red. Borrow other color only from meaningful illustrations, objects, or content.

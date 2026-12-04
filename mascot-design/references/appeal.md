@@ -47,6 +47,7 @@ These rules turn a concept into a character people remember. They describe what 
 
 - **Live in the layout.** The character interacts with the interface: it peeks from the edge of a card, flies across a section, breaks out of a phone frame, or watches the cursor. A short handwritten invitation beside it can invite a tap.
 - **Scenes with meaning.** Hero scenes place the character somewhere that matters to the audience.
+- **A band that speaks.** On everyday product screens, give the character a band of its own: it stands on the band's edge with its head breaking the top, its name above one line of real information, such as a summary, a count, or what comes next, and one or two actions. A character that only decorates empty states brings little; one that reports the user's own state earns its space. It reacts, with a small hop, when the information it reports changes, not when the user moves to another period or screen.
 - **One signature interaction.** Choose one interaction the character is known for, tie it to user input or real progress, and give it a reduced-motion version that swaps to the end pose.
 
 ## Voice
