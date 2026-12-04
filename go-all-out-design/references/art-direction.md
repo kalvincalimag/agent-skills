@@ -19,9 +19,9 @@ These rules define the skill's house style. The main skill sets their rank: they
 
 ## Visual tokens
 
-The neutral canvas below is the default. When the user asks for a different canvas, or the project's notes record one, use that instead. When the user asks for a platform's native feel, use that platform's system greys from [native-feel.md](native-feel.md). Save every token as a variable, as the main skill describes. Values are light / dark.
+The neutral canvas below is the default. When the user asks for a different canvas, gives a reference to take it from, or the project's notes record one, use that instead. When the user asks for a platform's native feel, use that platform's system greys from [native-feel.md](native-feel.md). Save every token as a variable, as the main skill describes. Values are light / dark.
 
-- `canvas/base` `#EDEDED` / `#161616`: page and screen background.
+- `canvas/base` `#FAFAFA` / `#161616`: page and screen background.
 - `canvas/raised` `#FFFFFF` / `#222222`: cards, sheets, and pills.
 - `canvas/well` `#F4F4F4` / `#1C1C1C`: recessed areas inside a raised card, such as chips and empty-state panels.
 - `canvas/sunken` `#E2E2E2` / `#2A2A2A`: recessed areas on the base, such as inactive tabs and segmented-control tracks.
@@ -29,13 +29,25 @@ The neutral canvas below is the default. When the user asks for a different canv
 - `canvas/faint` `#BFBFBF` / `#4A4A4A`: faint decoration, and the dashed outline of a drop target.
 - `canvas/edge` `#E0E0E0` / `#333333`: hairline dividers between rows. Cards and chips get no outline.
 - `text/strong` `#111111` / `#F2F2F2` for headings, `text/body` `#6B6B6B` / `#A3A3A3` for body copy, and a quieter gray for metadata.
-- Shadows: soft (y 4, blur 16, black 6%) and lifted (y 12, blur 32, black 12%).
+- Shadows: edge (y 1, blur 3, black 4%) for cards resting on the canvas, soft (y 4, blur 16, black 6%) for floating bars and toasts, and lifted (y 12, blur 32, black 12%) for sheets and menus.
+
+The light `canvas/base` and `canvas/raised` values, and the edge shadow, were sampled from a reference the user chose for its soft neutral foundation. The other values, and every dark value, are derived, not sampled: no dark reference was given. Replace them with sampled values when the user supplies one.
+
+### Sample a reference's neutrals
+
+When the user asks for a reference's canvas or neutral colors, take the exact values from the image instead of estimating by eye.
+
+1. Prefer a PNG or a lossless screenshot. A JPEG shifts flat colors by a level or two, so take the most common value in a flat region, not a single pixel.
+2. Sample flat areas only: the canvas between cards, the inside of a card, a selected-tab fill. Text colors cannot be read from anti-aliased glyphs in a compressed image; report them as estimates, or ask for the source.
+3. Sample across a card's edge as well, to learn how the reference separates surfaces: a border, a shadow, or tone alone.
+4. If the reference shows only one theme, derive the other from the same relationships and label it derived. Never present a derived value as sampled.
 
 The canvas is flat by default. Add a subtle monochrome grain only when the metaphor needs a physical surface.
 
 - **Accent:** one restrained warm family, such as orange, amber, rust, or a warm red. Borrow other color only from meaningful illustrations, objects, or content.
-- **Type:** a heavy rounded geometric display face, such as Nunito Black, for playful moments, and a neutral grotesk, such as Inter, at smaller sizes. Tighten the tracking of large headings slightly. Keep body lines to about 65 characters.
-- **Shapes:** pill controls, cards with roughly 24 to 32 px radii, and soft or no shadows.
+- **Type:** a neutral grotesk, such as Inter, for the interface, with weights and sizes kept soft as "Soft type" in [clean.md](clean.md) describes. A heavy rounded display face, such as Nunito Black, appears only in a rare playful moment, never in everyday screens. Tighten the tracking of large headings slightly. Keep body lines to about 65 characters.
+- **Shapes:** pill controls, cards with roughly 20 to 28 px radii, continuous (squircle) corners where the platform supports them, and the edge shadow or none.
+- **Icons:** rounded line glyphs for controls and soft duotone shapes for row icons, as "Soft icons" in [clean.md](clean.md) describes.
 - **Buttons:** one solid primary pill filled with the accent, or near-black when the accent fails text contrast. A secondary action is a white pill on the canvas or accent-colored text with at least 3:1 contrast, never a light grey pill on a light grey canvas.
 - **Lists:** label left, muted metadata right, and hairline dividers between rows, in inset groups with headers above them, as [native-feel.md](native-feel.md) describes.
 
@@ -43,8 +55,8 @@ The canvas is flat by default. Add a subtle monochrome grain only when the metap
 
 A calm, neutral screen can be polished and still look white and redundant: every card the same white or the same pale tint, with the accent only on links. These qualities carry identity without adding noise. Use them together, within the restraint rules above.
 
-- **Canvas contrast.** Keep the base visibly darker than the raised cards, such as `#EDEDED` under `#FFFFFF`. A near-white base makes every surface read as one white sheet.
-- **Own palette, borrowed qualities.** If the canvas, contrast tile, and accent together match a reference's, the product reads as a replica. Change at least the contrast tile to a color from the product's own world, such as a leaf, a material, or a place, and borrow a second illustration color from the subject.
+- **Edges without a dark canvas.** On the near-white base, cards stay distinct through their corners and the edge shadow. If the screen still reads as one white sheet, the fix is the identity elements below, such as a contrast tile or an accent mass, not a darker grey canvas.
+- **Own palette, borrowed qualities.** Neutrals may match a reference's exactly; they carry no identity. The accent and the contrast tile may not. If they match a reference's, the product reads as a replica. Change at least the contrast tile to a color from the product's own world, such as a leaf, a material, or a place, and borrow a second illustration color from the subject.
 - **Contrast tiles.** Dark tiles in the product's own deep color, with near-black only as a last resort. Each has a short title, a one-line state, and one large object from the product's world. Give the tile a faint material cue from the metaphor, such as leaf veins, wood grain, or paper fibre, so it reads as a surface rather than a slab. Use one as the screen's single hero, or as one surface holding a list of choices, such as an add menu. Text carries the meaning and the object carries identity. Avoid grids of identical dark tiles, and do not copy a reference's tile signature, such as its tilt-and-crop of flat art. Keep settings and profile pages as rows, with at most one block that has a product-specific picture.
 - **One imagery style, inside tiles too.** A second, flat interface style doubles the system and tends to look like whichever reference it came from.
 - **Accent as mass.** Use the accent on few elements per screen, but give those elements mass: the primary button, the current-day or current-item marker, selected chips and segments, an active toggle, or a progress ring. Keep destructive actions out of the accent's job: a red text row with an icon and Undo, not a second full-width button.

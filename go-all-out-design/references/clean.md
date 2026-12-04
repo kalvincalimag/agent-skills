@@ -23,14 +23,14 @@ A clean pass on the draft lowered strong edges to about 7.5% and raised quiet ar
 
 ## Principles
 
-1. **Neutral canvas, surfaces by tone.** Use a near-white neutral canvas (very light grey with almost no tint) and white cards. Separate surfaces with a small tonal step, never with outlines or heavy shadows. A warm beige or sepia canvas beside white cards reads as old paper.
+1. **Neutral canvas, soft surfaces.** Use a near-white neutral canvas with no tint, such as `#FAFAFA`, and pure white cards. Separate them with generous rounded corners and a barely visible shadow, about 1 to 2 px of offset at 3 to 4% black, never with outlines or heavy shadows. Every card edge must still be visible at arm's length; if cards merge into one white sheet, strengthen the shadow slightly rather than darkening the canvas or adding a border. A warm beige or sepia canvas beside white cards reads as old paper.
 2. **One hero per screen.** One element is clearly the largest: a number, a route, the dish for tonight, the time. Everything else is small and light. Large type can be a lighter weight. Do not fix weak hierarchy by making every heading bolder.
 3. **One accent for action and state.** One accent colour marks the primary action and the current state. The identity colour may appear as one signature surface on a screen, such as the product's own material. It never appears as several competing colour blocks.
 4. **Pictures where the content is the subject.** Use pictures in a hero, a picker, a gallery, an empty state or a finishing moment. Leave them off list rows, section labels and buttons, where text and a quiet control are faster to scan.
 5. **No outlines by default.** Cards, chips and pills use fills, not borders. Keep strokes only for controls that need them, such as checkboxes, inputs and selected states. Use dashed borders only for drop targets. Use shadows only for floating layers, such as a tab bar, a sheet or a toast.
 6. **One level of cards.** Cards sit directly on the canvas. Inside a card, group with spacing and hairline dividers, not with another card.
-7. **Few text styles.** Use four or five sizes per screen and two weights. Secondary text uses one grey.
-8. **Few shapes.** Use two or three corner radii (card, control, pill) and one icon style.
+7. **Few, soft text styles.** Use four or five sizes per screen and two or three weights. Secondary text uses one grey. See "Soft type" below.
+8. **Few shapes.** Use two or three corner radii (card, control, pill), and one icon style per role, as "Soft icons" below describes.
 9. **Quiet space is a feature.** At least 60% of a resting screen should be quiet.
 10. **Show the workflow, don't explain it.** People skim; they do not read sentences. On a resting screen use no sentences and at most one short line of 8 words or fewer, only where it prevents a mistake. Titles are 1–4 words, labels and buttons 1–3 words, and metadata is short tokens ("2 servings · 25 min", "12 items"). Let structure, position, pictures, numbers, checkmarks and a step guide carry the meaning. Delete instructions such as "Tap a dish to…" when the control already shows it. Sheets get a short title and options of 2–5 words; money, health and safety keep each price, date, limit and consequence, as one short line, not a paragraph.
 
@@ -45,6 +45,36 @@ A clean pass on the draft lowered strong edges to about 7.5% and raised quiet ar
 7. **Lists scroll under floating bars.** A long list continues under a floating tab bar and fades. Do not cut it mid-row inside a fixed box.
 8. **Text is never clipped.** After any type or size change, check descenders (g, y, p) and long words. A text box never clips its own text.
 
+## Soft type
+
+Soft type is slightly smaller and lighter than a platform's defaults, so the screen reads as calm rather than loud. Bold is a tool for hierarchy, not a default.
+
+1. **Regular is the base.** Body text, descriptions, and secondary lines are regular weight. Row and card titles are medium or semibold. Bold, or heavier, is kept for the page title and for one emphasized word in a line, such as a greeting in regular weight with only the person's name in bold.
+2. **One step smaller.** Set list titles and body text one step below the platform's default size, and secondary text one step below that. Never go below the platform's minimum for legible secondary text, and keep dynamic type working.
+3. **Grey, not thin.** Make secondary text quieter with one grey, not with a lighter weight. Thin weights blur at small sizes.
+4. **Labels above titles.** A small date or section label above a title is uppercase or small caps with a little tracking, in the secondary grey.
+5. **Review the whole app.** Change type in the shared text styles, then check every screen. A heavier style left on one screen reads as a mistake once the rest are soft.
+
+## Soft icons
+
+Icons should feel friendly, not aggressive: rounded, open, and consistent.
+
+1. **One style per role.** Control glyphs, in the tab bar, header, and buttons, are rounded line icons. Row and category icons, at the start of a list row, may be soft duotone shapes: the accent at full strength over a light tint of the same hue, with no outline. Never mix the two styles within one role.
+2. **One stroke.** Line icons share one stroke weight, about 1.5 to 1.75 px at 24 px, with round caps and joins and rounded corners. No sharp spikes or heavy fills on controls.
+3. **One size per role,** inside a fixed square box, so icons of different shapes have the same visual weight and their labels line up.
+4. **Tinted, not black.** Control glyphs take the accent or the text grey. Pure black at full weight is reserved for the one glyph that must dominate, such as a floating add button.
+5. **Header actions grouped.** Two or three header actions share one rounded capsule, instead of each sitting in its own circle.
+
+## Leading icons in settings and profile rows
+
+Rows in a settings, profile, or plan list each get a leading icon, so the list can be scanned by shape before reading.
+
+- Every row in the group gets one, or none does. A group that mixes rows with and without icons breaks its left edge.
+- The icons sit in a fixed-width column, centered vertically on the row's title, or on the title and subtitle together when there is a subtitle. All titles start at the same inset after the column.
+- Trailing controls, such as switches, values, and chevrons, share one right edge. Chevrons are small and light grey.
+- The icons follow "Soft icons" above, and each one names its row's subject, not a generic symbol.
+- A small row icon is not a picture. Pictures and stickers still stay off list rows.
+
 ## Words in the layout
 
 1. **Menu items are a verb and an object.** Give each a 2–5-word line underneath that tells it apart from its siblings, such as "Plan a meal · Pick a dish for a day" beside "New recipe · Write your own". Two options that a beginner could mistake for each other fail.
@@ -56,6 +86,7 @@ A clean pass on the draft lowered strong edges to about 7.5% and raised quiet ar
 ## Small parts, finished
 
 - **Light confirmations.** A toast after an action is a white surface with a soft shadow, a small success mark and the accent action, such as Undo. A dark slab adds a new colour block to the screen.
+- **A floating tab bar.** A rounded capsule above the content with a hairline highlight on its edge. The selected tab sits on a soft neutral pill behind its icon and label, with the icon in the accent. The pill glides between tabs, as "Fluid navigation" in [aliveness.md](aliveness.md) describes.
 - **A custom main action at system quality.** A custom floating button, such as a centred add button, is a raised white circle with layered soft shadows and a crisp glyph in the accent colour. Never a flat disc inside a ring.
 - **Provider marks.** "Continue with" sign-in buttons show each provider's official mark. Platform rules require it, and people look for the mark.
 - **A mark for AI.** An entry point to an AI feature carries a recognisable AI mark, such as a sparkle, and looks like a button, not bare text. A mascot never fronts it.

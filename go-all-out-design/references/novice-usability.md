@@ -16,11 +16,41 @@ Fail the check if the reviewer needs a spoken explanation, mistakes decoration f
 
 ## First use without help
 
-- **No tours or coach marks.** If a first screen needs a guided tour, arrows or a step guide to be understood, the screen fails. Fix the screen.
+- **No tour as a crutch.** If a first screen needs a guided tour, arrows or a step guide to be understood, the screen fails. Fix the screen. An optional walkthrough, below, shows a working screen in use; it never explains a broken one.
 - **Open the real product, already filled.** The first open lands on the same home screen and navigation a returning user has. It is filled with a clearly labelled sample, so the person sees what a finished result looks like. Offer Keep or Start empty, and change nothing real until Keep.
 - **Ask for an account when saving matters.** Unless the requirements need it earlier, ask the first time the person saves something worth keeping. Ask softly, with a way to decline, and never before they have seen value.
 
 Fail the first look if the reviewer can only explain the product after reading a tour or a guide.
+
+## Introduction and walkthrough
+
+These are two pieces with two jobs. The introduction makes the person feel that someone thought about them; it builds a connection and teaches nothing. The walkthrough teaches the main task; it carries no personality pitch. Never chain them into one long sequence.
+
+### The introduction
+
+Take the tone from small products made by one person or a small team, where the first minute feels like being welcomed by the maker rather than processed by a form.
+
+- **A short personal quiz,** two or three questions, each answered with one tap on a picture or a short option, each with a visible skip. Ask only what changes something the person will see straight away, such as the first screen's sample content, a default, or how the product addresses them. A question whose answer changes nothing is theatre; cut it. Show the effect: the first real screen reflects the answers.
+- **A note from the maker,** on one screen: two or three sentences in the maker's own voice on why they built it and what they care about, signed with their name and, when they agree, a small photo or the mascot beside them. It reads like a person, not marketing. No feature list, no claims.
+- **The mascot's story, when there is one,** follows the brand kit's rules for beats and the greeting.
+- **Short.** About 30 seconds, and the real product after one tap on Skip from any screen. Skip sits in the same corner on every screen.
+- **No pressure.** No sign-up, permission request, or paywall inside it.
+
+### The walkthrough
+
+- **Optional and offered, never forced.** After the introduction, the first real screen offers it once in a small dismissible prompt, such as "Show me around · 30 s". It also stays available from help or settings, so it can be replayed. It never starts by itself.
+- **One task, end to end.** It follows the main happy path from its first control to a finished result, on the real screens, such as "plan tonight's dinner, then see it on your list". It does not introduce features one by one, and it does not visit every tab.
+- **Highlight the real control.** Each step dims the screen except the control the step is about, with one short line beside it that says what happens, not what the control is called. The spotlight moves with the flow from screen to screen, so the person sees how they would get there.
+- **Tap anywhere to continue,** with a small hint, and a close or Skip control always visible in the same place. Skipping returns the person to exactly where they were. Five or six steps at most.
+- **Hands off real data.** It runs on sample content, or it shows what a tap would do without saving it. Nothing it does needs undoing.
+- **Accessible.** Each step is announced by screen readers in order, and focus moves to it. With reduced motion, the spotlight cuts between steps instead of travelling.
+
+### Checks
+
+- A fresh reviewer who skipped both still passes the first look and the main task.
+- The introduction teaches nothing, and every quiz answer visibly changes the first real screen.
+- The walkthrough shows one task from start to result, can be skipped from every step, returns the person to where they were, and leaves no real data behind.
+- The two pieces appear separately, and the walkthrough runs only when the person chooses it.
 
 ## Main task
 

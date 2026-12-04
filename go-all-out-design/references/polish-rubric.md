@@ -31,6 +31,7 @@ Score them in this order and fix failures before moving on.
 - The first screen makes the product's purpose and benefit clear.
 - The next action is obvious without instructions.
 - The product assumes no prior industry or technical knowledge.
+- An introduction or walkthrough, when present, passes the checks under "Introduction and walkthrough" in [novice-usability.md](novice-usability.md).
 
 ### 2. Ease of use
 
@@ -56,6 +57,7 @@ Score them in this order and fix failures before moving on.
 - Each screen has one clear purpose, and importance is clear through order, spacing, size, and contrast.
 - The user knows where they are and how to continue or go back.
 - Secondary controls do not compete with the main task.
+- Selecting a day, item, or filter shows its contents at once on the same screen.
 
 ### 6. Identity and recognition
 
@@ -79,6 +81,7 @@ Score them in this order and fix failures before moving on.
 
 - The interface is clean, consistent, and suits the audience.
 - Every animation passes the gate in [aliveness.md](aliveness.md) and uses its timing and easing.
+- Navigation follows "Fluid navigation" in [aliveness.md](aliveness.md): persistent elements hold still, content changes in place, and nothing blocks input.
 - Reduced-motion behavior is complete.
 - Spacing is measured, not eyeballed: no element sits outside its parent's padding, matching sides have matching padding, and no line ends with a single orphan word.
 - Toasts, custom floating buttons and sign-in buttons are finished to system quality, as "Small parts, finished" in [clean.md](clean.md) describes.
@@ -118,6 +121,7 @@ Score them in this order and fix failures before moving on.
 
 - Resting screens meet the targets in [clean.md](clean.md), or the record names the reason: strong edges 7% or less, quiet area 60% or more, pictures 4 or fewer, outlines 3 or fewer, text sizes 5 or fewer, one level of cards.
 - Each screen has one hero and one signature identity element, not several competing blocks.
+- Type follows "Soft type" and icons follow "Soft icons" in [clean.md](clean.md) on every screen, and settings rows have aligned leading icons.
 - A resting screen can be understood without reading a sentence: labels, numbers, pictures and structure carry the workflow.
 - No action is camouflaged against its background, and no picture is cropped by a mask, ring or card edge.
 - Every screen passes "Align and balance" in [clean.md](clean.md):

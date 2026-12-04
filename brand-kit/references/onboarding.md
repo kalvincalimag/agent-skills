@@ -2,6 +2,8 @@
 
 The first minute should make people like the character and land them in the real product. It should not teach them the product. If a screen needs a tour to be understood, fix the screen.
 
+The mascot story is one part of the personal introduction. A short personal quiz and a note from the maker may join it, and an optional walkthrough of the main task may be offered afterwards as a separate piece. The `go-all-out-design` skill's `references/novice-usability.md`, under "Introduction and walkthrough", sets the rules for those pieces and for keeping them apart. Read it from this skill's folder at `../go-all-out-design/references/novice-usability.md` when the work includes any of them.
+
 ## What to take from character-led apps
 
 - **A short wordless story.** The mascot acts out two to four beats on a quiet stage, a plain dark or light background with nothing else, before any feature appears. It shows personality without a single instruction.
@@ -11,7 +13,7 @@ The first minute should make people like the character and land them in the real
 
 ## What to skip
 
-- **Coach marks and tours.** Dimmed screens with a card per tab explain the interface instead of letting it speak. Leave them out when the product's rule is that good screens need no tour. If the user does want them, allow one card per main area at most, each dismissible, with no forced sequence.
+- **Teaching inside the story.** Dimmed screens with a card per tab explain the interface instead of letting it speak, and a story that stops to teach is no longer a story. When the user wants the product taught, build the separate optional walkthrough of one task, never a card per tab.
 - **A reference's story beats.** If an admired app's mascot wakes up, stretches and cheers, a mascot doing the same reads as its clone. Tell the product's own story, from its origin and subject.
 - **Sign-up, permissions or a paywall inside the story.** Ask for them later, at the moment they are needed.
 
@@ -21,7 +23,7 @@ The first minute should make people like the character and land them in the real
 2. Break it into two to four beats. Each beat is one approved pose and one change in the scene, readable in about a second without words.
 3. Use only the mascot's approved poses. If a beat needs a new pose, make it from the master the way the mascot's poses are made, and let the user approve it.
 4. End on the real product with real or sample content, not an empty screen. The last beat hands over to the first screen the user will actually use.
-5. Count the taps from opening the app to the real product. Keep it to four or fewer, and one with Skip.
+5. Count the taps from opening the app to the real product. Keep the story to four or fewer, and the whole introduction, with any quiz and maker's note, to about 30 seconds. Skip reaches the real product in one tap from any screen.
 
 ## Accessibility
 

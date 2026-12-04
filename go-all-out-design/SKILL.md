@@ -1,6 +1,6 @@
 ---
 name: go-all-out-design
-description: "Use only when the user explicitly invokes $go-all-out-design. Turn a product brief and existing design work into one deeply developed, intuitive, memorable design direction per invocation. Apply a concept-first, restrained, tactile house style with a neutral canvas, borrowed color, calm and clean resting screens, a native platform feel, purposeful motion, one crafted surprise per screen, and fun where it adds value, without making the product harder to use. Never select this skill implicitly."
+description: "Use only when the user explicitly invokes $go-all-out-design. Turn a product brief and existing design work into one deeply developed, intuitive, memorable design direction per invocation, or implement decided design feedback and references in a built product. Apply a concept-first, restrained, tactile house style with a neutral canvas, borrowed color, calm and clean resting screens, a native platform feel, purposeful motion, one crafted surprise per screen, and fun where it adds value, without making the product harder to use. Never select this skill implicitly."
 disable-model-invocation: true
 argument-hint: "[product, flow, screen, site, or app]"
 ---
@@ -33,7 +33,7 @@ For a full product task, work in this order. Do not force the full process onto 
 7. Verify with [references/polish-rubric.md](references/polish-rubric.md), then [references/adversarial-review.md](references/adversarial-review.md).
 8. Report, and stop for approval.
 
-To review a product that is already built, do not create a direction. Follow "Review an existing product" in [references/adversarial-review.md](references/adversarial-review.md), and stop for approval before changing anything.
+To review a product that is already built, do not create a direction. Follow "Review an existing product" in [references/adversarial-review.md](references/adversarial-review.md), and stop for approval before changing anything. To implement design feedback the user has already decided on in a built product, follow "Apply design feedback to a built product" below instead.
 
 Rules rank in this order when they conflict:
 
@@ -66,8 +66,10 @@ Before exploring the visual direction, design the shortest understandable path f
 - Keep essential controls visible. Gestures may be shortcuts, never the only path.
 - Use helpful defaults and support review, correction, undo, and retry.
 - Do not use onboarding text to explain an interface that should explain itself.
-- No tours, coach marks or step guides. If a screen needs one, fix the screen.
+- Never use a tour to rescue a confusing screen. If a screen needs one to be understood, fix the screen.
+- Selecting shows what was selected, in place. When the user picks a day, item, or filter, its contents appear at once in the most prominent slot of the same screen, without navigating away. A summary of the whole set moves below the picker rather than taking that slot.
 - First use opens the real product, with the navigation a returning user has, already filled with a clearly labelled sample to keep or clear.
+- A personal introduction and an optional walkthrough of the main task may come before or on that first screen. They are two separate pieces with different jobs; see "Introduction and walkthrough" in [references/novice-usability.md](references/novice-usability.md).
 - Ask for an account when saving first matters, with a way to decline, unless the requirements need it earlier. See "First use without help" in [references/novice-usability.md](references/novice-usability.md).
 
 The interface must make sense without designer annotations. Run the beginner check in [references/novice-usability.md](references/novice-usability.md) before choosing a visual direction, and fix the journey if it fails.
@@ -101,7 +103,8 @@ These hold for every direction, alongside the art direction.
 - **One imagery style.** Use one imagery style for content across the product, and one icon style for controls. Do not mix photographs with drawn characters or illustrations on the same screen, or put 3D pictures and line icons side by side in one row.
 - **Quiet numbers.** Show the one number that drives the user's next decision and move the rest into a detail view. On a resting screen, prefer one number to a chart. When a trend is the point, draw the chart as [references/charts.md](references/charts.md) describes. Every chart says what it measures and in what units. Avoid stacked or multi-ring gauges.
 - **Real content.** Use real day names and dates and everyday content for the audience and place, not aspirational stock imagery or slogans. Spell-check every visible string before taking review screenshots. Sample data never names a real competitor, brand or person. For sample links, use a host under the reserved `.example` domain.
-- **References inform, never copied.** Take principles from references. Never copy a reference's layout, assets, images, text, palette, or signature components. Before building from a reference's qualities, write down how each quality translates into the product's own world. For example, the reference's black tiles become a material from the product's metaphor, and its accent pill tags become the product's own kind of label. Build the translation, not the original. Before presenting, run the replica check in [references/adversarial-review.md](references/adversarial-review.md).
+- **References inform, never copied.** Take principles from references. Never copy a reference's layout, assets, images, text, accent or brand colors, or signature components. Before building from a reference's qualities, write down how each quality translates into the product's own world. For example, the reference's black tiles become a material from the product's metaphor, and its accent pill tags become the product's own kind of label. Build the translation, not the original. Before presenting, run the replica check in [references/adversarial-review.md](references/adversarial-review.md).
+- **Two things a reference may give exactly.** Neutral canvas, surface, and text greys carry no identity, so sample them from the reference rather than approximating, as "Sample a reference's neutrals" in [references/art-direction.md](references/art-direction.md) describes. And when the user points at a reference for one component's treatment, such as a card's corners or a settings row's leading icon, match that treatment's radius, spacing, weight, and alignment inside the product's own layout and content.
 - **Ask before spending.** Ask before using paid credits, a paid model, or a paid plan.
 
 ## Build in the design file
@@ -192,6 +195,19 @@ Ask each open decision on its own, so it can be answered without earlier context
 - give a concrete example of the situation;
 - list the options, with their tradeoffs;
 - recommend one.
+
+## Apply design feedback to a built product
+
+When the user hands over design feedback and references for a product that is already built, and asks for it to be implemented, treat the feedback as requirements, not as ideas to discuss. This skill supplies the design rules; `implement` governs the code and `verify` the proof.
+
+1. **Read before changing.** Inspect the affected screens, the shared components and tokens they use, and the flows between them. Study each reference and write down the specific qualities worth adopting, with measured values where they can be measured: sampled colors, radii, spacing, type weights, and the motion moves from a recording, as "Learn from a reference recording" in [references/aliveness.md](references/aliveness.md) describes.
+2. **Change shared parts, not screens one at a time.** A softer card, a lighter type scale, or a new icon treatment goes into the token or component every screen uses, so the change is consistent. A one-screen override is a defect unless the screen is the only user.
+3. **Judge the user's proposed placement.** When the user suggests a layout and asks for judgment, the outcome they describe is the requirement and the placement is a hypothesis. Test it against the screen's hierarchy and the main journey, then build the arrangement that serves the outcome best, and say why if it differs from theirs.
+4. **Keep what works.** Preserve existing behavior, data flows, and established patterns unless the feedback changes them. Add no dependency that the platform or the existing stack already covers.
+5. **Fill the gaps with judgment.** Where the feedback leaves a detail open, decide it under this skill's rules and record the decision, rather than asking about each one.
+6. **Prove it on the real thing.** Look at every affected screen in light and dark mode at the target size, run every new flow, including its skip and exit paths, and check reduced motion.
+
+Report what was implemented, each design decision with its reason, which reference qualities were adopted and which were deliberately left out, and anything left incomplete or unverified.
 
 ## Refine a direction
 

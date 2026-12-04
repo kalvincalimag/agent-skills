@@ -30,7 +30,8 @@ Every animation passes three questions, in order. Record the answers for the rev
 
    | Frequency | Decision |
    | --- | --- |
-   | 100+ times a day, such as tab switches, core navigation, and keyboard shortcuts | No animation |
+   | 100+ times a day, such as tab switches and core navigation | Continuity only, as "Fluid navigation" below describes: nothing slides whole screens or delays content |
+   | Keyboard shortcuts | No animation |
    | Tens of times a day, such as list rows and frequent toggles | Opacity or color only, 150 ms or less, or none |
    | Occasional, such as sheets, menus, dialogs, and toasts | Standard animation |
    | Rare, such as first use, empty states, success, and completion | Delight allowed. The screen's one surprise lives here. |
@@ -68,9 +69,37 @@ Keep interface animation under 300 ms unless a large surface needs more.
 - **Grow from the trigger.** Menus, popovers, and anchored sheets grow from the control that opened them. Centered dialogs stay centered.
 - **Leave the way it came.** A surface exits along the path it entered.
 - **Slow where the user decides, fast where the system responds.** A hold to confirm a destructive action fills over about 2 s, linear. Release snaps back in about 200 ms.
-- **Stagger groups lightly.** 30 to 80 ms between items, never blocking input. Skip it on lists the user opens many times a day.
+- **Stagger groups lightly.** 30 to 80 ms between items, never blocking input. On lists the user opens many times a day, use the low end and stagger only the rows visible at first, so the last one lands within about 250 ms.
 - **Bridge crossfades.** When a crossfade shows two objects overlapping, add a slight blur, about 2 px, during the change so it reads as one object changing.
 - **Match the identity.** The motion's character follows the metaphor and voice. A playful direction can be bouncier, and a dense tool stays crisp. Expressive motion belongs to the screen's one surprise.
+
+## Fluid navigation
+
+Fluid, or liquid, motion means the interface reads as one continuous object that reshapes itself, rather than a series of separate screens swapped in. The first rule: containers persist, contents change. An element present before and after a change, such as the tab bar, a header capsule, a page title's position, or a signature band, stays in place and only its contents change. Nothing that persists leaves and re-enters.
+
+- **Tab switch.** The selected-tab indicator glides to the new tab and stretches slightly along the way, about 250 to 300 ms on a spring with no bounce. The new tab's content cross-fades in within 150 to 200 ms, with no slide. Elements shared by both tabs hold still. Short lists may rise a few points into place with a light stagger, capped so the last row lands within about 250 ms. Input is never blocked.
+- **Header actions that change per screen.** Keep the capsule that holds them, and morph the icons inside it: the old set blurs out while the new set blurs in, as "Bridge crossfades" describes.
+- **Push into detail.** The new screen enters from the trailing edge, and the old one moves back about a third of the width and dims slightly. The back gesture tracks the finger and can be abandoned midway.
+- **Sheets.** The sheet rises on the sheet curve, and the screen behind it dims and may shrink slightly, so the depth shows which layer is active.
+- **A main action that opens a menu.** The menu grows from the button, and the button's glyph turns into a close glyph, such as a plus rotating 45 degrees into an ×, so the same control closes it.
+- **Content that arrives later.** A skeleton in the final layout holds the space, and the content replaces it in place without moving anything around it. This follows the 300 ms rule under "Reject these patterns".
+
+## Scroll-driven motion
+
+Tie a scroll effect to the scroll position itself, so it scrubs with the finger and reverses when the user scrolls back. Never start a timed animation when a threshold is crossed.
+
+- **Use it for continuity:** a large title that condenses into the navigation bar, a hero band that compresses as content scrolls over it, a header that gains its material or shadow only once content passes under it, or a progress indicator on a long page.
+- **Never hide content until it scrolls into view** on a product screen. People scroll to read, and waiting for text to fade in slows them. Reveal-on-scroll belongs to marketing pages, and even there it plays once and quickly.
+- **Parallax stays small,** a fraction of the scroll distance, and only on decorative layers, never on text.
+- In code, prefer the platform's scroll-linked animation, such as CSS scroll timelines on the web, over scroll event listeners. Reduced motion removes scroll-driven movement and keeps any state change, such as the header's shadow.
+
+## Performance
+
+Animate only transform and opacity where possible, because they run on the compositor and stay smooth on slow devices. Use blur on small elements and for short moments only; it is expensive on large surfaces. Never animate layout properties, such as width, height, or margins, on a frequent transition. Check every animation on the slowest supported device, or with CPU throttling.
+
+## Learn from a reference recording
+
+When the user shares a screen recording as a motion reference, study it frame by frame before designing any motion. Extract frames at 15 to 30 frames per second around each transition, for example with ffmpeg into contact sheets. For each transition, write down what persists, what enters and from where, what leaves and to where, the order of the moves, and the approximate duration counted in frames. Translate those moves into the product's own navigation; do not copy a reference's signature animation.
 
 ## Gestures
 
@@ -106,7 +135,8 @@ Check the direction with annotations hidden:
 
 - hidden gestures for essential actions
 - motion that delays navigation, data entry, saving, or recovery
-- animated tab switches, core navigation, or keyboard actions
+- tab switches or core navigation that slide whole screens, delay content, or block input; animated keyboard actions
+- persistent elements, such as the tab bar or a header, that fade out and back in on every navigation
 - decoration that moves without responding to the user, including endless loops on persistent elements
 - charts that redraw from zero, and numbers that count up, on every visit
 - spinners or skeleton shimmer for loads under 300 ms, which flash like a glitch
