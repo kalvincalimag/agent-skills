@@ -15,6 +15,7 @@ Rules for all three:
 - **Android shows its own splash.** On Android 12 and later the system always draws a splash first: the app icon, centred, on one colour. For options 1 and 2, set the splash background to the app's background colour and give it a transparent icon, then go straight to the first screen. Note this to the user: it departs from Google's default of showing the icon. See [platforms.md](platforms.md).
 - **No text.** Apple asks for none, and nothing on it is translated.
 - **Static, and fast.** An iPhone launch screen cannot animate. Any motion belongs to the app after it loads.
+- **Dissolve, never cut.** When the app's first frame is ready, the launch screen's look fades into it over about 300 ms, and the content then builds in reading order as on a tab switch ([aliveness.md in `go-all-out-design`](../../go-all-out-design/references/aliveness.md)). A cut from the launch screen to an empty or different frame reads as a glitch.
 - **No second splash on later opens.** A branded screen after the system splash is a duplicate that Google asks apps to remove, and returning users sit through it every time. After the launch screen, go straight to the product.
 - **The brand's moment is the welcome scene,** below, on the first open only.
 
