@@ -62,6 +62,15 @@ Do not accept a subagent's "complete", a review finding, stale memory, or a READ
 
 Say what changed, what was verified, what is committed or pushed or PR'd, what remains dirty, and what is inferred or unverified. For user-side checks, name exactly what only the user can verify.
 
+## 1.7 Judge readiness against the agreed finish line
+
+When you are asked whether something is ready (to ship, to go live, done), check it against the finish line the user agreed: a definition of done, a go-live list, an acceptance list. Report each item as done, with its evidence, or not done. Do not move the line.
+
+- Anything else you find goes under **After launch**, with its evidence. It is not a new condition for ready.
+- The exception is a finding that meets the blocker bar the user agreed. With no bar agreed, the bar is: as it stands, the thing would lose or misstate money, lose data, break a law or a licence, or expose a secret or personal data. Bring a finding that meets the bar to the user as a proposed change to the finish line, with its evidence. Add it only when they agree.
+- An item settled elsewhere, such as by a passing test in another environment that runs the same build, counts as done when the evidence still holds. Do not ask for the same proof again in each environment unless something that differs between them, such as a setting, could change the result.
+- With no agreed finish line, say so, and propose one short list before you review. An open-ended review without one finds something new every time, and "ready" never arrives.
+
 ---
 
 # Part 2 — Blast Radius
@@ -234,3 +243,4 @@ When you finish building a feature, briefly mention the user can ask for a verif
 | "The server started, so the page works" | Blank pages and hydration errors are visible only in the browser. |
 | "The page returned 200" | That is not QA. Exercise the workflow and read the console. |
 | "The subagent said it was complete" | A hypothesis until you check the cited files. |
+| "I found one more gap, so it is not ready yet" | Ready is judged against the agreed list. Below the blocker bar, it goes under After launch. |

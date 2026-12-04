@@ -153,6 +153,7 @@ When the work spans several phases, lanes, or agents, the plan also states its o
   - A user-facing result with no demo path, or a demo that runs on fakes the plan does not list.
   - A one-way decision with no alternative weighed, a plan that blocks a named extension, or a shortcut the plan does not list.
   - Text that changes nothing the implementer does.
+- **Hold the finish line.** When the user has agreed a definition of done, a go-live list or a scope, hand it to the reviewer, and judge the plan against it. The reviewer does not move it. A finding that adds work outside it is P2 and goes on an after-launch list, unless it meets the blocker bar in `verify` 1.7. A finding that meets the bar goes to the user as a proposed change to the finish line, with its evidence; it never joins the list silently.
 - Delegate only in trusted repositories. Preserve the full original contract on every retry; never chain only the preceding reviewer's text.
 - The parent agent owns test, build, and runtime gates and must verify reviewer claims directly.
 
@@ -187,6 +188,7 @@ Title / Summary / Key Changes / Demo Path / Test Plan / Long-term Notes / Assump
 | "I will note it in the instructions" | Second time writing it means it should be a check, not a sentence. |
 | "I will fix gaps during implementation" | That converts P1s into mid-execution rework and scope creep. |
 | "One more review round will fix it" (after 3) | Persistent blockers are user decisions, not yours. Escalate. |
+| "The reviewer found something new, so it is in scope" | The agreed finish line moves only by the user's decision. Below the blocker bar, it goes on the after-launch list. |
 | "The demo can wait until it is all built" | Then nothing runs until the end, and integration fails last. Plan the thin path first. |
 | "I know how this library works" | You know some version of it. Check the pinned version's documentation. |
 | "Every decision deserves the full process" | Only the costly-to-undo ones. Default the rest in one line. |
