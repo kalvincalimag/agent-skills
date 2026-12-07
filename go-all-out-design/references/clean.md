@@ -110,10 +110,10 @@ Premium came from removing and aligning, not from adding effects.
 ## Things to avoid
 
 - A tinted canvas, warm or cool, under white cards.
-- More than one saturated block on a screen, or a dark slab on every screen.
+- More than one saturated block on a screen, or a dark slab on every screen. A rare one-hue screen is the exception; see "Color with a job" in [art-direction.md](art-direction.md).
 - Tags, pills or chips in a third colour that exists only to decorate.
 - Outlined chips, outlined amount pills, and dashed "add" boxes.
-- A picture or sticker on every row; 3D pictures and line icons side by side in the same row.
+- A picture or sticker on every row, unless the rows are the product's own items, such as a list of recipes; 3D pictures and line icons side by side in the same row.
 - Several bold headlines competing on one screen.
 - Sentences that explain what the layout already shows, helper paragraphs under titles, and labels longer than the thing they label.
 - A card inside a card inside a card.

@@ -122,6 +122,7 @@ Score them in this order and fix failures before moving on.
 - Resting screens meet the targets in [clean.md](clean.md), or the record names the reason: strong edges 7% or less, quiet area 60% or more, pictures 4 or fewer, outlines 3 or fewer, text sizes 5 or fewer, one level of cards.
 - Each screen has one hero and one signature identity element, not several competing blocks.
 - Type follows "Soft type" and icons follow "Soft icons" in [clean.md](clean.md) on every screen, and settings rows have aligned leading icons.
+- Any full-screen color or item color follows "Color with a job" in [art-direction.md](art-direction.md): one hue on a rare screen, and an item's color only behind its picture and the same everywhere.
 - A resting screen can be understood without reading a sentence: labels, numbers, pictures and structure carry the workflow.
 - No action is camouflaged against its background, and no picture is cropped by a mask, ring or card edge.
 - Every screen passes "Align and balance" in [clean.md](clean.md):

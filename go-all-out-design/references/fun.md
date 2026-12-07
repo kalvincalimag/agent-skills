@@ -37,7 +37,7 @@ Look at these moments first. For each one, apply one move from the table, or rec
 | Entering numbers or personal details | Replace the blank field with direct manipulation of something meaningful: a dial, a stepper on a picture, a slider over a visual of the result, or a few named starting points the user can tune. Keep typing available. |
 | Choosing between options | Make each option concrete. Show what it looks like or does, offer a friendly default, and show the result before the user confirms. |
 | First use and empty states | Invite one easy first action with the product's character or objects. Offer a sample to play with. |
-| Waiting | Show what is happening in the product's own world, with real steps and an honest end. |
+| Waiting | Show what is happening in the product's own world, with real steps and an honest end. See "Waits and reveals" below. |
 | Finishing something meaningful | A short, earned moment the first time, quieter after. Confirm in three channels on the same frame: the object moves, such as a check that pops past full size and settles; a haptic fires; and the character reacts, with a hop or its pose in the confirmation. The last item of a list is a finish, not another tick. Never for trivial actions. |
 | Repeated chores, such as checking items off | Make the repeated action satisfying and fast: a crisp check, a haptic, a strike-through, a count going down. No extra steps. |
 | Mistakes and warnings | Warm, blame-free wording and an obvious way out. A character may help, and never mocks. |
@@ -51,7 +51,17 @@ Look at these moments first. For each one, apply one move from the table, or rec
 - **Live preview.** Every control changes something visible at once, before the user commits.
 - **Character reactions.** Give the mascot a job in the moment, as the main skill describes, and use only its approved poses.
 - **Voice.** One warm, specific line beats a paragraph. Be playful, but never less precise about what an action does.
+- **Buttons that answer.** On a question, the button says the answer in the user's words, such as "I have no allergies" or "Somewhere else", instead of "Skip question" or "None". When a choice changes what the button does, its label changes too.
 - **Sound and haptics.** Optional and subtle, tied to an action, and off when the system says so.
+
+## Waits and reveals
+
+When the product picks or makes something for the user, the wait and the result can both be fun, as long as both are honest.
+
+- **During a real wait, show the real candidates.** Let the items it is choosing from roll past in the places they will land. Stop the moment the work is done. Give the user a way to cancel.
+- **Never stretch a wait.** No minimum duration, and no step marked done before it is. If the work is instant, show no wait at all.
+- **Put the show in the reveal.** Each result moves into its own place, one after another, in well under a second. Its name can be read and its buttons work from the first frame, and it never shows another item's picture beside its name.
+- **Swapping one result replays only that one,** with no delay.
 
 ## Turn forms into pictures
 

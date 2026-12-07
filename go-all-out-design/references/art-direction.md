@@ -7,7 +7,7 @@ These rules define the skill's house style. The main skill sets their rank: they
 1. **Concept first.** Choose one concrete metaphor, such as an alarm clock or paper and physical objects. Make it structural. It must shape layout, components, illustration or objects, and motion. A concept that appears only in the name, headline, copy, or annotations does not count.
 2. **Restraint with one surprise.** Keep every screen or section calm: stable layout, clear state changes, and generous whitespace. Give it at most one crafted surprise, such as an expressive interaction, a crafted object, a mascot scene, or a delightful response. The surprise makes the concept memorable and never slows or competes with the task.
 3. **Thematic progress.** On long scrolling pages, such as a marketing site, replace or supplement the ordinary scrollbar with an on-theme indicator derived from the metaphor, such as a dial, ruler, or ticket edge. It must show real progress, stay unobtrusive, and have a reduced-motion treatment. In app screens, keep the platform's scroll indicator.
-4. **Neutral canvas, borrowed color.** Build on grayscale, with an untinted near-white canvas and white cards separated by tone, as [clean.md](clean.md) describes. Color enters through illustrations, objects, content, or one warm accent, never through a multicolor interface palette. Draw a small set of illustrations of the product's own subject matter, such as dishes for a meal planner or places for a travel app, in the product's one imagery style. Save them as components and let them carry most of the color.
+4. **Neutral canvas, borrowed color.** Build on grayscale, with an untinted near-white canvas and white cards separated by tone, as [clean.md](clean.md) describes. Color enters through illustrations, objects, content, or one warm accent, never through a multicolor interface palette. Draw a small set of illustrations of the product's own subject matter, such as dishes for a meal planner or places for a travel app, in the product's one imagery style. Save them as components and let them carry most of the color. "Color with a job" below gives the two places where color may fill more than an object.
 5. **Hierarchy through contrast.** Prefer weight, spacing, alignment, and tonal contrast over many sizes or colors. Give each screen one hero that is clearly the largest, and keep the rest small and light. Use the text tokens below.
 6. **Show, do not tell.** Demonstrate value with live interactions, realistic product tiles, object behavior, or mascot scenes. Replace walls of claims and feature bullets with evidence.
 7. **Tactile materiality.** Suggest a physical surface with restrained grain, torn or zigzag edges, tape stripes, cut-paper layers, or realistic objects against flat interface. Material cues serve the metaphor and never reduce readability.
@@ -70,6 +70,33 @@ A calm, neutral screen can be polished and still look white and redundant: every
 - **Objects bleed.** Let a large content object, such as a dish, a product, or a scene, bleed off a card's corner instead of sitting in a small centered thumbnail. Never let it cover text or controls.
 
 Identity check: with annotations hidden, every screen shows at least one of a contrast tile, an accent mass beyond a link, or an illustrated object large enough to read at arm's length. Every screen also stays within the one-surprise and one-focus rules. Fix any screen that fails either test before review.
+
+## Color with a job
+
+A neutral product can still feel colorful. It stays premium because the color is rare, or belongs to the content, and the interface around it stays grey.
+
+### Color moments
+
+A color moment is one full screen in one hue. Use it for a rare, light question or milestone, such as an introduction's question. Never use it for an everyday screen, or for money, health, safety, or errors.
+
+- **One hue, three steps.** A bright ground, a paler tint for the answers, and a near-black shade of the same hue for the text and the picked answer. No white, black, grey, or second accent on that screen. Text meets 4.5:1 on both the ground and the tint.
+- **The product's own hue.** Take it from the product's world, such as a fruit or a material, never from the reference.
+- **The same question is grey elsewhere.** When the question also lives in settings, it uses the neutral style there. The moment is special, not the question.
+- **Content is the decoration.** Put the product's own objects on the answers. Icons stay plain.
+- **Both modes.** Design the dark version too: usually the same hue, slightly dimmed. Check it against whatever is behind its opening button.
+
+[aliveness.md](aliveness.md) says how the color arrives, under "A color moment".
+
+### Each item keeps its color
+
+When a product has many items and some share a picture, give each item a soft color behind its picture, and keep it wherever the item appears: lists, pickers, the plan, and its own page.
+
+- Use about six soft tints named after things in the product's world. Save light and dark values as variables.
+- Pick the tint from the item's permanent ID with a fixed rule, not at random, by position, or by a hash that can change between versions. An edited copy keeps the color of the item it came from.
+- Keep the color behind the picture: a rounded tile in a row, or the picture's panel on the item's own page. Rows, cards, text, and controls stay neutral.
+- The color helps recognition and never carries meaning alone. The name is always there.
+- Put one component in charge of the picture and its tile, then replace every place that draws the picture another way.
+- Once tiles appear, check the alignment of every grid and row. A picture with a transparent background can hide an off-center layout that a tile shows.
 
 ## Interaction preferences
 
