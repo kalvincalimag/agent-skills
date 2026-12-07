@@ -6,7 +6,15 @@ Ways to record one window as one clip. Use whichever fits the machine and the ag
 
 Record at the frame rate of the final video (15 by default). Stop the recording with `q`, or give `-t <seconds>`.
 
-- **Windows.** `ffmpeg -f gdigrab -framerate 15 -i title="<exact window title>" clip.mkv` records one window by its title, even when another window has focus. Set a unique title first, so the match cannot pick a different window.
+- **Windows.** `ffmpeg -f gdigrab -framerate 15 -i title="<exact window title>" clip.mkv` records the part of the screen where that window is. Any window on top of it is recorded instead: another app, a dialog, a task switcher. Use it only when nobody else is using the computer. Set a unique title first, so the match cannot pick a different window.
+- **Windows, while someone uses the computer.** `scripts/wincap.cs` copies the window itself with `PrintWindow`, so it records the right picture while the window is covered or moved off-screen. It cannot record a minimized window. Build it with the compiler that ships with Windows, then pipe its frames into ffmpeg; it stops when a stop file appears or the window closes:
+
+  ```
+  C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe -nologo -O -r:System.Drawing.dll -out:wincap.exe wincap.cs
+  wincap.exe "<exact window title>" 15 C:\path\stop.txt | ffmpeg -f rawvideo -pix_fmt bgra -s <w>x<h> -r 15 -i - -c:v libx264 -pix_fmt yuv420p clip.mkv
+  ```
+
+  It prints the window's size first; pass that as `-s`. With a fourth argument, a `.png` path, it saves one frame and exits, which is a quick check before recording.
 - **macOS.** `ffmpeg -f avfoundation -list_devices true -i ""` lists the screens. `ffmpeg -f avfoundation -framerate 15 -i "<screen index>:none" clip.mkv` records one, and `-vf crop=w:h:x:y` cuts it to the window.
 - **Linux (X11).** `ffmpeg -f x11grab -framerate 15 -video_size <w>x<h> -i :0.0+<x>,<y> clip.mkv` records a rectangle of the screen.
 
@@ -18,6 +26,9 @@ Record to `.mkv`. An interrupted `.mkv` still plays; an interrupted `.mp4` often
 - Let a script inside the window type each comment and command, one character at a time with a short pause, then run it. The window needs no keyboard focus, and the typing pace is the same in every take.
 - Set every key and token in the environment before the recording starts. Check that no command prints them.
 - Clear the window before the first command.
+- On Windows, turn off QuickEdit in the console (clear `ENABLE_QUICK_EDIT_MODE` with `SetConsoleMode`). Otherwise one click in the window starts a selection, and all output stops until someone presses a key.
+- In Windows PowerShell 5.1, a pipe between two programs (`a | b`) holds all of `a`'s output until `a` exits, so nothing appears live. To show a program's output as it comes, let the second program start the first and read its output itself, or run the pipe in `cmd`.
+- A coding agent run without a person (such as `claude -p`) can start a server in the background and then wait for it before exiting, for up to ten minutes. Have the script that reads the agent's output stop the agent and everything it started once it reports its result, and say so on screen.
 
 ## A browser
 
