@@ -39,6 +39,9 @@ Record to `.mkv`. An interrupted `.mkv` still plays; an interrupted `.mp4` often
 - A page that draws with the graphics card, such as a game or a canvas, can come out wrong in a headless browser: blank frames, missing pictures, shader errors in the console. Record it in a real browser window. In Playwright that is `headless: false` with the installed browser as `channel`. Compare a dry-run screenshot with what a person sees before recording.
 - A video recorded by a test runner shows no cursor. Let the script draw a pointer and a click ring on the page, and move it before each click. Point at the edge of a control, so the pointer does not cover its label. Say in a caption that a script moves the pointer.
 - A test runner can misplace clicks inside a frame that the page scales. Read the element's box from inside the frame, scale it by the frame's box on the page, and click that point with the mouse.
+- Chrome stops drawing a window that another window covers completely, so even `wincap` records a frozen picture of it. Bring each window to the front before its shot, and ask the person not to use the computer until you say the recording is done.
+- When an agent drives the person's own Chrome through an extension, a tab the agent opens may not be the tab the window shows. Drive the tab that is on screen.
+- While an extension drives Chrome, Chrome can show a bar saying the browser is being debugged. It comes and goes and pushes the page down. Crop the address bar and the page separately and stack them, and pick the page's top for each stretch of frames from one pixel that changes colour when the bar shows. The same crop drops the tab strip and bookmarks, which can show personal pages.
 - When each shot depends on the one before, record the whole session as one video. Have the script write the second each shot starts and ends to a file, and cut the shots in the storyboard with `start` and `end`.
 
 ## Long waits
