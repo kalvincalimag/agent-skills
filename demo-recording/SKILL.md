@@ -61,7 +61,9 @@ A viewer trusts a demo as far as it admits what was staged.
 3. **Record each shot as its own clip.** Name the files in storyboard order. `capture.md` beside this file lists ways to capture a window.
 4. **Check the storyboard, then build.** Run `python3 scripts/build_demo.py storyboard.json --check`. It validates the storyboard and prints the length of every card and shot. Run the command again without `--check` to render the video.
 5. **Review every frame sheet.** The script writes contact sheets to a folder beside the video, one frame per card and shot. Read all of them against the checklist below. Fix the storyboard or record a shot again, and rebuild.
-6. **Hand it over.** Give the path of the video, its length, and one line per step. Say what was scripted, skipped, or sped up.
+6. **Hand it over.** Give the path of the video, its length, and one line per step. Say what was scripted, skipped, or sped up. Leave one copy where the user keeps their videos. If the tool you send files with has a size limit, encode a smaller copy just to send, then delete it, so the user isn't left wondering which of two copies is the real one.
+
+A full-size build can take minutes and a lot of memory. If the machine is short on memory, run the build as a detached process that writes a log, and read the log, so the build survives if the agent's own shell is killed.
 
 ## Storyboard file
 
