@@ -34,6 +34,7 @@ This does not override repository instructions or expand authorization for commi
 - Confirmed claims name evidence: file path, command, runtime check, source read, PR or check status, or artifact.
 - Inferred claims say they are inferred and name what would confirm them.
 - Do not turn a diagnosis, root cause, "works", "safe", or "no regression" claim into fact from one weak sample.
+- A claim about which environment a resource serves, taken from notes or memory, is inferred. Re-read it from the live system before acting on it.
 
 ## 1.2 Capture the baseline before claiming no regression
 
@@ -134,7 +135,7 @@ Name the boundaries the project actually has; not every project is a web app wit
 | **Browser** | Part 4 | Visual state, console errors, network failures |
 | **Server terminal** | Read the dev server process output | Startup errors, request logs, compilation warnings |
 | **Runtime logs** | The project's own log command, or server stdout | API response codes, error traces, timing |
-| **Environment** | Check configuration names and scope without printing values | Missing variables, wrong scope, environment mismatch |
+| **Environment** | Check configuration names and scope without printing values | Missing variables, wrong scope, environment mismatch, a credential or resource shared by two environments |
 
 Use the project's real tooling. Do not reach for a hosting provider's CLI the project does not use.
 

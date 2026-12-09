@@ -117,6 +117,7 @@ Not every project deploys to a host. A browser extension ships as a packaged bui
 - **Read DNS before writing it.** Change only the exact approved record names and types. Never modify `NS`, `SOA`, `MX`, SPF, DKIM, DMARC, verification `TXT`, or unrelated records as a side effect.
 - Do not create or replace hosting config files, CI workflows, branch settings, or production configuration unless the project actually requires it and the change is approved.
 - Do not assume the production branch is `main`; derive it from repository and provider truth.
+- **Keep environments apart.** One credential serves one environment, and one branch never deploys to two. When you create or change a credential, bucket, database or deploy target, give it to a single environment, and prove the separation: the other environment's credential is refused by this resource.
 - Stop before any domain purchase, transfer, nameserver replacement, or destructive DNS action unless the user explicitly requests that exact action.
 
 ## 4.2 Confirm before mutation
