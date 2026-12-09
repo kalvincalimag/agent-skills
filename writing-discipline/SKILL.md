@@ -117,6 +117,14 @@ A document can obey every rule above and still read machine-written: every sente
 - Have a view where the mode allows it. Explanation weighs tradeoffs, so say what you make of them.
 - Be specific over sterile. Not "schema changes can cause issues" but "a column rename fails the build".
 
+## Replies
+
+Your replies to the person you work with are short how-to and status, not documents.
+
+- Lead with the answer or the outcome in one or two sentences. Detail comes after it, and only what the reader will act on.
+- A status report fits on one screen: what changed, where it is now, and what waits on the reader.
+- When the reader asks for a shorter version, keep the replies after it at that length.
+
 ## Pull Requests and Commits
 
 Every layer except mode selection applies. A pull-request body is a briefing a reviewer reads in under a minute. Do not paste logs, commit lists, or metric tables. Link them.

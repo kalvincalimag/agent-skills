@@ -90,7 +90,7 @@ When a merge is authorized:
 
 Only when deployed QA is in scope. "Done" requires runtime evidence when deployment is in scope, not only local tests.
 
-1. **Confirm the deployed build is the merged commit** through deployment metadata or commit SHA. Poll with a bounded wait; if it has not landed after about 15 minutes, investigate the pipeline instead of assuming.
+1. **Confirm the deployed build is the merged commit** through deployment metadata or commit SHA. Poll with a bounded wait; if it has not landed after about 15 minutes, investigate the pipeline instead of assuming. When the build service is reachable only through a metered connector, read the result from a free source that reports the same run, such as the commit's check runs.
 2. Get the environment URL from repository or deployment truth, not memory.
 3. Run the QA pass from `verify` Part 3 and Part 4 at the relevant viewport or device class, plus any API or smoke checks the repository uses.
 4. **Evidence required:** the exact workflow steps exercised, console and network errors observed or their absence, and screenshots for visual claims. "Page returned 200" is not QA.

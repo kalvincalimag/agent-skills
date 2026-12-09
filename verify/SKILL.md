@@ -47,6 +47,8 @@ This does not override repository instructions or expand authorization for commi
 - Prefer real tests, builds, lint and typecheck, HTTP smoke, browser or device checks, generated artifact inspection, or source readback. `test-design` decides whether the test itself can fail for a defect.
 - Check the outcome the requirement names, not the mechanism that produces it today. Where a suite follows `test-design` section 8, a restructure leaves its spec files unchanged and still green. A changed spec assertion is a behavior change to declare, not a regression fix.
 - A compile or build alone does not prove runtime behavior. For visual, stateful, or user-facing work, inspect the actual screen or artifact when feasible.
+- A picture from a headless renderer, such as a widget-test harness or a headless browser, is layout evidence only when it uses the real fonts at the device's scale. Many harnesses substitute a placeholder font that draws every glyph as a box. Load the real fonts before judging wrapping, truncation, or overflow.
+- A change to user-facing text is a visual change. A longer string can wrap, truncate, or leave one word alone on its last line. Render it at the narrowest supported width, and at the largest text size when the platform has one.
 - If a stage cannot be verified, label it unverified instead of implying confidence.
 
 ## 1.4 Treat agent and reviewer output as hypotheses

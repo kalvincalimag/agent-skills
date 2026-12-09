@@ -70,7 +70,7 @@ Define core types before writing logic. Trace every access pattern and choose st
 
 ## 1.5 Redesign rather than bolt on
 
-When integrating a new requirement, do not attach it to the existing design. Read the affected files, ask what you would build if this requirement had been there from the start, then propagate the change through every reference including types, docs, and examples. Think about the whole redesign and deliver it incrementally.
+When integrating a new requirement, do not attach it to the existing design. Read the affected files, ask what you would build if this requirement had been there from the start, then propagate the change through every reference including types, docs, and examples, and the user-facing text that states the old behavior: labels, notifications, help text, and legal pages. Think about the whole redesign and deliver it incrementally.
 
 ## 1.6 Migrate callers, then delete
 
@@ -211,6 +211,7 @@ Place validation, narrowing, and defensive error handling at system boundaries. 
 - **At boundaries** (CLI arguments, config, external APIs, network protocols): validate, return errors, handle defensively.
 - **Inside the system:** typed data, error propagation, no re-validation.
 - **Across the boundary:** expose domain concepts, not the boundary's private representation. Do not re-export transport, storage, or framework types through the public surface.
+- **Gates on an effect** (an entitlement, a permission, a feature flag): guard the effect, not the button the request names. Put the check in the function every entry point already calls. Then list every other path that reaches the same effect, and gate each one or say why it stays open. A gate on one button leaves the other paths as a way around it.
 
 Business logic lives in pure functions with no framework dependency, so it can be tested without the framework. The shell is thin and mechanical.
 
