@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: "Use when work moves to a session that starts with no memory of this one: switching AI provider or account before a usage limit hits, starting a clean session to free up context, or continuing on another machine. Syncs everything durable from this session into the project's brain, writes a pickup note that a cold-start agent can resume from without drift (end goal, what is done and proven, what is left, fixed decisions, next steps, subagent lanes), tests it with a cold-read review, and returns the opening prompt. Also use when starting work from a pickup note. Not for publishing finished work, which is `ship`."
+description: "Use when work moves to a session that starts with no memory of this one: switching AI provider or account before a usage limit hits, starting a clean session to free up context, or continuing on another machine. Syncs everything durable from this session into the project's brain, writes a pickup note that a cold-start agent can resume from without drift (end goal, what is done and proven, what is left, fixed decisions, next steps, subagent lanes), tests it with a cold-read review, and returns the opening prompt. Also use when starting work from a pickup note. Not for publishing finished work, which is `ship`, or for closing a session whose work will not continue in a new one, which is `wrap-up`."
 ---
 
 # Handoff
@@ -17,7 +17,7 @@ Common triggers:
 - The session is long, and a clean one will attend to the work better.
 - The work continues on another machine or in a cloud session.
 
-**Boundary.** This skill syncs knowledge and packages state. `plan` designs the work, and `ship` publishes it. The only outward actions here are delivering the brain writeback and, when the code must reach another machine, pushing the work branch.
+**Boundary.** This skill syncs knowledge and packages state. `plan` designs the work, and `ship` publishes it. `wrap-up` reuses Parts 1 to 3 to close a session without a pickup note. The only outward actions here are delivering the brain writeback and, when the code must reach another machine, pushing the work branch.
 
 ## Order the work so a cutoff still leaves a handoff
 
