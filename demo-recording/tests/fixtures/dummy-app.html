@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acme · Reports</title>
+<!-- Test and demo fixture. #sync-marker is the top 8 px strip: grey when idle, blue
+     (#2f5bea) from the moment "New report" is clicked, green when the report is ready.
+     The click/video sync test reads its colour. No network requests. -->
+<style>
+  :root { --bg: #f5f6f8; --surface: #ffffff; --border: #e2e5ea; --text: #1c2230; --muted: #667085; --accent: #2f5bea; --ok: #1f9d55; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); background: var(--bg); }
+  #sync-marker { height: 8px; background: #d5dae2; }
+  body.working #sync-marker { background: var(--accent); }
+  body.done #sync-marker { background: var(--ok); }
+  header { display: flex; align-items: center; gap: 24px; height: 52px; padding: 0 24px; background: var(--surface); border-bottom: 1px solid var(--border); }
+  .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; letter-spacing: -0.01em; }
+  .brand i { width: 20px; height: 20px; border-radius: 6px; background: var(--accent); }
+  nav { display: flex; gap: 18px; color: var(--muted); }
+  nav b { color: var(--text); font-weight: 600; }
+  .user { margin-left: auto; width: 28px; height: 28px; border-radius: 50%; background: #dfe5f3; color: #44506a; display: grid; place-items: center; font-size: 12px; font-weight: 600; }
+  main { max-width: 960px; margin: 0 auto; padding: 20px 24px 32px; }
+  h1 { margin: 0 0 4px; font-size: 20px; letter-spacing: -0.01em; }
+  .lead { margin: 0 0 16px; color: var(--muted); }
+  .toolbar { display: flex; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+  label { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 600; color: var(--muted); }
+  input { width: 260px; padding: 8px 10px; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; outline: none; }
+  input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47, 91, 234, 0.15); }
+  button { padding: 9px 16px; font: inherit; font-weight: 600; color: #fff; background: var(--accent); border: 0; border-radius: 8px; cursor: pointer; }
+  button:disabled { opacity: 0.6; cursor: default; }
+  .card { margin-top: 16px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+  .empty { color: var(--muted); }
+  .loading { display: flex; align-items: center; gap: 12px; color: var(--muted); }
+  .spinner { width: 22px; height: 22px; border: 3px solid #dbe3fb; border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .result h2 { margin: 0 0 2px; font-size: 16px; }
+  .result p { margin: 0 0 12px; color: var(--muted); font-size: 12px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { padding: 7px 8px; text-align: left; border-bottom: 1px solid var(--border); }
+  th { font-size: 12px; font-weight: 600; color: var(--muted); }
+  td.num, th.num { text-align: right; }
+  tr:last-child td { border-bottom: 0; }
+  .tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; background: #e8f5ee; color: var(--ok); }
+  .tag.due { background: #fff4e5; color: #b25e09; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div id="sync-marker"></div>
+<header>
+  <div class="brand"><i></i>Acme</div>
+  <nav><span>Overview</span><b>Reports</b><span>Settings</span></nav>
+  <div class="user">DU</div>
+</header>
+<main>
+  <h1>Reports</h1>
+  <p class="lead">Build a summary of this month's sample invoices.</p>
+  <div class="toolbar">
+    <div>
+      <label for="report-name">Report name</label>
+      <input id="report-name" placeholder="Untitled report" autocomplete="off">
+    </div>
+    <button id="new-report" type="button">New report</button>
+  </div>
+  <section class="card">
+    <div id="empty" class="empty">No report yet. Name one and press New report.</div>
+    <div id="loading" class="loading" hidden><div class="spinner"></div>Building report…</div>
+    <div id="result" class="result" hidden>
+      <h2 id="result-title">Untitled report</h2>
+      <p>Demo data. These accounts are made up for this example.</p>
+      <table aria-label="Report">
+        <thead><tr><th>Account</th><th>Region</th><th class="num">Invoices</th><th class="num">Total</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Example Co. (demo)</td><td>North</td><td class="num">12</td><td class="num">$4,200.00</td><td><span class="tag">Paid</span></td></tr>
+          <tr><td>Sample Traders (demo)</td><td>East</td><td class="num">8</td><td class="num">$2,150.00</td><td><span class="tag">Paid</span></td></tr>
+          <tr><td>Placeholder Ltd. (demo)</td><td>South</td><td class="num">5</td><td class="num">$980.00</td><td><span class="tag due">Due</span></td></tr>
+          <tr><td>Test Account 04 (demo)</td><td>West</td><td class="num">3</td><td class="num">$450.00</td><td><span class="tag">Paid</span></td></tr>
+          <tr><td>Acme Demo Inc. (demo)</td><td>North</td><td class="num">7</td><td class="num">$1,300.00</td><td><span class="tag due">Due</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<script>
+  const button = document.getElementById("new-report");
+  const nameInput = document.getElementById("report-name");
+  const show = (id) => { for (const part of ["empty", "loading", "result"]) document.getElementById(part).hidden = part !== id; };
+  button.addEventListener("click", () => {
+    document.body.className = "working";
+    button.disabled = true;
+    show("loading");
+    setTimeout(() => {
+      document.getElementById("result-title").textContent = nameInput.value.trim() || "Untitled report";
+      document.body.className = "done";
+      button.disabled = false;
+      show("result");
+    }, 6000);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "title": "Building a monthly report",
+  "subtitle": "Name it, build it, read it",
+  "theme": {
+    "brandName": "Acme"
+  },
+  "output": {
+    "dir": "out",
+    "resolution": "1080p"
+  },
+  "sources": {
+    "app": {
+      "file": "raw/app.mp4",
+      "clicks": "raw/app.clicks.json",
+      "frame": "browser"
+    }
+  },
+  "scenes": [
+    {
+      "id": "name",
+      "chapter": "Name the report",
+      "source": "app",
+      "in": 0.6,
+      "out": 3.0
+    },
+    {
+      "id": "build",
+      "chapter": "Build it",
+      "source": "app",
+      "in": 3.0,
+      "out": 9.9,
+      "timer": true,
+      "ramps": [
+        {
+          "from": 5.6,
+          "to": 9.5,
+          "speed": 6
+        }
+      ],
+      "callouts": [
+        {
+          "text": "Built from sample invoices",
+          "click": "New report"
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "chapter": "Read the result",
+      "source": "app",
+      "in": 9.9,
+      "out": 12.3,
+      "label": "Sample data",
+      "callouts": [
+        {
+          "text": "Unpaid accounts marked Due",
+          "at": 10.6
+        }
+      ],
+      "zoom": [
+        {
+          "at": 10.0,
+          "until": 12.3,
+          "box": [
+            264,
+            226,
+            912,
+            300
+          ]
+        }
+      ]
+    }
+  ],
+  "cuts": [
+    {
+      "id": "hero",
+      "scenes": [
+        "name",
+        "build",
+        "result"
+      ],
+      "target": [
+        10,
+        20
+      ]
+    }
+  ],
+  "end": {
+    "title": "Report ready",
+    "recap": "Named, built and read in one pass"
+  }
+}
