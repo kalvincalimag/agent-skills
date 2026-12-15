@@ -48,6 +48,10 @@ These rules turn a concept into a character people remember. They describe what 
 - **Live in the layout.** The character interacts with the interface: it peeks from the edge of a card, flies across a section, breaks out of a phone frame, or watches the cursor. A short handwritten invitation beside it can invite a tap.
 - **Scenes with meaning.** Hero scenes place the character somewhere that matters to the audience.
 - **A band that speaks.** On everyday product screens, give the character a band of its own: it stands on the band's edge with its head breaking the top, its name above one line of real information, such as a summary, a count, or what comes next, and one or two actions. A character that only decorates empty states brings little; one that reports the user's own state earns its space. It reacts, with a small hop, when the information it reports changes, not when the user moves to another period or screen.
+- **Stay in its home.** When the character is staged inside an element, such as a card, a tile or its band, it stays in that element in every state of the screen. It may rise above the element's edge when it is taller. It is never lifted out and set beside the element, because a character that changes place between states reads as a sticker, not as part of the screen.
+- **One per screen.** A screen shows the character once. When an empty state wants the character and another element on that screen already shows it, resolve it so only one remains.
+- **Never in a circle or a holder.** Do not crop the character into a circle or set it in a container made only to hold it. This is the backing-plate rule under "Color" above, applied to staging.
+- **Where it stays out.** The character never fronts an AI feature or its entry point, and it stays off health and medical screens. Those moments must read as plain and exact, and a character there reads as play.
 - **One signature interaction.** Choose one interaction the character is known for, tie it to user input or real progress, and give it a reduced-motion version that swaps to the end pose.
 
 ## Voice

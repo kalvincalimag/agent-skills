@@ -7,7 +7,7 @@ The mascot story is one part of the personal introduction. A short personal quiz
 ## What to take from character-led apps
 
 - **A short wordless story.** The mascot acts out two to four beats on a quiet stage, a plain dark or light background with nothing else, before any feature appears. It shows personality without a single instruction.
-- **Tap anywhere to continue,** with a small hint, and **Skip** always visible in the same corner.
+- **A visible way forward.** One button continues, in the same place on every beat, and **Skip** stays visible in the same corner. A tap anywhere may also continue, but it is never the only way forward.
 - **A greeting in the real product.** On the first real screen, the mascot says hello once, by its name, in one or two short lines, beside its approved greeting pose.
 - **The character keeps pointing at the brand.** The mark, or the mascot's defining trait, appears in the story, so icon and character keep reinforcing each other.
 

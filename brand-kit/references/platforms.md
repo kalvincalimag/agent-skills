@@ -1,4 +1,4 @@
-# Platform rules for marks and launch screens
+# Platform rules for marks, launch screens and email
 
 These rules change with each OS release. Check the linked pages before a mark or a store image ships, and record the date you checked them in the project's notes.
 
@@ -31,6 +31,14 @@ These rules change with each OS release. Check the linked pages before a mark or
 
 - Favicon at 32 and 16 px, an `apple-touch-icon` at 180 px, and a 512 px icon for web app manifests.
 - Social profile pictures are cropped to a circle. Keep the defining trait inside the inscribed circle.
+
+## Sign-in and verification email
+
+A transactional email is part of the first impression. It is often the first thing the product sends, and the person has to act on it. A plain-text code from an unbranded sender makes the product look illegitimate.
+
+- **Carry the brand.** The email shows the mark, the wordmark, and the product's colours and voice. It reads as premium and warm, and the code or the button is its one clear action.
+- **Test it in real inboxes.** Open it in the major mail clients, on a phone and on a desktop, in light and dark mode. Mail clients change colours in dark mode, and some block images, so check that the mark and the code still read.
+- **Authenticate the sender.** Send it from the product's own domain, with SPF, DKIM and DMARC set up, so it reaches the inbox under the product's name.
 
 ## Stores
 

@@ -33,10 +33,16 @@ At 29 and 20 px, ask two things. Can you still see the defining trait? Can you s
 ## Onboarding test
 
 - Count the taps from opening the app to the real product: four or fewer through the story, and one through Skip.
-- Check that Skip is visible on every beat and reachable first with a screen reader.
-- Count the words in the story. The beats are wordless; only the hint and Skip have text.
+- Check that the continue button and Skip are visible on every beat, and that Skip is reachable first with a screen reader.
+- Count the words in the story. The beats are wordless; only the continue button and Skip have text.
 - Check that the story ends on real or sample content, and that the greeting appears once, by the mascot's name.
 - Compare the beats side by side with every admired app's onboarding. No beat may repeat a reference's beat.
+
+## Email test
+
+- Send the sign-in email to real inboxes in the major mail clients. Look at it on a phone and on a desktop, in light and dark mode.
+- Check that it lands in the inbox, not in spam, and that the sender shows the product's name.
+- Read the message headers. SPF, DKIM and DMARC must all pass.
 
 ## Fresh adversarial review
 

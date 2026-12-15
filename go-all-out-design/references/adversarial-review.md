@@ -33,7 +33,7 @@ Look for counterexamples to every claim the design makes.
 
 ### Understanding
 
-- Find every term, icon, control, or visual metaphor that assumes prior knowledge.
+- Find every term, icon, control, or visual metaphor that assumes prior knowledge. That includes an icon-only button a newcomer cannot name, and an automatic result that does not say where it came from.
 - Look for another reasonable but wrong reading of the first screen and the main action.
 - Check whether decoration, identity, or motion competes with the task.
 - Remove the product name mentally and ask whether the category and purpose stay clear.
@@ -56,6 +56,7 @@ Look for counterexamples to every claim the design makes.
 - Trigger a realistic mistake and look for unclear or irreversible outcomes.
 - Check undo, cancel, retry, confirmation, and return paths.
 - Look for hidden costs, destructive effects, permissions, or data changes.
+- Look for an edit that silently changes a shared original, and for warning signs on rows that only inform.
 
 ### Identity
 
@@ -79,7 +80,7 @@ Look for counterexamples to every claim the design makes.
   - the wrong control for a choice;
   - repeated weekday rows;
   - decorated calendar cells.
-- Look for rows that start at different insets, headers inside groups on one screen but above them on its sibling, extra side insets, lopsided pairs, dead space, cards parked far from their content, and clipped descenders.
+- Look for rows that start at different insets, headers inside groups on one screen but above them on its sibling, extra side insets, lopsided pairs, dead space, cards parked far from their content, clipped descenders, and empty states that leave the filled state's grid.
 - Compare look-alike screens and an element built by different workers. They must match.
 - Check that the review page holds only review material, with no stray layers, and that captions hold no change notes.
 

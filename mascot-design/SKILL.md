@@ -112,7 +112,7 @@ Store screenshots, ads and landing heroes put the character beside a device, fla
 
 ## Working with other design skills
 
-When another design skill, such as `go-all-out-design`, needs a mascot, it hands off to this skill for the character and keeps ownership of where the mascot appears in the product and what job it does there. This skill's output replaces any mascot rules in the other skill.
+When another design skill, such as `go-all-out-design`, needs a mascot, it hands off to this skill for the character and keeps ownership of where the mascot appears in the product and what job it does there. Wherever it appears, the staging rules in [references/appeal.md](references/appeal.md) hold: the character stays in its home element in every state, appears once per screen, sits in no circle or holder, and never fronts an AI feature. This skill's output replaces any mascot rules in the other skill.
 
 ## Record what was learned
 

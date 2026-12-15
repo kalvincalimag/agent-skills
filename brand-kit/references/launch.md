@@ -26,7 +26,7 @@ The welcome scene is the one place where the name, the character and its world a
 - **The mascot in its own world.** Full body, in a lively approved pose, inside a scene drawn from the product's own story, such as where its name comes from or what it is about. Never borrow a reference's setting: one admired app's habitat on another product reads as a copy.
 - **The wordmark.** The name in a chunky, rounded display face, heavier and friendlier than the interface type. Use that face for the name only, so it stays special. Keep the interface typeface everywhere else.
 - **One short line** under the name: what the product does, in plain words. No feature list.
-- **One way forward.** Tap anywhere, or one button, continues to the mascot story or straight to the product. Nothing to fill in.
+- **One way forward.** One visible button continues to the mascot story or straight to the product. A tap anywhere may do the same, but it is never the only way, because a hidden control reads as a broken screen. Nothing to fill in.
 - **Motion, once.** The mascot can enter and react once, after launch, under about a second and a half. Respect reduced motion: show the still scene.
 - **Store art borrows from it.** The feature graphic carries the welcome's mascot, name and line, set on the screenshots' canvas and light, as [store-listing.md](store-listing.md) describes. A feature graphic copied from the welcome scene went out with a store set that a user rejected as not premium.
 

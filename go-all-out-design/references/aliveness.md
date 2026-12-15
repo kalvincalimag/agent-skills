@@ -124,7 +124,7 @@ When the user shares a screen recording as a motion reference, study it frame by
 
 ## Reduced motion and transparency
 
-Reduced motion means gentler, not none. Keep opacity and color changes that aid understanding. Replace slides, springs, and parallax with short crossfades, and drop overshoot. When the user asks for reduced transparency, make translucent surfaces solid.
+Reduced motion means gentler, not none. Keep opacity and color changes that aid understanding. Replace slides, springs, and parallax with short crossfades, and drop overshoot. Skip motion that is only decoration, such as the one celebration burst [fun.md](fun.md) allows, and keep the still confirmation. When the user asks for reduced transparency, make translucent surfaces solid.
 
 ## Direction test
 
@@ -147,7 +147,7 @@ Check the direction with annotations hidden:
 - charts that redraw from zero, and numbers that count up, on every visit
 - spinners or skeleton shimmer for loads under 300 ms, which flash like a glitch
 - entrances from nothing, ease-in curves, and interface animation over 300 ms without a reason
-- celebration for trivial actions
+- celebration for trivial actions, and any celebration that loops or replays
 - a mascot used only as decoration
 - playful wording that makes a label less clear
 - a staged animation the editable prototype cannot perform

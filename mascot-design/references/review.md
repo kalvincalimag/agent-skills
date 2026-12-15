@@ -23,6 +23,7 @@ Each check passes or fails, with evidence. Reviewers report failures and do not 
 - **Distinct faces.** Fail the board if two candidates share a face construction.
 - **Acting.** Fail if any acting pose has a floating prop, a straight front-facing body, or a change in the face only.
 - **Staging.** Fail if the candidate is shown only on a blank board and never inside the product or a scene.
+- **Home.** Fail if a product mockup shows the character twice on one screen, inside a circle or a holder, in front of an AI feature, or moved out of its element between two states of the same screen.
 - **Lookalike.** Fail if the character reads as a known character or mascot, or very close to one. Name it.
 
 ### Consistency checks

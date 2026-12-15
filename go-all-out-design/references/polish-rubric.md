@@ -31,6 +31,8 @@ Score them in this order and fix failures before moving on.
 - The first screen makes the product's purpose and benefit clear.
 - The next action is obvious without instructions.
 - The product assumes no prior industry or technical knowledge.
+- Anything the product built automatically says what it was built from, on the screen where it appears.
+- An AI feature shows one obvious action, with its limits already filled in as plain facts.
 - An introduction or walkthrough, when present, passes the checks under "Introduction and walkthrough" in [novice-usability.md](novice-usability.md).
 
 ### 2. Ease of use
@@ -70,6 +72,8 @@ Score them in this order and fix failures before moving on.
 
 - Controls look actionable and behave familiarly.
 - Essential actions have a visible tap, click, or keyboard path.
+- Every icon-only button passes "Icon-only buttons" in [clean.md](clean.md): a newcomer can name it without a label, it has an accessible name, and a destructive one cannot fire by accident.
+- Each action has one home, and a settings screen repeats no create action.
 - Focus, pressed, selected, disabled, and keyboard behavior are covered where relevant, and hover on pointer devices.
 - Phone screens follow [native-feel.md](native-feel.md):
   - each choice uses the control that matches it;
@@ -103,6 +107,9 @@ Score them in this order and fix failures before moving on.
 - Cost, privacy, permissions, destructive effects, and data use are explained before commitment.
 - The user can review, correct, cancel, undo, export, or recover where appropriate.
 - The design uses no hidden choices or false urgency.
+- An edit that could reach a shared original asks for its scope, defaults to the narrowest, and shows what each choice affects.
+- A warning glyph or warning colour on content marks only a clash with something the person told the product.
+- A paywall for one product follows "A paywall for one product" in [clean.md](clean.md), with the store's own price string and no invented social proof.
 
 ### 12. Implementation and performance
 
@@ -121,7 +128,7 @@ Score them in this order and fix failures before moving on.
 
 - Resting screens meet the targets in [clean.md](clean.md), or the record names the reason: strong edges 7% or less, quiet area 60% or more, pictures 4 or fewer, outlines 3 or fewer, text sizes 5 or fewer, one level of cards.
 - Each screen has one hero and one signature identity element, not several competing blocks.
-- Type follows "Soft type" and icons follow "Soft icons" in [clean.md](clean.md) on every screen, and settings rows have aligned leading icons.
+- Type follows "Soft type" and icons follow "Soft icons" in [clean.md](clean.md) on every screen, and settings rows have aligned leading icons. In each group one line leads, and what matters still stands out in a blurred screenshot.
 - Any full-screen color or item color follows "Color with a job" in [art-direction.md](art-direction.md): one hue on a rare screen, and an item's color only behind its picture and the same everywhere.
 - A resting screen can be understood without reading a sentence: labels, numbers, pictures and structure carry the workflow.
 - No action is camouflaged against its background, and no picture is cropped by a mask, ring or card edge.
@@ -129,8 +136,10 @@ Score them in this order and fix failures before moving on.
   - one left edge inside each card or sheet, and one side margin;
   - symmetric alternatives;
   - no dead space or floating cards;
-  - no clipped text.
-- Labels pass "Words in the layout": no look-alike options, no empty placeholder rows, and one-line disclaimers.
+  - no clipped text;
+  - empty states on the filled state's grid.
+- Labels pass "Words in the layout": no look-alike options, no empty placeholder rows, one-line disclaimers, consent as a line where a line does the job, "None" last, and whole words that name the person's intent.
+- A step-by-step task view shows one step at a time with visible progress, as [clean.md](clean.md) describes.
 
 ## Interaction gate
 

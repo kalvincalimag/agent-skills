@@ -1,6 +1,6 @@
 ---
 name: brand-kit
-description: Use when making or judging a product's first impression from its mascot or signature object - the logo and app icon, the launch screen, the first-open welcome scene, the short onboarding story with the mascot's first greeting, and the app-store listing images (screenshots and feature graphic). Asks for the mascot's master art and the apps the user admires, then produces a square mark people recognise at 20 px, launch and welcome screens that meet Apple and Android rules, a wordless mascot moment that leads into the real product and teaches nothing, kept apart from any optional walkthrough, and a premium store image set built from the real screens. Covers colour choice against the market and rivals, making art from the master instead of drawing it in code, a size sheet and home-screen test, the store's own asset rules, and labelled options for the user to pick. Not for designing the mascot character itself, which is `mascot-design`, or for the product's everyday screens.
+description: Use when making or judging a product's first impression from its mascot or signature object - the logo and app icon, the launch screen, the first-open welcome scene, the short onboarding story with the mascot's first greeting, the app-store listing images (screenshots and feature graphic), and the sign-in email. Asks for the mascot's master art and the apps the user admires, then produces a square mark people recognise at 20 px, launch and welcome screens that meet Apple and Android rules, a wordless mascot moment that leads into the real product and teaches nothing, kept apart from any optional walkthrough, and a premium store image set built from the real screens. Covers colour choice against the market and rivals, making art from the master instead of drawing it in code, a size sheet and home-screen test, the store's own asset rules, and labelled options for the user to pick. Not for designing the mascot character itself, which is `mascot-design`, or for the product's everyday screens.
 ---
 
 # Brand kit
@@ -14,7 +14,7 @@ Read the reference for each piece before making it:
 - [references/launch.md](references/launch.md): the launch screen and the first-open welcome scene.
 - [references/onboarding.md](references/onboarding.md): the mascot story and the first greeting.
 - [references/store-listing.md](references/store-listing.md): the store screenshots and feature graphic, the first impression before install.
-- [references/platforms.md](references/platforms.md): Apple and Android rules, before anything ships.
+- [references/platforms.md](references/platforms.md): Apple and Android rules, and the sign-in email, before anything ships.
 - [references/review.md](references/review.md): tests and presenting, before showing anything.
 
 ## Ask first
@@ -42,6 +42,7 @@ Before drawing, gather these. Check the project's notes first and ask only for w
 | Mascot story | Two to four wordless beats | First open only, skippable |
 | Greeting | The mascot says hello once, by name | The first real screen |
 | Store listing images | Real screens with short captions, and a feature graphic with the mascot, the name and one line | The store page, before install |
+| Sign-in email | The mark, the wordmark and one clear action, in the product's colours and voice | The inbox, at sign-up, sign-in or verification |
 
 ## Order of work
 
@@ -51,6 +52,7 @@ Before drawing, gather these. Check the project's notes first and ask only for w
 4. **Mascot story** ([onboarding.md](references/onboarding.md)).
 5. **Greeting** on the first real screen ([onboarding.md](references/onboarding.md)).
 6. **Store listing images,** once the screens they show match the build ([store-listing.md](references/store-listing.md)).
+7. **Sign-in email,** before the first real person signs up ([platforms.md](references/platforms.md)).
 
 Show the user each piece and get a pick before building the next one on top of it.
 
@@ -85,4 +87,5 @@ Show the user each piece and get a pick before building the next one on top of i
 - The welcome scene and the story show the mascot in the product's own world, can be skipped, and end on the real product.
 - The mascot greets the user once, by name.
 - The store images are one family of real screens with short captions, meet the store's hard requirements, and break only the store advice the user chose to break.
+- The sign-in email carries the brand, reads well in the major mail clients in light and dark, and comes from an authenticated domain.
 - A fresh reviewer tried to break each piece, and the user picked every one.

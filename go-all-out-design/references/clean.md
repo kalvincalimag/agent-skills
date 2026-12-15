@@ -32,7 +32,8 @@ A clean pass on the draft lowered strong edges to about 7.5% and raised quiet ar
 7. **Few, soft text styles.** Use four or five sizes per screen and two or three weights. Secondary text uses one grey. See "Soft type" below.
 8. **Few shapes.** Use two or three corner radii (card, control, pill), and one icon style per role, as "Soft icons" below describes.
 9. **Quiet space is a feature.** At least 60% of a resting screen should be quiet.
-10. **Show the workflow, don't explain it.** People skim; they do not read sentences. On a resting screen use no sentences and at most one short line of 8 words or fewer, only where it prevents a mistake. Titles are 1–4 words, labels and buttons 1–3 words, and metadata is short tokens ("2 servings · 25 min", "12 items"). Let structure, position, pictures, numbers, checkmarks and a step guide carry the meaning. Delete instructions such as "Tap a dish to…" when the control already shows it. Sheets get a short title and options of 2–5 words; money, health and safety keep each price, date, limit and consequence, as one short line, not a paragraph.
+10. **Show the workflow, don't explain it.** People skim; they do not read sentences. On a resting screen use no sentences and at most one short line of 8 words or fewer, only where it prevents a mistake. Titles are 1–4 words, labels and buttons 1–3 words, and metadata is short tokens ("2 servings · 25 min", "12 items"). Let structure, position, pictures, numbers, checkmarks and a step guide carry the meaning. Delete instructions such as "Tap a dish to…" when the control already shows it. Put no explanatory text above a search field or a picker. If a screen needs a paragraph to explain itself, the control is unclear, so fix the control. The one short line may say where an automatic result came from, as "Make the plain journey work first" in the main skill requires. Sheets get a short title and options of 2–5 words; money, health and safety keep each price, date, limit and consequence, as one short line, not a paragraph.
+11. **Warning signs mean a real conflict.** Among the markers a screen puts on content, one that only informs, such as "contains X" or "made with Y", is a quiet indicator in the secondary grey. Keep the warning glyph and the warning colour for a clash with something the person told the product about themselves, such as a limit or a restriction they set, and flag that clash clearly. A warning on every row teaches people to ignore the one that matters. Destructive actions and errors keep their own treatment.
 
 ## Align and balance
 
@@ -44,6 +45,7 @@ A clean pass on the draft lowered strong edges to about 7.5% and raised quiet ar
 6. **No dead space, no floating cards.** Fill a large empty area with content the user needs at that moment, or move the next element up. Do not park a card at the bottom of the screen far from the content it belongs to.
 7. **Lists scroll under floating bars.** A long list continues under a floating tab bar and fades. Do not cut it mid-row inside a fixed box.
 8. **Text is never clipped.** After any type or size change, check descenders (g, y, p) and long words. A text box never clips its own text.
+9. **Empty states keep the grid.** An empty state is aligned like every other screen. It uses one axis and one order: picture, headline, one line, one action. It keeps the side margins of the filled state, so the screen does not shift when content arrives.
 
 ## Soft type
 
@@ -54,6 +56,7 @@ Soft type is slightly smaller and lighter than a platform's defaults, so the scr
 3. **Grey, not thin.** Make secondary text quieter with one grey, not with a lighter weight. Thin weights blur at small sizes.
 4. **Labels above titles.** A small date or section label above a title is uppercase or small caps with a little tracking, in the secondary grey.
 5. **Review the whole app.** Change type in the shared text styles, then check every screen. A heavier style left on one screen reads as a mistake once the rest are soft.
+6. **One line leads in each group.** Hierarchy comes from the type scale, not from grouping alone. A screen can be well organized and still hard to read when every line has the same size and weight. Within each card or group, one line leads, and the supporting lines step down the existing scale. Never add a size to fix hierarchy. To test, blur the screen. What matters should still stand out.
 
 ## Soft icons
 
@@ -65,6 +68,15 @@ Icons should feel friendly, not aggressive: rounded, open, and consistent.
 4. **Tinted, not black.** Control glyphs take the accent or the text grey. Pure black at full weight is reserved for the one glyph that must dominate, such as a floating add button.
 5. **Header actions grouped.** Two or three header actions share one rounded capsule, instead of each sitting in its own circle.
 
+## Icon-only buttons
+
+An icon can replace a text button and save space, but only where the icon explains itself.
+
+1. **Where icons replace text.** A secondary action that repeats across screens, such as edit, share or delete, becomes an icon. Place it where the action applies, and group it with related actions, as "Header actions grouped" above describes. The primary action keeps its label.
+2. **The no-label test.** Show the icon without its label to someone new to the product. If they cannot say what it does, it keeps a label.
+3. **No mystery buttons.** An icon-only button on a main screen must be self-evident from its glyph and its position. If people could ask "what does that do?", give it a label, a more specific glyph, or a place where its purpose is obvious.
+4. **Still named, still safe.** Every icon-only button keeps an accessible name for screen readers. A destructive icon still asks for confirmation or offers undo, so it cannot fire by accident.
+
 ## Leading icons in settings and profile rows
 
 Rows in a settings, profile, or plan list each get a leading icon, so the list can be scanned by shape before reading.
@@ -75,6 +87,29 @@ Rows in a settings, profile, or plan list each get a leading icon, so the list c
 - The icons follow "Soft icons" above, and each one names its row's subject, not a generic symbol.
 - A small row icon is not a picture. Pictures and stickers still stay off list rows.
 
+## A paywall for one product
+
+When there is one thing to buy, the paywall is one calm screen with these parts, in order:
+
+1. a clear headline;
+2. what the person gets, as a short list;
+3. one button, with the price under it;
+4. small links for restore, terms and privacy.
+
+- Show no plan picker when there is only one thing to buy.
+- Show the price string the store returns, never a typed price, so the amount and the currency are right in every country.
+- Invent no social proof. A real number may be used.
+
+## Step-by-step task views
+
+A view that walks a person through a task, such as a guided setup or a set of instructions they follow with their hands busy, shows less, not more.
+
+- One step is on screen at a time.
+- Progress stays visible, such as "Step 3 of 8".
+- The text is large enough to read at arm's length.
+- The end gets one celebration, as "Finishing something meaningful" in [fun.md](fun.md) describes. The steps get no scores, streaks or badges.
+- The steps change as "Steps in a flow" in [aliveness.md](aliveness.md) describes.
+
 ## Words in the layout
 
 1. **Menu items are a verb and an object.** Give each a 2–5-word line underneath that tells it apart from its siblings, such as "Plan a meal · Pick a dish for a day" beside "New recipe · Write your own". Two options that a beginner could mistake for each other fail.
@@ -82,6 +117,9 @@ Rows in a settings, profile, or plan list each get a leading icon, so the list c
 3. **No empty placeholder rows.** When a global add action exists, a screen shows only what is there. It does not show a row per empty slot with its own "Add".
 4. **Small beside large.** A badge or quick link, such as "Today", is smaller than the text it sits beside. Put it in a quiet neutral pill, and darken the accent if the pill lowers the contrast.
 5. **Disclaimers are one line.** A legal, medical or money disclaimer is one short line in secondary text next to what it qualifies. Never make it a block that takes a large share of the screen.
+6. **Consent is a line, not a tick box.** When one line of text does the same job, an age floor or an acceptance of terms is one quiet line beside the links to the terms, on every sign-in route, such as "By continuing, you confirm you meet the age limit and accept the Terms". A tick box that must be ticked before the buttons work is friction. This is a design rule, not legal advice. The product's legal documents must say what the screen says, and where the requirements call for an explicit tick, keep it.
+7. **"None" goes last.** In a list of choices, an answer that means "none of these" sits at the bottom, after the real options. It is the way out, not the lead.
+8. **Whole words, short verbs, the person's intent.** Spell a name out when there is room, such as a full weekday in a heading, and abbreviate only where space forces it, as in a week strip. Use the shortest verb that is still clear, such as "Add" in place of "Create new". Name an action by what the person wants to do, not by the object it opens, such as "Invite someone" in place of "Members".
 
 ## Small parts, finished
 
@@ -89,7 +127,7 @@ Rows in a settings, profile, or plan list each get a leading icon, so the list c
 - **A floating tab bar.** A rounded capsule above the content with a hairline highlight on its edge. The selected tab sits on a soft neutral pill behind its icon and label, with the icon in the accent. The pill glides between tabs, as "Fluid navigation" in [aliveness.md](aliveness.md) describes.
 - **A custom main action at system quality.** A custom floating button, such as a centred add button, is a raised white circle with layered soft shadows and a crisp glyph in the accent colour. Never a flat disc inside a ring.
 - **Provider marks.** "Continue with" sign-in buttons show each provider's official mark. Platform rules require it, and people look for the mark.
-- **A mark for AI.** An entry point to an AI feature carries a recognisable AI mark, such as a sparkle, and looks like a button, not bare text. A mascot never fronts it.
+- **A mark for AI.** An entry point to an AI feature carries a recognisable AI mark, such as a sparkle, and looks like a button, not bare text. A mascot never fronts it. The screen it opens follows the AI rule under "Make the plain journey work first" in the main skill.
 
 ## Keep identity while cleaning
 
@@ -127,6 +165,9 @@ Premium came from removing and aligning, not from adding effects.
 - **Repeated weekday letters** on every row of a multi-week calendar, and rings, pictures or connector lines inside calendar cells.
 - **Look-alike labels**, such as "Meal" and "Your own recipe" in one menu.
 - **A disclaimer box** that is bigger than the content it qualifies.
+- **Mystery buttons**, such as an icon-only control on a main screen that a newcomer cannot name.
+- **Warning signs on information**, such as a warning glyph on a row that only says what an item contains.
+- **An empty state on its own grid**, centred or inset differently from the filled screen.
 
 ## Clean and fun together
 

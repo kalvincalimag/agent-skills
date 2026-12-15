@@ -67,7 +67,7 @@ When the product picks or makes something for the user, the wait and the result 
 
 A screen of label-and-value rows, such as "Who's eating: 2 people ›", reads as a corporate form. When a screen sets something up or asks for a choice, show the real things instead:
 
-- **People** as their own avatars or objects, with their names. **Food, products or places** as the product's stickers or pictures. **Empty slots** as the empty object waiting to be filled, such as an empty plate for each day.
+- **People** as people. Show household members or teammates as avatars with their initials, or their photos when they have set them, beside their names. Never use an abstract object to stand for a person. **Food, products or places** as the product's stickers or pictures. **Empty slots** as the empty object waiting to be filled, such as an empty plate for each day.
 - **A choice between two outcomes** as two equal picture tiles, each with a short label and one line of consequence. The chosen tile gets the accent ring. Do not use two text buttons.
 - **The effect of an action, as a picture.**
   - Copying a week: two mini weeks with an arrow between them, and any clash ringed.
@@ -82,6 +82,7 @@ Keep these screens calm: one picture style, one accent and no mascot where the r
 - **Frequency decides.** Use the frequency table in [aliveness.md](aliveness.md). Frequent actions stay fast, and their fun is a crisp response, not a show. Bigger moments are for rare events.
 - **Clarity first.** Every playful control keeps a plain label and a familiar fallback, such as typing a number.
 - **No pressure.** No streaks, scores, badges, leaderboards, guilt or loss framing unless the approved requirements include them. Fun serves the user's own goals, never the product's metrics.
+- **One burst, at a true milestone.** The finishing moment in the table above is small: a check, a haptic, a reaction. A burst, such as confetti, is bigger, and the default is none. A product may name one milestone, such as finishing the first-run walkthrough, and give it a single short burst. The burst plays once, never loops, and is skipped under reduced motion.
 - **Honest.** Playful visuals never distort numbers, results or what an action costs.
 - **Accessible.** Works with a screen reader, larger text and reduced motion. A dial also accepts typed input and step buttons.
 - **Wears well.** Picture the 50th use. If the moment would annoy by then, make it quieter or rarer.
