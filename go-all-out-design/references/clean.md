@@ -33,7 +33,7 @@ A clean pass on the draft lowered strong edges to about 7.5% and raised quiet ar
 8. **Few shapes.** Use two or three corner radii (card, control, pill), and one icon style per role, as "Soft icons" below describes.
 9. **Quiet space is a feature.** At least 60% of a resting screen should be quiet.
 10. **Show the workflow, don't explain it.** People skim; they do not read sentences. On a resting screen use no sentences and at most one short line of 8 words or fewer, only where it prevents a mistake. Titles are 1–4 words, labels and buttons 1–3 words, and metadata is short tokens ("2 servings · 25 min", "12 items"). Let structure, position, pictures, numbers, checkmarks and a step guide carry the meaning. Delete instructions such as "Tap a dish to…" when the control already shows it. Put no explanatory text above a search field or a picker. If a screen needs a paragraph to explain itself, the control is unclear, so fix the control. The one short line may say where an automatic result came from, as "Make the plain journey work first" in the main skill requires. Sheets get a short title and options of 2–5 words; money, health and safety keep each price, date, limit and consequence, as one short line, not a paragraph.
-11. **Warning signs mean a real conflict.** Among the markers a screen puts on content, one that only informs, such as "contains X" or "made with Y", is a quiet indicator in the secondary grey. Keep the warning glyph and the warning colour for a clash with something the person told the product about themselves, such as a limit or a restriction they set, and flag that clash clearly. A warning on every row teaches people to ignore the one that matters. Destructive actions and errors keep their own treatment.
+11. **Warning signs are for stopping someone.** A marker on content that informs, even about a clash with something the person told the product, such as a restriction or a limit they set, is not a warning. Show it calmly and unmistakably: the thing itself (its picture, its first letter or its name) with a clear "not this" treatment, such as a ring and slash in the accent colour, and its name where there is room. A marker that only describes, such as "made with Y", is a quiet indicator in the secondary grey. Keep the warning glyph for what really stops or fails: a destructive action, an error, a blocked step. A warning on every row teaches people to ignore the one that matters.
 
 ## Align and balance
 
@@ -166,7 +166,7 @@ Premium came from removing and aligning, not from adding effects.
 - **Look-alike labels**, such as "Meal" and "Your own recipe" in one menu.
 - **A disclaimer box** that is bigger than the content it qualifies.
 - **Mystery buttons**, such as an icon-only control on a main screen that a newcomer cannot name.
-- **Warning signs on information**, such as a warning glyph on a row that only says what an item contains.
+- **Warning signs on information**, such as a warning glyph on a row that says what an item contains or that it clashes with a rule the person set.
 - **An empty state on its own grid**, centred or inset differently from the filled screen.
 
 ## Clean and fun together
