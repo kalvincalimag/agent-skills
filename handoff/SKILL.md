@@ -112,6 +112,20 @@ Then tick off the inventory from Part 2. Each item now lives in a named file, or
 
 Never store a secret in the brain. Say where it lives instead, if the brain's rules allow that.
 
+## Review the writeback
+
+Run this review when the writeback records a decision, a plan, a strategy, or an answer from another person. Skip it for a small factual update. Its purpose is precise notes, not more notes.
+
+Give a reviewer with no stake in the text the changed notes and the source: the user's own messages, with secrets removed. Have it try to disprove the notes on three dimensions:
+
+- **Coverage.** Is anything missing that would change what a later agent does? That includes a decision, the reason behind it, or the product intent.
+- **Drift.** Would a clean-slate agent do the right thing from the notes alone? Look for an older note that still says the opposite, a step with no clear finish, and an approval that reads wider than it was given.
+- **Fidelity.** Does each note say what was meant, after several retellings? Look for a suggestion recorded as a decision, a relayed statement recorded as first-hand, a lost caveat, and a wrong date or name.
+
+Use two reviewers when the session was long. The one that checks drift must not see the conversation.
+
+Require a quote from both the source and the note for each coverage or fidelity finding, and a file and line for each drift finding. Grade with the rubric in Part 5. Check each finding yourself, then fix the P0 and P1 findings by correcting or cutting text before adding any. One round is enough unless a fix changed a decision's meaning. If no reviewer can be started, check the three dimensions yourself and say so.
+
 ---
 
 # Part 4. Write the pickup note

@@ -42,7 +42,7 @@ Then tick off the inventory. Every item now lives in a named file, or you droppe
 
 ## 4. Check and deliver the writeback
 
-Run the checks the brain's `AGENTS.md` names, plus `git diff --check`. Stage only this session's files and review the staged diff. Deliver as the brain's rules and the user's standing instructions say, for example a branch, a pull request, and a merge once its checks pass. Then read the result back from the remote: the merge commit, or the pushed branch and its open pull request.
+Run the writeback review in `handoff` Part 3 when the writeback meets its condition. Then run the checks the brain's `AGENTS.md` names, plus `git diff --check`. Stage only this session's files and review the staged diff. Deliver as the brain's rules and the user's standing instructions say, for example a branch, a pull request, and a merge once its checks pass. Then read the result back from the remote: the merge commit, or the pushed branch and its open pull request.
 
 ## 5. Clean up
 
