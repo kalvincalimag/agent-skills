@@ -25,6 +25,7 @@ Reusable skills in the open [Agent Skills](https://agentskills.io) format. They 
 | `standup` | Spoken standup updates, written to the user's standup block |
 | `digest` | One-screen session recap: what was asked, what's done, what's left, what's waiting on the user |
 | `wrap-up` | Explicit-only session close: sync durable knowledge to the brain, clean up, report whether it is safe to close |
+| `dimensional-adversarial-review` | Explicit-only review of one thing on a few named dimensions, with evidence for every finding |
 | `new-brain` | Create a local knowledge brain from brain-template, improving the template first |
 | `sync-skills` | Sync the skills folder with this repository, and check every skill |
 | `disk-cleanup` | Free disk space safely: measure first, keep live and unsaved work, list the user's choices |
