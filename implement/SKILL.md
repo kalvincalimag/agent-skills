@@ -97,6 +97,7 @@ The user wants implementation streamlined: work that does not depend on other un
 - **Use background work for anything slow.** Full test suites, mutation runs, CI watches, deploy waits, reviews and writebacks run in the background while the main thread keeps building.
 - **Keep integration in the main thread.** The main thread re-reads every worker's diff, runs the combined checks, and owns the result. A worker's "done" is a claim to verify, per `verify` 1.4.
 - **Do not parallelize what is sequential.** A unit that needs another unit's output, or one small enough that briefing costs more than doing, stays in the main thread. `plan` B2 has the full test, including shared files and merge cost.
+- **Check again at every checkpoint.** What is independent changes as work lands, so the plan's lanes are a starting point, not the whole answer. A checkpoint is any of these: a unit passes its gate or merges, an answer or approval arrives, a worker finishes, or a wait begins, such as CI, a deploy, a review or the user's reply. At each one, run `plan` B2's test again on the remaining work, and start each unit that now passes it. Start nothing that fails it: work that writes files a running unit writes, depends on the pending result or an open decision, or exists only to keep workers busy. When nothing passes, start nothing and do not report it.
 
 If the session only allows subagents when the user asks, this standing preference is that request for implementation work.
 

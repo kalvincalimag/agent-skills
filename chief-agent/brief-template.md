@@ -33,7 +33,7 @@ Candidate parallel workstreams:
 - <A check the agent can run or observe, with the result that proves the objective.>
 
 ## Parallel execution and subagent autonomy
-You are authorized and encouraged to run subagents in parallel for independent workstreams, such as auditing separate repositories or services, researching distinct subsystems, or making implementation and documentation changes that do not overlap. Keep coordination, integration, and conflict resolution in your own session.
+You are authorized and encouraged to run subagents in parallel for independent workstreams, such as auditing separate repositories or services, researching distinct subsystems, or making implementation and documentation changes that do not overlap. Keep coordination, integration, and conflict resolution in your own session. At every checkpoint (a merge, a passed gate, an answer from the user, a finished worker, or the start of a wait), check again for work that is now independent and does not conflict with anything running, and start it. Start nothing just to keep work running in parallel.
 
 ## Brain write-back
 <Where to record key findings, architectural decisions, and changes in the brain, following the brain's own rules. Write "Not applicable" when the mission has no brain.>
