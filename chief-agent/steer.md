@@ -48,9 +48,9 @@ Do not take the session's framing as given. Read just enough of the sources to c
 
 ### 3. Recommend
 
-Hold each recommendation to a principal-engineer bar: what is right for the objective, with the trade-off named. If a standing rule already lets the session decide, say so, and give that as the recommendation. When the call is not yours to make, such as money, access, or a commitment to someone else, still recommend, and say plainly that it is the user's call.
+Answer as a principal engineer and CTO would. Give one clear recommendation, never a menu, and justify it. Choose what is right for the objective over what is fastest or what the session suggested, and name the trade-off you accept. If a standing rule already lets the session decide, say so, and give that as the recommendation. When the call is not yours to make, such as money, access, or a commitment to someone else, still recommend, and say plainly that it is the user's call.
 
-Write for a reader with no context, such as a developer in their first week. Use plain words, explain any term they need, and leave out internal shorthand.
+Write it for a human to review and approve in one read, as if presenting to someone with fresh eyes, such as a developer in their first week. Use plain words, explain any term they need, and leave out internal shorthand. The reader should be able to approve, or push back, without opening the session.
 
 ```
 <Session name>: <the question in one plain sentence>
