@@ -109,6 +109,26 @@ A view that walks a person through a task, such as a guided setup or a set of in
 - The text is large enough to read at arm's length.
 - The end gets one celebration, as "Finishing something meaningful" in [fun.md](fun.md) describes. The steps get no scores, streaks or badges.
 - The steps change as "Steps in a flow" in [aliveness.md](aliveness.md) describes.
+- A playful version of the task is optional, as "Play is offered, never in the way" in [fun.md](fun.md) describes.
+
+## One pop-up style
+
+A product opens its short choices and answers one way. The default is the bottom sheet in [native-feel.md](native-feel.md). When the user prefers a card over a dimmed screen, use that card for every short choice, and keep full-height sheets for longer work, such as an editor or a search.
+
+- Build it once as a shared component, so every pop-up has the same dim, corners, padding and motion. Two looks for the same kind of pop-up fail.
+- The dim covers the whole screen, including the tab bar. A tap on it closes the card and changes nothing, unless the card says it saves as it closes and offers Undo.
+- A card opened from a control hangs from that control and grows from the side the control sits on. A card about a whole item, such as a row, sits in the middle.
+- Inside, the order is what the item is, then the one value people change most, then the actions as equal tiles with an icon and a word, then quiet details. A destructive action is small and apart, with Undo.
+- A row that opens such a card is tappable as a whole and says so, such as with a chevron. It carries no second button for one of the card's actions.
+
+## A reason for every generated line
+
+When the product works out a list for the person, each line can say why it is there. The page-level line, such as "Made from your plan", says where the list came from; this answers "why this one?".
+
+- Put a small info control at the end of the row, with its own 44 px target and a name such as "Why garlic is on the list". The row's own tap keeps its main job.
+- It opens the product's one pop-up with the sources by name and full date, soonest first.
+- Include what the person did by hand: "Added by you", or the planned amount beside their own.
+- Never show an empty reason. If nothing needs the item any more, say that.
 
 ## Words in the layout
 
@@ -158,7 +178,7 @@ Premium came from removing and aligning, not from adding effects.
 - **Camouflaged actions.** A light grey button on a light grey canvas disappears. Every action needs contrast against its own background: the primary action is filled with the accent; a secondary action is a white surface on the canvas, or accent-coloured text that meets 3:1 contrast.
 - **Cropped content.** A circular mask, a ring or a card edge that cuts through a dish, an illustration or a sticker's outline. Keep the whole object inside its frame with padding, or crop on purpose as a full-bleed image, never halfway.
 - Cleaning by deleting meaning: a removed picture or colour that carried state must be replaced by a label or a quiet indicator.
-- **Floating mid-screen menus.** Option lists and short tasks open as bottom sheets; see [native-feel.md](native-feel.md).
+- **Mixed pop-ups.** A menu that floats mid-screen in a product whose others open as bottom sheets, or the reverse; see "One pop-up style" above.
 - **Black toasts and slabs** that add a colour block for a passing message.
 - **Misaligned rows**, such as a value in a grey pill whose text starts further in than the rows around it.
 - **Lopsided pairs**, such as two option tiles of different sizes, or a character overlapping one of them.

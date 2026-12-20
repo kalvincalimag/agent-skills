@@ -81,6 +81,7 @@ Keep these screens calm: one picture style, one accent and no mascot where the r
 
 - **Frequency decides.** Use the frequency table in [aliveness.md](aliveness.md). Frequent actions stay fast, and their fun is a crisp response, not a show. Bigger moments are for rare events.
 - **Clarity first.** Every playful control keeps a plain label and a familiar fallback, such as typing a number.
+- **Play is offered, never in the way.** When a useful task gets a playful version, such as a guided mode that animates each step, the plain version stays the default and one tap away. Both hold the same information, and leaving the playful one keeps the person's place. Nobody has to play to finish the task, and turning it down is never mentioned again.
 - **No pressure.** No streaks, scores, badges, leaderboards, guilt or loss framing unless the approved requirements include them. Fun serves the user's own goals, never the product's metrics.
 - **One burst, at a true milestone.** The finishing moment in the table above is small: a check, a haptic, a reaction. A burst, such as confetti, is bigger, and the default is none. A product may name one milestone, such as finishing the first-run walkthrough, and give it a single short burst. The burst plays once, never loops, and is skipped under reduced motion.
 - **Honest.** Playful visuals never distort numbers, results or what an action costs.

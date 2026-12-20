@@ -31,7 +31,7 @@ Score them in this order and fix failures before moving on.
 - The first screen makes the product's purpose and benefit clear.
 - The next action is obvious without instructions.
 - The product assumes no prior industry or technical knowledge.
-- Anything the product built automatically says what it was built from, on the screen where it appears.
+- Anything the product built automatically says what it was built from, on the screen where it appears, and each line of a generated list can show its own reason.
 - An AI feature shows one obvious action, with its limits already filled in as plain facts.
 - An introduction or walkthrough, when present, passes the checks under "Introduction and walkthrough" in [novice-usability.md](novice-usability.md).
 
@@ -77,7 +77,7 @@ Score them in this order and fix failures before moving on.
 - Focus, pressed, selected, disabled, and keyboard behavior are covered where relevant, and hover on pointer devices.
 - Phone screens follow [native-feel.md](native-feel.md):
   - each choice uses the control that matches it;
-  - menus and options open as bottom sheets;
+  - menus and options open as bottom sheets, or all in the product's one other pop-up style, as "One pop-up style" in [clean.md](clean.md) describes;
   - lists, switches, navigation buttons and date strips follow the platform.
 - Signature elements the user likes are kept.
 
