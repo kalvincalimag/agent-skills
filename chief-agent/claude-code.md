@@ -32,3 +32,19 @@ claude --bg --name "<X-AGENT-NAME>" "<the brief>"
 ```
 
 Write the brief to a temporary file first and pass its contents, so that quotes in the brief survive the shell. Remove the file afterward. The command prints the session id, which `claude attach` takes. Give that id to the user in the dispatch confirmation.
+
+## Read a session's transcript, when steering
+
+Each local session writes its transcript as a JSON Lines file under the Claude configuration folder: `projects/<project folder>/<session id>.jsonl`. The project folder is the session's working directory with path separators replaced by hyphens. Find the file by the session's name or a phrase from its latest message. Search only the newest files and only their last few megabytes: transcripts grow past 50 MB, and a full-file search floods this session's context.
+
+Run [pending.js](pending.js) with Node:
+
+```bash
+node pending.js <transcript.jsonl> [since ISO time] [tail megabytes, default 8]
+```
+
+It reads only the end of the file and prints every question tool call with no answer yet, with its options; the session's assistant messages since the given time, so a question asked in plain text shows; and the time of its last activity. Write its output to a scratch file and read the tail of that file.
+
+For a cloud session, read its events through the remote-session tool if one is connected. Otherwise ask the user to paste its latest question.
+
+For `steer every <interval>`, create a session-only recurring schedule with `CronCreate` whose prompt is `steer`, plus any session names. Cancel it with `CronDelete` on `stop steering`.

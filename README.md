@@ -30,8 +30,7 @@ Reusable skills in the open [Agent Skills](https://agentskills.io) format. They 
 | `sync-skills` | Sync the skills folder with this repository, and check every skill |
 | `disk-cleanup` | Free disk space safely: measure first, keep live and unsaved work, list the user's choices |
 | `demo-recording` | Demo videos for any project: a polished showcase and a continuous audit from one capture, rendered at 1080p60 with honest labels |
-| `chief-agent` | Explicit-only delegation mode: review a rough braindump, draft a mission brief, and send it to a specialist agent session after approval |
-| `chief-agent-steer` | Explicit-only: find questions other agent sessions are waiting on and give the user a clear recommendation and a reply to paste for each |
+| `chief-agent` | Explicit-only delegation mode: review a rough braindump, draft a mission brief, and send it to a specialist agent session after approval; `steer` recommends answers to questions those sessions are waiting on |
 
 ## Install
 
