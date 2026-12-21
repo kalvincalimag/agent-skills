@@ -75,7 +75,7 @@ Score them in this order and fix failures before moving on.
 - Every icon-only button passes "Icon-only buttons" in [clean.md](clean.md): a newcomer can name it without a label, it has an accessible name, and a destructive one cannot fire by accident.
 - Each action has one home, and a settings screen repeats no create action.
 - Focus, pressed, selected, disabled, and keyboard behavior are covered where relevant, and hover on pointer devices.
-- Phone screens follow [native-feel.md](native-feel.md):
+- Phone app screens follow [native-feel.md](native-feel.md):
   - each choice uses the control that matches it;
   - menus and options open as bottom sheets, or all in the product's one other pop-up style, as "One pop-up style" in [clean.md](clean.md) describes;
   - lists, switches, navigation buttons and date strips follow the platform.
@@ -98,7 +98,7 @@ Score them in this order and fix failures before moving on.
 
 ### 10. Accessibility and context
 
-- Contrast, text size, target size, focus order, and keyboard access meet the platform standard.
+- Ordinary text, including secondary actions, generally meets 4.5:1 on its rendered surface. Contrast, text size, target size, focus order, and keyboard access meet the platform standard.
 - Meaning does not depend on color, sound, motion, or gesture alone.
 - The design supports the expected input methods and one-handed use when relevant.
 
@@ -122,15 +122,15 @@ Score them in this order and fix failures before moving on.
 - Every screen passes the chore test in [fun.md](fun.md), or its record says why no fun move fits.
 - Inputs, decisions, empty states, waits, finishes, repeated chores and mistakes use a fun move that adds value.
 - No fun move breaks the guardrails in [fun.md](fun.md): it stays fast, clear, honest, accessible and free of pressure.
-- Setup and choice screens show the real things as pictures, as "Turn forms into pictures" in [fun.md](fun.md) describes, not rows of labels and values.
+- Where pictures help the choice, setup and choice screens show the real things, as "Turn forms into pictures" in [fun.md](fun.md) describes, not rows of labels and values.
 
 ### 14. Calm and clean
 
-- Resting screens meet the targets in [clean.md](clean.md), or the record names the reason: strong edges 7% or less, quiet area 60% or more, pictures 4 or fewer, outlines 3 or fewer, text sizes 5 or fewer, one level of cards.
-- Each screen has one hero and one signature identity element, not several competing blocks.
-- Type follows "Soft type" and icons follow "Soft icons" in [clean.md](clean.md) on every screen, and settings rows have aligned leading icons. In each group one line leads, and what matters still stands out in a blurred screenshot.
+- Resting screens are calm for their kind. The measures in [clean.md](clean.md) are a diagnostic for finding busy screens, and a missed number alone does not lower the score.
+- Each screen has one lead element or group, and its identity comes from one signature element, not several competing blocks.
+- Type follows "Soft type" and icons follow "Soft icons" in [clean.md](clean.md) on every screen, and leading icons, where used, are aligned. In each group one line leads, and what matters still stands out in a blurred screenshot.
 - Any full-screen color or item color follows "Color with a job" in [house-style.md](house-style.md): one hue on a rare screen, and an item's color only behind its picture and the same everywhere.
-- A resting screen can be understood without reading a sentence: labels, numbers, pictures and structure carry the workflow.
+- A resting screen carries no more text than its task needs: labels, numbers, pictures and structure carry the workflow.
 - No action is camouflaged against its background, and no picture is cropped by a mask, ring or card edge.
 - Every screen passes "Align and balance" in [clean.md](clean.md):
   - one left edge inside each card or sheet, and one side margin;
@@ -138,7 +138,7 @@ Score them in this order and fix failures before moving on.
   - no dead space or floating cards;
   - no clipped text;
   - empty states on the filled state's grid.
-- Labels pass "Words in the layout": no look-alike options, no empty placeholder rows, one-line disclaimers, consent as a line where a line does the job, "None" last, and whole words that name the person's intent.
+- Labels pass "Words in the layout": no look-alike options, no empty placeholder rows, disclaimers as brief as their duty allows, consent as a line where a line does the job, "None" last, and whole words that name the person's intent.
 - A step-by-step task view shows one step at a time with visible progress, as [clean.md](clean.md) describes.
 
 ## Interaction gate

@@ -20,7 +20,7 @@ Use a fresh reviewer who did not create the design. Give them:
 - the approved product requirements, as a short summary when the documents are long
 - the target user and main task
 - the supported platforms and important limits
-- the user's recorded taste and rejected examples from the project's notes, which are part of the brief
+- the user's recorded taste and rejected examples from the project's notes, and the references they supplied in this session, which are part of the brief
 - the screens exported as image files with annotations hidden, so they review exactly what a user sees, plus the editable artifact or working product
 
 Ask for their first-look answers word for word, before they see the other screens, and ask for the report format in "Report evidence" below.
@@ -68,15 +68,15 @@ Look for counterexamples to every claim the design makes.
 
 ### Clean
 
-- Measure the busiest everyday screens against the targets in [clean.md](clean.md), and list what makes each miss.
-- Look for camouflaged actions, cropped pictures, outlines and nested cards that could become fills and spacing, and more than one saturated block per screen.
+- Use the measures in [clean.md](clean.md) to find the busiest everyday screens. Report what costs the person effort or clarity, not the number.
+- Look for camouflaged actions, cropped pictures, containers, outlines and shadows that spacing could replace, and more than one saturated block per screen.
 - Check that the clean pass left one signature identity element on every screen.
 
 ### Native feel and alignment
 
-- Check every phone screen against [native-feel.md](native-feel.md). Look for:
+- Check every phone app screen against [native-feel.md](native-feel.md). Look for:
   - menus floating mid-screen;
-  - glyphs inside circles;
+  - glyphs in circles that neither the platform nor the product uses;
   - the wrong control for a choice;
   - repeated weekday rows;
   - decorated calendar cells.
@@ -91,7 +91,7 @@ Look for counterexamples to every claim the design makes.
 
 ### Interaction, motion, and accessibility
 
-- Check touch, pointer, keyboard, focus, screen-reader meaning, reduced motion, zoom, and non-color cues where relevant.
+- Measure text contrast on the rendered surfaces, secondary actions included. Check touch, pointer, keyboard, focus, screen-reader meaning, reduced motion, zoom, and non-color cues where relevant.
 - Look for controls that appear interactive but are not, or work only through a hidden gesture.
 - Put every animation through the gate in [aliveness.md](aliveness.md). Flag motion on high-frequency actions, motion without a named purpose, missing press feedback, entrances from nothing, ease-in curves, and interface animation over 300 ms.
 - Check whether motion delays the task, loses context, or hides the final state.

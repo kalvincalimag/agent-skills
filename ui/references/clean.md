@@ -21,22 +21,22 @@ Two clean reference apps, a travel booking app and an alarm app, were measured a
 | Levels of nested cards | 1 | up to 4 |
 | Visible text | 0–1 short lines; mostly labels, numbers and data | about 400 characters, many full sentences |
 
-A clean pass on the draft lowered strong edges to about 7.5% and raised quiet area to about 59%, and the user preferred the result at once. Treat the targets below as review gates, not as style.
+A clean pass on the draft lowered strong edges to about 7.5% and raised quiet area to about 59%, and the user preferred the result at once. Treat the numbers below as prompts for a closer look, not as pass marks.
 
-The numbers come from consumer phone screens. On another kind of surface, keep the principles and take the numbers from the product's own best screens. A dense professional tool needs tight rows and more text. A high-contrast theme needs visible edges. A safety-critical action needs explicit wording. Record that as the reason for the missed target.
+The numbers come from consumer phone screens. On another kind of surface, keep the principles and take the numbers from the product's own best screens. A dense professional tool needs tight rows and more text. A high-contrast theme needs visible edges. A safety-critical action needs explicit wording. Each of these is a sound reason to miss a number.
 
 ## Principles
 
-1. **Neutral canvas, soft surfaces.** Use a near-white neutral canvas with no tint, such as `#FAFAFA`, and pure white cards. Separate them with generous rounded corners and a barely visible shadow, about 1 to 2 px of offset at 3 to 4% black, never with outlines or heavy shadows. Every card edge must still be visible at arm's length; if cards merge into one white sheet, strengthen the shadow slightly rather than darkening the canvas or adding a border. A warm beige or sepia canvas beside white cards reads as old paper.
-2. **One hero per screen.** One element is clearly the largest: a number, a route, the dish for tonight, the time. Everything else is small and light. Large type can be a lighter weight. Do not fix weak hierarchy by making every heading bolder.
+1. **Neutral canvas, quiet surfaces.** Without a brand canvas, start near-white with no tint, such as `#FAFAFA`. When a surface has to stand apart, use the lightest means that works in this product: a step in tone, a hairline, a corner radius, or a faint shadow of about 1 to 2 px offset at 3 to 4% black. One is often enough. Its edge must still be visible at arm's length, so strengthen it if surfaces merge.
+2. **One hero per screen.** One element or coherent group clearly leads: a number, a route, the time, or a collection or comparison when that is the task. Everything else is quieter. Large type can be a lighter weight. Do not fix weak hierarchy by making every heading bolder.
 3. **One accent for action and state.** One accent colour marks the primary action and the current state. The identity colour may appear as one signature surface on a screen, such as the product's own material. It never appears as several competing colour blocks.
 4. **Pictures where the content is the subject.** Use pictures in a hero, a picker, a gallery, an empty state or a finishing moment. Leave them off list rows, section labels and buttons, where text and a quiet control are faster to scan.
-5. **No outlines by default.** Cards, chips and pills use fills, not borders. Keep strokes only for controls that need them, such as checkboxes, inputs and selected states. Use dashed borders only for drop targets. Use shadows only for floating layers, such as a tab bar, a sheet or a toast.
+5. **Few outlines and shadows.** Use a stroke where it does a job, such as on checkboxes, inputs, selected states, dense tables and high-contrast themes. Dashed borders suit drop targets. Shadows belong mainly to floating layers, such as a sheet or a toast; a resting card needs one only when tone and space do not separate it.
 6. **One level of cards.** Cards sit directly on the canvas. Inside a card, group with spacing and hairline dividers, not with another card.
 7. **Few, soft text styles.** Use four or five sizes per screen and two or three weights. Secondary text uses one grey. See "Soft type" below.
-8. **Few shapes.** Use two or three corner radii (card, control, pill), and one icon style per role, as "Soft icons" below describes.
-9. **Quiet space is a feature.** At least 60% of a resting screen should be quiet.
-10. **Show the workflow, don't explain it.** People skim; they do not read sentences. On a resting screen use no sentences and at most one short line of 8 words or fewer, only where it prevents a mistake. Titles are 1–4 words, labels and buttons 1–3 words, and metadata is short tokens ("2 servings · 25 min", "12 items"). Let structure, position, pictures, numbers, checkmarks and a step guide carry the meaning. Delete instructions such as "Tap a dish to…" when the control already shows it. Put no explanatory text above a search field or a picker. If a screen needs a paragraph to explain itself, the control is unclear, so fix the control. The one short line may say where an automatic result came from, as "Make the plain journey work first" in [design-direction.md](design-direction.md) requires. Sheets get a short title and options of 2–5 words; money, health and safety keep each price, date, limit and consequence, as one short line, not a paragraph.
+8. **Few shapes.** Use two or three corner radii at most, and one icon style per role, as "Soft icons" below describes.
+9. **Quiet space is a feature.** On a consumer phone screen, about 60% quiet is a useful guide.
+10. **Show the workflow, don't explain it.** People skim; they do not read sentences. Keep text on a resting screen to what the task needs. As a guide, that is one short line where it prevents a mistake, titles of 1–4 words, labels and buttons of 1–3 words, and metadata as short tokens ("2 servings · 25 min", "12 items"). Let structure, position, pictures, numbers, checkmarks and a step guide carry the meaning. Delete instructions such as "Tap a dish to…" when the control already shows it. If a screen needs a paragraph to explain its controls, look at the controls first. The one short line may say where an automatic result came from, as "Make the plain journey work first" in [design-direction.md](design-direction.md) requires. Money, health and safety keep every price, date, limit and consequence in explicit wording, however long that needs to be.
 11. **Warning signs are for stopping someone.** A marker on content that informs, even about a clash with something the person told the product, such as a restriction or a limit they set, is not a warning. Show it calmly and unmistakably: the thing itself (its picture, its first letter or its name) with a clear "not this" treatment, such as a ring and slash in the accent colour, and its name where there is room. A marker that only describes, such as "made with Y", is a quiet indicator in the secondary grey. Keep the warning glyph for what really stops or fails: a destructive action, an error, a blocked step. A warning on every row teaches people to ignore the one that matters.
 
 ## Align and balance
@@ -56,7 +56,7 @@ The numbers come from consumer phone screens. On another kind of surface, keep t
 Soft type is slightly smaller and lighter than a platform's defaults, so the screen reads as calm rather than loud. Bold is a tool for hierarchy, not a default.
 
 1. **Regular is the base.** Body text, descriptions, and secondary lines are regular weight. Row and card titles are medium or semibold. Bold, or heavier, is kept for the page title and for one emphasized word in a line, such as a greeting in regular weight with only the person's name in bold.
-2. **One step smaller.** Set list titles and body text one step below the platform's default size, and secondary text one step below that. Never go below the platform's minimum for legible secondary text, and keep dynamic type working.
+2. **Sized for the reader.** Start from the platform's default sizes. Where they feel heavy on a consumer screen, one step smaller is an option. Keep them, or go larger, for older readers, outdoor use or reading at a distance. Never go below the platform's legible minimum, and keep dynamic type working.
 3. **Grey, not thin.** Make secondary text quieter with one grey, not with a lighter weight. Thin weights blur at small sizes.
 4. **Labels above titles.** A small date or section label above a title is uppercase or small caps with a little tracking, in the secondary grey.
 5. **Review the whole app.** Change type in the shared text styles, then check every screen. A heavier style left on one screen reads as a mistake once the rest are soft.
@@ -64,13 +64,13 @@ Soft type is slightly smaller and lighter than a platform's defaults, so the scr
 
 ## Soft icons
 
-Icons should feel friendly, not aggressive: rounded, open, and consistent.
+Use the product's own icon set when it has one. Otherwise start from icons that feel friendly: rounded, open, and consistent.
 
 1. **One style per role.** Control glyphs, in the tab bar, header, and buttons, are rounded line icons. Row and category icons, at the start of a list row, may be soft duotone shapes: the accent at full strength over a light tint of the same hue, with no outline. Never mix the two styles within one role.
 2. **One stroke.** Line icons share one stroke weight, about 1.5 to 1.75 px at 24 px, with round caps and joins and rounded corners. No sharp spikes or heavy fills on controls.
 3. **One size per role,** inside a fixed square box, so icons of different shapes have the same visual weight and their labels line up.
 4. **Tinted, not black.** Control glyphs take the accent or the text grey. Pure black at full weight is reserved for the one glyph that must dominate, such as a floating add button.
-5. **Header actions grouped.** Two or three header actions share one rounded capsule, instead of each sitting in its own circle.
+5. **Header actions grouped.** Two or three header actions read as one group, such as in one shared capsule, instead of each sitting in its own circle.
 
 ## Icon-only buttons
 
@@ -83,7 +83,7 @@ An icon can replace a text button and save space, but only where the icon explai
 
 ## Leading icons in settings and profile rows
 
-Rows in a settings, profile, or plan list each get a leading icon, so the list can be scanned by shape before reading.
+Leading icons can help people scan a settings, profile, or plan list by shape before reading. When a list uses them:
 
 - Every row in the group gets one, or none does. A group that mixes rows with and without icons breaks its left edge.
 - The icons sit in a fixed-width column, centered vertically on the row's title, or on the title and subtitle together when there is a subtitle. All titles start at the same inset after the column.
@@ -140,12 +140,14 @@ When the product works out a list for the person, each line can say why it is th
 2. **Context once.** Put shared context in the title, such as the day being edited, and keep each option short. Do not repeat the context in every option.
 3. **No empty placeholder rows.** When a global add action exists, a screen shows only what is there. It does not show a row per empty slot with its own "Add".
 4. **Small beside large.** A badge or quick link, such as "Today", is smaller than the text it sits beside. Put it in a quiet neutral pill, and darken the accent if the pill lowers the contrast.
-5. **Disclaimers are one line.** A legal, medical or money disclaimer is one short line in secondary text next to what it qualifies. Never make it a block that takes a large share of the screen.
+5. **Disclaimers are brief and close.** Put a legal, medical or money disclaimer next to what it qualifies, as short as its duty allows, often one line. Never shorten away a required or safety-relevant statement.
 6. **Consent is a line, not a tick box.** When one line of text does the same job, an age floor or an acceptance of terms is one quiet line beside the links to the terms, on every sign-in route, such as "By continuing, you confirm you meet the age limit and accept the Terms". A tick box that must be ticked before the buttons work is friction. This is a design rule, not legal advice. The product's legal documents must say what the screen says, and where the requirements call for an explicit tick, keep it.
 7. **"None" goes last.** In a list of choices, an answer that means "none of these" sits at the bottom, after the real options. It is the way out, not the lead.
 8. **Whole words, short verbs, the person's intent.** Spell a name out when there is room, such as a full weekday in a heading, and abbreviate only where space forces it, as in a week strip. Use the shortest verb that is still clear, such as "Add" in place of "Create new". Name an action by what the person wants to do, not by the object it opens, such as "Invite someone" in place of "Members".
 
 ## Small parts, finished
+
+These are worked examples of a finished part, for a product that uses the part and has no treatment of its own.
 
 - **Light confirmations.** A toast after an action is a white surface with a soft shadow, a small success mark and the accent action, such as Undo. A dark slab adds a new colour block to the screen.
 - **A floating tab bar.** A rounded capsule above the content with a hairline highlight on its edge. The selected tab sits on a soft neutral pill behind its icon and label, with the icon in the accent. The pill glides between tabs, as "Fluid navigation" in [aliveness.md](aliveness.md) describes.
@@ -171,6 +173,8 @@ Premium came from removing and aligning, not from adding effects.
 
 ## Things to avoid
 
+These are common causes of noise. A product's own system may use one on purpose.
+
 - A tinted canvas, warm or cool, under white cards.
 - More than one saturated block on a screen, or a dark slab on every screen. A rare one-hue screen is the exception; see "Color with a job" in [house-style.md](house-style.md).
 - Tags, pills or chips in a third colour that exists only to decorate.
@@ -179,7 +183,7 @@ Premium came from removing and aligning, not from adding effects.
 - Several bold headlines competing on one screen.
 - Sentences that explain what the layout already shows, helper paragraphs under titles, and labels longer than the thing they label.
 - A card inside a card inside a card.
-- **Camouflaged actions.** A light grey button on a light grey canvas disappears. Every action needs contrast against its own background: the primary action is filled with the accent; a secondary action is a white surface on the canvas, or accent-coloured text that meets 3:1 contrast.
+- **Camouflaged actions.** A light grey button on a light grey canvas disappears. Every action needs contrast against its own background: the primary action is the clearest one on the view, and the text of every action, secondary ones included, meets the text contrast standard, generally 4.5:1. This one is never a style choice.
 - **Cropped content.** A circular mask, a ring or a card edge that cuts through a dish, an illustration or a sticker's outline. Keep the whole object inside its frame with padding, or crop on purpose as a full-bleed image, never halfway.
 - Cleaning by deleting meaning: a removed picture or colour that carried state must be replaced by a label or a quiet indicator.
 - **Mixed pop-ups.** A menu that floats mid-screen in a product whose others open as bottom sheets, or the reverse; see "One pop-up style" above.
@@ -201,11 +205,11 @@ Resting screens stay calm. Fun lives in moments: choosing, finishing, first use,
 
 Measure at the target size with a screenshot, before and after:
 
-1. Strong edges: the share of pixels where an edge filter exceeds a fixed threshold. Target 7% or less on resting screens.
-2. Quiet area: the share of 10 px blocks whose luminance standard deviation is below 2. Target 60% or more.
-3. Count pictures, outlines (excluding checkboxes, inputs and selected states), text sizes, colour families, nesting depth and visible characters from the design file. Targets: pictures 4 or fewer except in pickers and galleries, outlines 3 or fewer, text sizes 5 or fewer, nesting 1, about 150 visible characters or fewer on a resting screen and no full sentences (lists may need more for their items).
+1. Strong edges: the share of pixels where an edge filter exceeds a fixed threshold. About 7% or less is typical of a calm consumer screen.
+2. Quiet area: the share of 10 px blocks whose luminance standard deviation is below 2. About 60% or more is typical.
+3. Count pictures, outlines (excluding checkboxes, inputs and selected states), text sizes, colour families, nesting depth and visible characters from the design file. Typical values: pictures 4 or fewer except in pickers and galleries, outlines 3 or fewer, text sizes 5 or fewer, nesting 1, about 150 visible characters or fewer on a resting screen (lists need more for their items).
 
-A screen that misses a target needs a reason, such as a picker, a gallery or a dense data view the requirements call for.
+A number outside these ranges says where to look. Change the screen only when the look finds something that costs the person effort or clarity.
 
 ## Clean an existing design
 

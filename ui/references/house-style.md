@@ -28,8 +28,8 @@ Use these only for a product with no tokens of its own. When the product has a d
 - `canvas/shape` `#D8D8D8` / `#2E2E2E`: large decorative shapes on the canvas.
 - `canvas/faint` `#BFBFBF` / `#4A4A4A`: faint decoration, and the dashed outline of a drop target.
 - `canvas/edge` `#E0E0E0` / `#333333`: hairline dividers between rows. Cards and chips get no outline.
-- `text/strong` `#111111` / `#F2F2F2` for headings, `text/body` `#6B6B6B` / `#A3A3A3` for body copy, and a quieter gray for metadata.
-- Shadows: edge (y 1, blur 3, black 4%) for cards resting on the canvas, soft (y 4, blur 16, black 6%) for floating bars and toasts, and lifted (y 12, blur 32, black 12%) for sheets and menus.
+- `text/strong` `#111111` / `#F2F2F2` for headings, `text/body` `#6B6B6B` / `#A3A3A3` for body copy, and a quieter gray for metadata. Every text color meets 4.5:1 on the surface it sits on. `text/body` in light mode does not on `canvas/sunken` or `canvas/shape`, so use `text/strong` there.
+- Shadows: where a surface needs one, edge (y 1, blur 3, black 4%) for a resting card that tone and space do not separate, soft (y 4, blur 16, black 6%) for floating bars and toasts, and lifted (y 12, blur 32, black 12%) for sheets and menus.
 
 The light `canvas/base` and `canvas/raised` values, and the edge shadow, were sampled from a reference the user chose for its soft neutral foundation. The other values, and every dark value, are derived, not sampled: no dark reference was given. Replace them with sampled values when the user supplies one.
 
@@ -48,20 +48,20 @@ When the user says the text feels bigger or smaller than a reference, measure in
 
 - **Accent:** the approved brand color. With no brand yet, propose one restrained accent that comes from the product's own world, and mark it as a hypothesis. A warm accent is one good option, not the default for every product.
 - **Type:** the brand's typeface, or a neutral sans such as Inter, or the platform's own. Keep weights and sizes soft as "Soft type" in [clean.md](clean.md) describes. Keep body lines to about 65 characters.
-- **Shapes:** when a card is needed, start at about 20 px corners on a consumer phone screen and much tighter in a dense tool. Use continuous corners where the platform supports them. Pill shapes are for controls that stand alone.
+- **Shapes:** when a card is needed, start at about 20 px corners on a consumer phone screen and much tighter in a dense tool. Use continuous corners where the platform supports them. A pill is one option for a control that stands alone, not the default shape for every button and chip.
 - **Icons:** rounded line glyphs for controls and soft duotone shapes for row icons, as "Soft icons" in [clean.md](clean.md) describes.
-- **Buttons:** one solid primary button filled with the accent, or near-black when the accent fails text contrast. A secondary action is a white surface on the canvas or accent-colored text with at least 3:1 contrast, never a light grey button on a light grey canvas.
+- **Buttons:** make the primary action the clearest one on the view, with the treatment that suits the product: an accent fill, near-black, a tonal fill, or strong text. A view with several equal actions, or a dense tool, may need no filled button. Secondary actions are quieter but still look like actions. All button text, secondary included, meets 4.5:1, and no button disappears into its background.
 - **Lists:** label left, muted metadata right, and hairline dividers between rows, in inset groups with headers above them, as [native-feel.md](native-feel.md) describes.
 
 ## Identity
 
 A calm, neutral screen can be polished and still look like any other product. Pick from these what suits the product and its brand. They are not a checklist.
 
-- **Edges without a dark canvas.** On the near-white base, cards stay distinct through their corners and the edge shadow. If the screen still reads as one white sheet, the fix is the identity elements below, such as a contrast tile or an accent mass, not a darker grey canvas.
+- **Edges without a dark canvas.** On the near-white base, a card that is needed stays distinct through tone, a corner, a hairline or a faint shadow. If the screen still reads as one white sheet, try hierarchy, spacing or an identity element below before a darker grey canvas.
 - **Own palette, borrowed qualities.** Neutrals may match a reference's exactly; they carry no identity. The accent and the contrast tile may not. If they match a reference's, the product reads as a replica. Change at least the contrast tile to a color from the product's own world, such as a leaf, a material, or a place, and borrow a second illustration color from the subject.
 - **Contrast tiles.** Dark tiles in the product's own deep color, with near-black only as a last resort. Each has a short title, a one-line state, and one large object from the product's world. When the direction has a material, give the tile a faint cue from it, such as leaf veins, wood grain, or paper fibre, so it reads as a surface rather than a slab. Use one as the screen's single hero, or as one surface holding a list of choices, such as an add menu. Text carries the meaning and the object carries identity. Avoid grids of identical dark tiles, and do not copy a reference's tile signature, such as its tilt-and-crop of flat art. Keep settings and profile pages as rows, with at most one block that has a product-specific picture.
 - **One imagery style, inside tiles too.** A second, flat interface style doubles the system and tends to look like whichever reference it came from.
-- **Accent as mass.** Use the accent on few elements per screen, but give those elements mass: the primary button, the current-day or current-item marker, selected chips and segments, an active toggle, or a progress ring. Keep destructive actions out of the accent's job: a red text row with an icon and Undo, not a second full-width button.
+- **Accent as mass.** Use the accent on few elements per screen, but give those elements mass, such as the primary button, the current-day or current-item marker, selected chips and segments, an active toggle, or a progress ring. Keep destructive actions out of the accent's job: a red text row with an icon and Undo, not a second full-width button.
 - **Hero numeral.** When a number drives the next action, such as a time, a count left, or a stepper value, give the card one large, heavy number with a small sentence-case label. Never more than one per card. Put a plain-language verdict as the headline above any numbers.
 - **Labels from the product's world.** A small label above a card's heading names the card, such as "Tonight" or "This week". When the direction has a concept, style the label from it. Otherwise use quiet type. Never use a generic solid-accent pill. It is a label, never a score or status badge.
 - **Bento rhythm.** Vary the shapes down a screen, mixing full-width cards, 2-up tiles, and small pills, so no screen is a stack of identical white cards.

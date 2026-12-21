@@ -2,7 +2,7 @@
 
 Read this after the plain journey passes the beginner check and the identity is in place.
 
-Polish makes a product feel finished. Fun makes it feel good to use. A design can be calm, clear and polished and still feel like a chore. This reference finds those moments and makes them lighter, without making them slower or less clear.
+Polish makes a product feel finished. Fun makes it feel good to use. A design can be calm, clear and polished and still feel like a chore. This reference finds those moments and makes them lighter, without making them slower or less clear. It is written for consumer products. In a professional or safety-critical tool, the answer to a chore is usually fewer steps and a crisp response.
 
 ## What fun means here
 

@@ -40,7 +40,7 @@ If no brief exists, offer a short working brief for approval. It names the main 
 
 Keep intake short. Ask no more than three grouped questions, recommend defaults, and defer details that do not block the first useful design.
 
-Find the user's design taste before choosing a visual direction: products or designs they admire, palette or canvas preferences, type or style preferences, and reference mascots when a mascot fits. Take taste only from the project's notes or knowledge base, including any reference images stored there and the verdicts recorded with them. Do not search for or read reference folders outside the notes. If the user points to one, ask them to add it to the notes first. If nothing is recorded, make taste one of the grouped intake questions: one to three references, what they like about each, and any palette or style preferences. Offer the house style as the default if they have none. Record the answers in the project's notes, if it keeps them, so later sessions do not ask again.
+Find the user's design taste before choosing a visual direction: products or designs they admire, palette or canvas preferences, type or style preferences, and reference mascots when a mascot fits. Take taste from references the user supplies in this session, such as images, links, recordings or a folder they point to, and from the project's notes or knowledge base, with the verdicts recorded there. Use supplied references right away; storing them first is not required. Do not go looking for reference folders nobody pointed to. If there is neither, make taste one of the grouped intake questions: one to three references, what they like about each, and any palette or style preferences. Offer the house style as the default if they have none. Record the answers in the project's notes, if it keeps them, so later sessions do not ask again.
 
 Define the beginner's goal in their own words, the first useful result, the minimum information they must provide, and any unfamiliar ideas that need explanation. Do not make users learn the product team's vocabulary before they can act.
 
@@ -62,7 +62,7 @@ Before exploring the visual direction, design the shortest understandable path f
 - Do not use onboarding text to explain an interface that should explain itself.
 - Never use a tour to rescue a confusing screen. If a screen needs one to be understood, fix the screen.
 - Selecting shows what was selected, in place. When the user picks a day, item, or filter, its contents appear at once in the most prominent slot of the same screen, without navigating away. A summary of the whole set moves below the picker rather than taking that slot.
-- First use opens the real product, with the navigation a returning user has, already filled with a clearly labelled sample to keep or clear.
+- First use opens the real product, with the navigation a returning user has, and shows what a finished result looks like. A clearly labelled sample to keep or clear does this well, except where sample records could be mistaken for real ones.
 - A personal introduction and an optional walkthrough of the main task may come before or on that first screen. They are two separate pieces with different jobs; see "Introduction and walkthrough" in [novice-usability.md](novice-usability.md).
 - Ask for an account when saving first matters, with a way to decline, unless the requirements need it earlier. See "First use without help" in [novice-usability.md](novice-usability.md).
 
@@ -135,7 +135,7 @@ Do not split a small correction or a single screen across workers. Without a par
 
 For a new consumer or lifestyle product without approved assets, give the direction a placeholder identity. Keep the name and logo understated so the work stays the loud part. Include a wordmark or logo idea, an app icon or product mark when relevant, the color and type approach, a concept-specific object or illustration style, a concise writing voice, and examples inside real screens. Mark placeholder identity work as a hypothesis until approved.
 
-Consider a mascot or recurring character unless that would be inappropriate. Give it useful jobs, such as guiding first use, explaining an unfamiliar idea, improving an empty state, helping with an error, or marking meaningful progress. Never use it as a random sticker or a substitute for clear design. Design the character itself with the `mascot-design` skill. If that skill cannot be invoked, read `../mascot-design/SKILL.md` from this skill's folder and follow it. This skill still decides where the mascot appears and what job it does there.
+Consider a mascot or recurring character when the brief, the brand or the audience suits one. Give it useful jobs, such as guiding first use, explaining an unfamiliar idea, improving an empty state, helping with an error, or marking meaningful progress. Never use it as a random sticker or a substitute for clear design. Design the character itself with the `mascot-design` skill. If that skill cannot be invoked, read `../mascot-design/SKILL.md` from this skill's folder and follow it. This skill still decides where the mascot appears and what job it does there.
 
 - If the screens have no mascot yet, place the recommended candidate on them until the user picks.
 - If they already show one, keep it until the user picks.
@@ -144,11 +144,11 @@ Consider a mascot or recurring character unless that would be inappropriate. Giv
 
 ## Keep resting screens calm and clean
 
-Read and apply [clean.md](clean.md) before identity and fun, and again before presenting. Resting screens get one hero, a neutral canvas, one accent, one level of cards, almost no outlines, and pictures only where the content is the subject. Keep one signature identity element per screen. Check every action for contrast against its own background, and every picture for cropping.
+Read and apply [clean.md](clean.md) before identity and fun, and again before presenting. As defaults, resting screens get one lead element, a neutral canvas, one accent, at most one level of cards, few outlines, and pictures only where the content is the subject. Keep one signature identity element per screen. Check every action for contrast against its own background, and every picture for cropping.
 
 ## Feel native on the platform
 
-Read and apply [native-feel.md](native-feel.md) for every phone screen. Use the platform's titles, grouped lists, sheets, switches, date strips and system greys. Match each choice to its control. Keep the signature elements the user likes, and ask before replacing one with a stock component.
+Read and apply [native-feel.md](native-feel.md) for every screen of a phone app. Unless the product has its own pattern, use the platform's titles, grouped lists, sheets, switches, date strips and system greys. Match each choice to its control. Keep the signature elements the user likes, and ask before replacing one with a stock component.
 
 ## Make it fun where it adds value
 
@@ -180,7 +180,7 @@ Before calling a direction approval-ready or a product polished, read and apply 
 
 Inspect the real artifact at the target size with annotations hidden. Judge layout from a full-size screenshot, because a downscaled render can hide a problem or invent one. Do not claim a design is intuitive from the designer's own review.
 
-Do not present a direction for approval if it needs a spoken explanation, hides the next action, depends on a hidden gesture, assumes unexplained knowledge, leaves results unclear, uses polish to hide an unfinished journey, makes a required input or decision feel like a chore when a move from [fun.md](fun.md) fits, misses the clean targets in [clean.md](clean.md) without a reason, camouflages an action against its background, crops content by accident, or has no recognizable identity beyond generic components.
+Do not present a direction for approval if it needs a spoken explanation, hides the next action, depends on a hidden gesture, assumes unexplained knowledge, leaves results unclear, uses polish to hide an unfinished journey, makes a required input or decision feel like a chore when a move from [fun.md](fun.md) fits, is cluttered enough to slow the task, camouflages an action against its background, crops content by accident, or has no recognizable identity beyond generic components.
 
 ## Report
 

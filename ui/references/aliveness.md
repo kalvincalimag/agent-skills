@@ -64,7 +64,7 @@ Keep interface animation under 300 ms unless a large surface needs more.
 
 ## Shape of the motion
 
-- **Press feedback.** Every pressable element scales to 0.95 to 0.98 while pressed. A floating glass control, such as a round main-action button, may instead swell slightly and brighten, as the platform's glass controls do.
+- **Press feedback.** Every pressable element answers the press. On touch, a scale of 0.95 to 0.98 works well. In a dense or pointer-driven tool, a change of tone is enough. A floating glass control, such as a round main-action button, may instead swell slightly and brighten, as the platform's glass controls do.
 - **Nothing appears from nothing.** Start entrances at a scale of 0.9 to 0.97 with zero opacity, never at scale 0.
 - **Grow from the trigger.** Menus, popovers, and anchored sheets grow from the control that opened them. Centered dialogs stay centered.
 - **Leave the way it came.** A surface exits along the path it entered.

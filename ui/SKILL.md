@@ -63,6 +63,8 @@ These are the user's preferences, and the one source for the backup style. They 
 
 Apply them with judgment. A dense professional tool may need tight rows. A safety-critical action may need explicit wording. A high-contrast theme may need strong edges. The principles travel between products. No visual template does.
 
+**Read the reference files as defaults.** Their measurements, word counts, sizes and component treatments, such as cards, shadows, corners, pills and button fills, are heuristics and worked examples. A missed number is a reason to look closer, not a failure. Accessibility, platform rules, safety, honesty, recovery and the project's own requirements stay firm.
+
 ## 4. Before editing
 
 - Capture or inspect the full current view, not only the part you will change, with representative data that contains nothing sensitive. Record the data, viewport, theme and scroll position so the comparison later is like for like.
@@ -89,7 +91,7 @@ Look at the result before rereading why it was built that way. Take each dimensi
 | Structure and copy | Do spacing, alignment and density make relationships clear? Could a wrapper or label go without losing discoverability, scope, safety or consequences? |
 | Actions and feedback | Is each action connected to what it changes? Are routine actions easy to reach and consequential ones deliberate? Can states be told apart without color? |
 | Behavior and continuity | Can the person finish, cancel, recover and return? Check focus, selection, data integrity, permissions and secondary paths. |
-| Accessibility and resilience | Measure contrast on the rendered surfaces against the standard that applies. Check target sizes, accessible names and values, focus order, keyboard or assistive input, reduced motion, clipping, and anything persistent UI covers. |
+| Accessibility and resilience | Measure contrast on the rendered surfaces against the standard that applies: generally 4.5:1 for ordinary text, including links and secondary actions, and 3:1 for large text and the parts of a control people need to see. Check target sizes, accessible names and values, focus order, keyboard or assistive input, reduced motion, clipping, and anything persistent UI covers. |
 
 For each failure, write the location, the impact, the correction and the retest. A preference with no effect on the person is not a failure.
 

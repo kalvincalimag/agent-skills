@@ -2,6 +2,8 @@
 
 On a resting screen, prefer the one number that drives the next decision. Draw a chart only when a trend is the point, such as progress over a week or weight over months. Then make it sleek and quiet.
 
+The treatment below suits a small consumer chart. An analytical tool keeps the axes, gridlines and series its users need to read and compare exact values.
+
 ## Bars
 
 - Rounded, capsule-shaped bars, each on a light track that shows the full scale.

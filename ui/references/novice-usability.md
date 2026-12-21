@@ -17,7 +17,7 @@ Fail the check if the reviewer needs a spoken explanation, mistakes decoration f
 ## First use without help
 
 - **No tour as a crutch.** If a first screen needs a guided tour, arrows or a step guide to be understood, the screen fails. Fix the screen. An optional walkthrough, below, shows a working screen in use; it never explains a broken one.
-- **Open the real product, already filled.** The first open lands on the same home screen and navigation a returning user has. It is filled with a clearly labelled sample, so the person sees what a finished result looks like. Offer Keep or Start empty, and change nothing real until Keep.
+- **Open the real product, already filled.** The first open lands on the same home screen and navigation a returning user has. A clearly labelled sample shows the person what a finished result looks like. Offer Keep or Start empty, and change nothing real until Keep. Where a sample could be mistaken for a real record, such as in health or finance, use an empty state with one clear first action.
 - **Ask for an account when saving matters.** Unless the requirements need it earlier, ask the first time the person saves something worth keeping. Ask softly, with a way to decline, and never before they have seen value.
 
 Fail the first look if the reviewer can only explain the product after reading a tour or a guide.
@@ -27,6 +27,8 @@ Fail the first look if the reviewer can only explain the product after reading a
 These are two pieces with two jobs. The introduction makes the person feel that someone thought about them; it builds a connection and teaches nothing. The walkthrough teaches the main task; it carries no personality pitch. Never chain them into one long sequence.
 
 ### The introduction
+
+This is optional, and suits a consumer product with a personal voice. Most professional tools skip it.
 
 Take the tone from small products made by one person or a small team, where the first minute feels like being welcomed by the maker rather than processed by a form.
 
