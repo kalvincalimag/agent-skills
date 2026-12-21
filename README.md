@@ -21,6 +21,7 @@ Reusable skills in the open [Agent Skills](https://agentskills.io) format. They 
 | `mascot-design` | Product mascots held to a reference-character quality bar |
 | `brand-kit` | Logo, app icon, launch screen, mascot onboarding, store listing images and sign-in email, made from the mascot |
 | `product-naming` | Product and project names from metaphor territories, with checked availability |
+| `name-check` | Hand check of one to three finalist names against Southeast Asian trade mark, business, store, and domain sources, with a dated confidence report |
 | `handoff` | Hand in-progress work to a fresh session or another provider through a brain sync and an opening prompt |
 | `standup` | Spoken standup updates, written to the user's standup block |
 | `digest` | One-screen session recap: what was asked, what's done, what's left, what's waiting on the user |
