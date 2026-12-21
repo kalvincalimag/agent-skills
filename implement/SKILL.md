@@ -15,7 +15,7 @@ The user wants three things from the result:
 - **Demoable, when the work has a user-facing result.** The planned demo path runs end to end on real code at the end of every milestone (1.11).
 - **Built to last and to extend.** Low reader load, one owner for each concept, durable choices for stored data and dependencies, and seams instead of speculative features (Part 1, 1.12).
 
-`plan` decides what to build. This decides what it looks like. `verify` decides whether you may call it done.
+`plan` decides what to build. This decides what it looks like. `verify` decides whether you may call it done. When the change affects what a person sees or how they interact with a UI, run `ui-review` before the first edit and again before you call it done.
 
 ## Boundaries
 
@@ -93,7 +93,8 @@ Intermediate breakage is acceptable when it is planned, scoped, and reversible. 
 The user wants implementation streamlined: work that does not depend on other unfinished work runs at the same time, in subagents or separate sessions, not one unit after another in the main thread.
 
 - **Land the shared seam first.** Types, schema, contracts and any signature the parallel units all call go in before the fan-out, by the main thread. Parallel workers build on a seam; they never negotiate one.
-- **Split by file ownership.** Give each worker an explicit list of files it may touch and name the files others are editing. Two workers in one file is a merge conflict scheduled in advance. When the split cannot be clean, use a separate worktree per worker and merge their branches.- **Hand each worker the whole contract.** The goal, the plan section it implements, the seam it builds on, the repository conventions, the checks to run, and what it must not do (commit, push, migrate, or touch shared state) unless the user has authorized that. A worker starts with none of this conversation's context unless it is a fork.
+- **Split by file ownership.** Give each worker an explicit list of files it may touch and name the files others are editing. Two workers in one file is a merge conflict scheduled in advance. When the split cannot be clean, use a separate worktree per worker and merge their branches.
+- **Hand each worker the whole contract.** The goal, the plan section it implements, the seam it builds on, the repository conventions, the checks to run, and what it must not do (commit, push, migrate, or touch shared state) unless the user has authorized that. A worker starts with none of this conversation's context unless it is a fork.
 - **Use background work for anything slow.** Full test suites, mutation runs, CI watches, deploy waits, reviews and writebacks run in the background while the main thread keeps building.
 - **Keep integration in the main thread.** The main thread re-reads every worker's diff, runs the combined checks, and owns the result. A worker's "done" is a claim to verify, per `verify` 1.4.
 - **Do not parallelize what is sequential.** A unit that needs another unit's output, or one small enough that briefing costs more than doing, stays in the main thread. `plan` B2 has the full test, including shared files and merge cost.

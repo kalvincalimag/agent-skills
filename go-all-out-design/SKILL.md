@@ -39,8 +39,9 @@ Rules rank in this order when they conflict:
 
 1. Product requirements, beginner usability, accessibility, and platform constraints.
 2. Taste the user states, or the project's notes record.
-3. The house style in [references/art-direction.md](references/art-direction.md), which fills every gap the taste leaves.
-4. Any other aesthetic or expressive guidance in this skill.
+3. The product's established design system and approved brand material: its tokens, components, type, imagery and density. A new direction or revamp may replace these only where the user asked for that.
+4. The house style in [references/art-direction.md](references/art-direction.md), which fills the gaps the first three leave.
+5. Any other aesthetic or expressive guidance in this skill.
 
 ## Establish the truth
 
@@ -202,7 +203,7 @@ Ask each open decision on its own, so it can be answered without earlier context
 
 ## Apply design feedback to a built product
 
-When the user hands over design feedback and references for a product that is already built, and asks for it to be implemented, treat the feedback as requirements, not as ideas to discuss. This skill supplies the design rules; `implement` governs the code and `verify` the proof.
+When the user hands over design feedback and references for a product that is already built, and asks for it to be implemented, treat the feedback as requirements, not as ideas to discuss. This skill supplies the design rules; `implement` governs the code, `ui-review` the before-and-after comparison, and `verify` the proof.
 
 1. **Read before changing.** Inspect the affected screens, the shared components and tokens they use, and the flows between them. Study each reference and write down the specific qualities worth adopting, with measured values where they can be measured: sampled colors, radii, spacing, type weights, and the motion moves from a recording, as "Learn from a reference recording" in [references/aliveness.md](references/aliveness.md) describes.
 2. **Change shared parts, not screens one at a time.** A softer card, a lighter type scale, or a new icon treatment goes into the token or component every screen uses, so the change is consistent. A one-screen override is a defect unless the screen is the only user. Things that float over the same bar, such as toasts, banners, and status bars above a tab bar, take their offset from one shared helper measured in one coordinate space, so a safe-area or bar-height change moves them together.

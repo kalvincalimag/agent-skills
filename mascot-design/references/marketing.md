@@ -24,7 +24,7 @@ After a user found a character floating beside the phone awkward, they picked th
 After the grounded version, a user asked to "make placement more creative via overlay instead of a strict phone on left and mascot on right bottom traditional design type".
 
 - Overlap the device instead of standing beside it in a fixed corner, and vary the interaction on each image.
-- Tie each interaction to that image's story and the pose's prop. In the approved set, the character carried a shopping bag in front of the phone's corner on the shopping list, stepped out from behind the phone with a pot on the cooking screen, and stood in front of a slightly turned phone, holding the saved recipe.
+- Tie each interaction to that image's story and the pose's prop. For example, the character carries a prop in front of the phone's corner on one image, steps out from behind the phone in the middle of the task on the next, and stands in front of a slightly turned phone holding the result on the last.
 - Where the character stands in front of the device, cast a soft shadow of its silhouette onto the device, offset in the same direction as the device's own drop shadow. Clip the shadow to the device body, and use an instance of the character as its mask, so the shadow follows any change to the figure.
 - Where the device stands in front of the character, no shadow falls on the device, and the character's floor shadow runs behind it.
 

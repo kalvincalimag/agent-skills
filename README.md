@@ -13,6 +13,7 @@ Reusable skills in the open [Agent Skills](https://agentskills.io) format. They 
 | `test-design` | Test design |
 | `bugfix` | Debugging and bug fixes |
 | `verify` | Verification and blast radius |
+| `ui-review` | Before-and-after review of any change a person can see or interact with, in the product's own design system |
 | `ship` | Shipping and pull-request mechanics |
 | `writing-discipline` | Writing quality |
 | `slack-reply` | Slack reply helper |

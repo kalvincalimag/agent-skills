@@ -21,6 +21,8 @@ Two clean reference apps, a travel booking app and an alarm app, were measured a
 
 A clean pass on the draft lowered strong edges to about 7.5% and raised quiet area to about 59%, and the user preferred the result at once. Treat the targets below as review gates, not as style.
 
+The numbers come from consumer phone screens. On another kind of surface, keep the principles and take the numbers from the product's own best screens. A dense professional tool needs tight rows and more text. A high-contrast theme needs visible edges. A safety-critical action needs explicit wording. Record that as the reason for the missed target.
+
 ## Principles
 
 1. **Neutral canvas, soft surfaces.** Use a near-white neutral canvas with no tint, such as `#FAFAFA`, and pure white cards. Separate them with generous rounded corners and a barely visible shadow, about 1 to 2 px of offset at 3 to 4% black, never with outlines or heavy shadows. Every card edge must still be visible at arm's length; if cards merge into one white sheet, strengthen the shadow slightly rather than darkening the canvas or adding a border. A warm beige or sepia canvas beside white cards reads as old paper.

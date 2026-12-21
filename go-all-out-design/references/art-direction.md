@@ -1,6 +1,6 @@
 # Mandatory art direction
 
-These rules define the skill's house style. The main skill sets their rank: they give way to product requirements, beginner usability, accessibility, platform constraints, and the user's recorded taste, and they win over any other aesthetic guidance.
+These rules define the skill's house style. The main skill sets their rank: they give way to product requirements, beginner usability, accessibility, platform constraints, the user's recorded taste, and the product's established design system, and they win over any other aesthetic guidance.
 
 ## Core principles
 
@@ -19,7 +19,7 @@ These rules define the skill's house style. The main skill sets their rank: they
 
 ## Visual tokens
 
-The neutral canvas below is the default. When the user asks for a different canvas, gives a reference to take it from, or the project's notes record one, use that instead. When the user asks for a platform's native feel, use that platform's system greys from [native-feel.md](native-feel.md). Save every token as a variable, as the main skill describes. Values are light / dark.
+The neutral canvas below is the default for a product with no tokens of its own. When the product has a design system, use its tokens and add only what is missing. When the user asks for a different canvas, gives a reference to take it from, or the project's notes record one, use that instead. When the user asks for a platform's native feel, use that platform's system greys from [native-feel.md](native-feel.md). Save every token as a variable, as the main skill describes. Values are light / dark.
 
 - `canvas/base` `#FAFAFA` / `#161616`: page and screen background.
 - `canvas/raised` `#FFFFFF` / `#222222`: cards, sheets, and pills.
