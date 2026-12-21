@@ -46,7 +46,7 @@ The numbers come from consumer phone screens. On another kind of surface, keep t
 3. **Headers above groups.** A group's header sits above it, outside the card. Build it the same way on every sibling screen.
 4. **One side margin.** Cards, hero tiles, lists and buttons on a screen share one side margin. A nested container must not add its own extra inset.
 5. **Symmetric alternatives.** Options shown side by side get equal tile sizes, equal picture areas and the same number of text lines. Nothing, not even a mascot, overlaps one of them.
-6. **No dead space, no floating cards.** Fill a large empty area with content the user needs at that moment, or move the next element up. Do not park a card at the bottom of the screen far from the content it belongs to.
+6. **No dead space, no floating cards.** Move the next element up to close a gap that separates related content. Space left below finished content is fine; never fill it with an optional action. Do not park a card at the bottom of the screen far from the content it belongs to.
 7. **Lists scroll under floating bars.** A long list continues under a floating tab bar and fades. Do not cut it mid-row inside a fixed box.
 8. **Text is never clipped.** After any type or size change, check descenders (g, y, p) and long words. A text box never clips its own text.
 9. **Empty states keep the grid.** An empty state is aligned like every other screen. It uses one axis and one order: picture, headline, one line, one action. It keeps the side margins of the filled state, so the screen does not shift when content arrives.

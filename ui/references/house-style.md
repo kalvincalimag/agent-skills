@@ -7,7 +7,7 @@ The preferences in section 3 of `../SKILL.md` lead. This file says how to carry 
 ## Principles
 
 1. **Neutral canvas, approved brand color.** Color comes from the brand, then from the product's own content and imagery. Never build a multicolor interface palette. When imagery helps, draw a small set of illustrations of the product's own subject matter in one style and let them carry the color.
-2. **One decision leads.** Each screen has one decision, or one coherent group, that is clearly first. A collection or a comparison can be that focus. Prefer weight, spacing, alignment and tonal contrast over many sizes or colors. Within each group one line leads, as "Soft type" in [clean.md](clean.md) describes.
+2. **One thing leads.** Each screen has one focus that is clearly first, set by the intent in section 2 of `../SKILL.md`. It can be content to read, a decision, a collection or a comparison. Prefer weight, spacing, alignment and tonal contrast over many sizes or colors. Within each group one line leads, as "Soft type" in [clean.md](clean.md) describes.
 3. **Space before boxes.** Separate with alignment, then negative space, then a short, useful heading. Add a container, a border or a shadow only when those are not enough, or when the content opens, moves or is selected as one unit.
 4. **Round with a reason.** Rounding says that something is a separate object or a control. Page sections, tables, full-width media and dense rows usually stay square. Keep to two or three radii.
 5. **Actions beside what they change.** Put a frequent action with its content. Save strong emphasis for the decision that deserves it.
@@ -122,4 +122,4 @@ Use these when the brief, the brand or the user calls for personality. Without t
 
 ## Approval check
 
-With annotations hidden, the first thing the eye lands on matches the next decision. The neutral canvas dominates and the accent sits on few elements. When the direction uses a concept, a reviewer can identify it from the structure and behavior, not only from the headline. The product stays fully usable when custom motion, texture, handwriting and character animation are removed or reduced.
+With annotations hidden, the first thing the eye lands on is what the person came for. The neutral canvas dominates and the accent sits on few elements. When the direction uses a concept, a reviewer can identify it from the structure and behavior, not only from the headline. The product stays fully usable when custom motion, texture, handwriting and character animation are removed or reduced.

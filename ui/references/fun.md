@@ -30,7 +30,7 @@ Ask of every screen: "Does this feel like work?" A screen fails if a person woul
 
 ## Where fun earns its place
 
-Look at these moments first. For each one, apply one move from the table, or record why none fits.
+Look at these moments first. Name the chore, then change the action itself: help the person recognise instead of recall, let them handle the thing directly, preview the result, or show a clear response. The table has moves to choose from. If there is no chore, add nothing.
 
 | Moment | Fun move |
 | --- | --- |
@@ -80,6 +80,7 @@ Keep these screens calm: one picture style, one accent and no mascot where the r
 ## Guardrails
 
 - **Frequency decides.** Use the frequency table in [aliveness.md](aliveness.md). Frequent actions stay fast, and their fun is a crisp response, not a show. Bigger moments are for rare events.
+- **Survives real use.** Do it several times in a row, interrupt it and reverse it. The fastest direct path stays, and the result is still satisfying with motion off.
 - **Clarity first.** Every playful control keeps a plain label and a familiar fallback, such as typing a number.
 - **Play is offered, never in the way.** When a useful task gets a playful version, such as a guided mode that animates each step, the plain version stays the default and one tap away. Both hold the same information, and leaving the playful one keeps the person's place. Nobody has to play to finish the task, and turning it down is never mentioned again.
 - **No pressure.** No streaks, scores, badges, leaderboards, guilt or loss framing unless the approved requirements include them. Fun serves the user's own goals, never the product's metrics.
@@ -96,6 +97,6 @@ Keep these screens calm: one picture style, one accent and no mascot where the r
 In the adversarial review, run this fun audit after the identity checks:
 
 1. For each screen, say whether it passes the chore test.
-2. For each failing moment in the table above, name one fun move that adds value, or say why none fits.
+2. For each failing moment, name the chore and one change to the action that relieves it, or say why none fits.
 3. Reject any fun move that breaks a guardrail.
 4. Run the 50th-use test on the screens people see most often.

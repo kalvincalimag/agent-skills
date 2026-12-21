@@ -130,7 +130,7 @@ Reduced motion means gentler, not none. Keep opacity and color changes that aid 
 
 Check the direction with annotations hidden:
 
-- Is the next action clear before anything moves?
+- Is the focus of the screen clear before anything moves?
 - Does the response make the result easier to understand?
 - Can the user complete the task without the expressive gesture?
 - Does the motion keep the user's place and focus?

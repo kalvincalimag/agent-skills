@@ -11,7 +11,8 @@ A review covers only the screens and modes it saw. Any change that reaches the a
 - Before reporting a change as done, run a fresh review of every new or changed screen. Give the reviewer those screens together with the screens around them, so they test the journey and not isolated parts.
 - Screenshot every defined mode on the real screens.
 - Never reuse an earlier reviewer, because they have already seen the design.
-- If a required review did not run, do not call the work done or approval-ready. Name each unreviewed screen and mode, and run the review before asking for approval.
+- After fixing a finding, recapture the affected screens and their neighbors before the fresh review.
+- If a required review or capture did not run, do not call the work done or approval-ready. Name each unreviewed screen and mode, and run the review before asking for approval.
 
 ## Keep the reviewer independent
 
@@ -23,7 +24,7 @@ Use a fresh reviewer who did not create the design. Give them:
 - the user's recorded taste and rejected examples from the project's notes, and the references they supplied in this session, which are part of the brief
 - the screens exported as image files with annotations hidden, so they review exactly what a user sees, plus the editable artifact or working product
 
-Ask for their first-look answers word for word, before they see the other screens, and ask for the report format in "Report evidence" below.
+Show each full view at thumbnail size and then at target size. Ask for their first-look answers word for word, before they see the other screens: what draws the eye, what the screen seems to want, and whether that matches the visit. Then ask for the report format in "Report evidence" below.
 
 Withhold the designer's rationale, preferred direction, annotations, previous scores, expected findings, and proposed fixes. If no independent reviewer is available, mark the adversarial review as unverified. Independent checks, such as one reviewer per flow, can run in parallel.
 
@@ -54,7 +55,7 @@ Look for counterexamples to every claim the design makes.
 ### Recovery and trust
 
 - Trigger a realistic mistake and look for unclear or irreversible outcomes.
-- Check undo, cancel, retry, confirmation, and return paths.
+- Check undo, cancel, retry, confirmation, and return paths. Act on one item, move to another, and check that the message, Undo and focus still belong to the first.
 - Look for hidden costs, destructive effects, permissions, or data changes.
 - Look for an edit that silently changes a shared original, and for warning signs on rows that only inform.
 
@@ -86,7 +87,7 @@ Look for counterexamples to every claim the design makes.
 
 ### Fun
 
-- Run the fun audit in [fun.md](fun.md). Look for any input, decision, empty state, wait, finish or mistake that feels like a chore.
+- Run the fun audit in [fun.md](fun.md). Look for an action that feels like a chore, and for fun added where there was none.
 - Look for playful elements that slow a frequent action, hide meaning, distort a number, or add pressure such as streaks or guilt.
 
 ### Interaction, motion, and accessibility

@@ -34,7 +34,7 @@ Work this out fresh for each task. Keep it in the task, not in this skill, and n
 
 1. **Scope.** Name the product, package and surface from the request and the files involved. In a monorepo, resolve each affected application separately, even when the change is in one shared file.
 2. **Sources.** Read the instructions that apply there, the design system or tokens, the approved assets, and two or three comparable views already in production.
-3. **Intent.** Write down the person's task, their next decision, and what must stay true after the change.
+3. **Intent.** Write down what the person came to see or do in this state, and what must stay true after the change. Ask whether they can succeed by looking and leaving. If so, that content is the focus, no action has to lead, and optional choices stay open and quiet. If they came to act, their next decision leads. Browsing or discovery leads when they asked for it. True urgency, a necessary warning and a deliberately promotional page keep their prominence.
 4. **Conditions.** Find the platforms, inputs, window or viewport ranges, accessibility requirements, themes, languages and interaction states the product supports. Use only what applies.
 5. **Tools.** Find how this project renders, tests and stores visual evidence.
 
@@ -48,15 +48,16 @@ When sources conflict, this order decides, at every level and in every reference
 
 When local guidance is silent, infer from nearby patterns that work, state any assumption that matters, and pick the option that is easy to reverse. A new project starts from its brief, its platform's conventions and accessible fundamentals. Treat example images as hypotheses about appearance, never as a source of business rules.
 
-**Carry nothing over.** A palette, font, asset, navigation model, density, breakpoint or toolchain from another product is wrong here until this project's own files say otherwise. That includes products from earlier in the same session.
+**Carry nothing over.** A palette, font, asset, navigation model, density, breakpoint or toolchain from another product is wrong here until this project's own files say otherwise. That includes products from earlier in the same session. A reference supplied for this task guides this task: take the qualities it was supplied for, not its incidental styling, and do not turn it into a default.
 
 ## 3. Preferences, when the project leaves room
 
 These are the user's preferences, and the one source for the backup style. They fill gaps. They never override the brief, an established system, or a user need. Where a reference file seems to disagree with them, they win.
 
 - Aim for a soft, premium, clean composition on a neutral canvas with the approved brand colors.
-- Let one decision, or one coherent group, lead.
+- Let one thing lead: the content the person came for, their next decision, or one coherent group.
 - Separate with alignment, negative space and short, useful headings before adding borders, containers or shadows. Do not round every surface by reflex.
+- Give space on purpose: close within a group, wider between decisions. Padding is emphasis too, so a roomy optional action can outweigh the content.
 - Keep necessary labels. Remove narration that repeats what the layout shows.
 - Put frequent actions with the content they affect. Save strong emphasis for decisions that deserve it.
 - Keep existing character art in its original styling, placed with intent and optically balanced.
@@ -70,26 +71,28 @@ Apply them with judgment. A dense professional tool may need tight rows. A safet
 - Capture or inspect the full current view, not only the part you will change, with representative data that contains nothing sensitive. Record the data, viewport, theme and scroll position so the comparison later is like for like.
 - Note the expected action, the secondary paths, what the view saves and for what scope, how it is dismissed, and how a person recovers from a mistake.
 - A new surface has no baseline. Compare it with the task and the closest established pattern.
-- For substantial design work, sketch a restrained refinement and a structural alternative with the same content. Choose by clarity, effort, identity, accessibility and continuity, and say why. At the full design level, make this comparison in words, then build one direction.
+- For substantial design work, sketch a restrained refinement and a structural alternative with the same content. In each, take away the loudest optional element. If the view serves the visit better without it, remove it or quieten it. Choose one by clarity, effort, identity, accessibility and continuity, and say why. At the full design level, make this comparison in words, then build one direction.
 
 If the view cannot be rendered, say so now, and read the code for the states you cannot see. That view stays unverified.
 
 ## 5. After editing
 
-Render the full affected view and compare it with the baseline under the same conditions. Then check the adjacent state and the return path, and the wider coverage from section 1.
+Render the full affected view and compare it with the baseline under the same conditions. Then check the state right after the action, the adjacent state and the return path, and the wider coverage from section 1.
 
 Include what the product supports and the change could affect: themes, widths, input methods, zoom or larger text, long translations, overlays, scroll boundaries, and loading, empty, error and disabled states. Operate the interface as well as looking at it.
 
 ## 6. Challenge the result
 
-Look at the result before rereading why it was built that way. Take each dimension on its own and try to find where it fails.
+Look at the result before rereading why it was built that way. Start with the full view, without annotations, at thumbnail size and then at target size. Say what draws the eye first and what the screen seems to want from the person. If that is not what they came for, the hierarchy fails, however tidy the parts are.
+
+Then take each dimension on its own and try to find where it fails.
 
 | Dimension | What to challenge |
 | --- | --- |
-| Hierarchy | What wins at a glance, and does it match the next decision? A collection or a comparison can be the focus. Does the hierarchy adapt when the state changes? |
-| Cohesion and identity | Do colors, imagery, type, chrome and controls that are each correct compete when seen together? Are the product's distinctive details intact? |
-| Structure and copy | Do spacing, alignment and density make relationships clear? Could a wrapper or label go without losing discoverability, scope, safety or consequences? |
-| Actions and feedback | Is each action connected to what it changes? Are routine actions easy to reach and consequential ones deliberate? Can states be told apart without color? |
+| Hierarchy | What wins at a glance, and does it match the intent from section 2? A collection or a comparison can be the focus. Does the hierarchy adapt when the state changes? |
+| Cohesion and identity | Do colors, imagery, type, chrome and controls that are each correct compete when seen together? Hide the imagery to expose stray interface colors, then restore it and judge the whole. Colors that carry meaning or data stay. Are the product's distinctive details intact? |
+| Structure and copy | Do spacing, alignment and density make relationships clear? Inspect the closest edges and the largest gaps, including around artwork, an enlarged selection and persistent navigation. Could a wrapper or label go without losing discoverability, scope, safety or consequences? |
+| Actions and feedback | Is each action connected to what it changes? Are routine actions easy to reach and consequential ones deliberate? After the person moves to another item or view, do the message, Undo and focus still belong to the item they acted on, and say which one? Can states be told apart without color? |
 | Behavior and continuity | Can the person finish, cancel, recover and return? Check focus, selection, data integrity, permissions and secondary paths. |
 | Accessibility and resilience | Measure contrast on the rendered surfaces against the standard that applies: generally 4.5:1 for ordinary text, including links and secondary actions, and 3:1 for large text and the parts of a control people need to see. Check target sizes, accessible names and values, focus order, keyboard or assistive input, reduced motion, clipping, and anything persistent UI covers. |
 

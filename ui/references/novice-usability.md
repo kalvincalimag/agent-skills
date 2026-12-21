@@ -9,10 +9,10 @@ The reviewer must not know the design rationale. Hide annotations, concept names
 Show the first useful screen for five seconds, then hide it. Ask:
 
 1. What does this product help you do?
-2. What would you do first?
+2. What would you look at or do first?
 3. What do you expect to happen next?
 
-Fail the check if the reviewer needs a spoken explanation, mistakes decoration for the main action, or cannot name the next step.
+Fail the check if the reviewer needs a spoken explanation, mistakes decoration or an optional offer for the main point, or cannot say what they would look at or do next. Looking and leaving is a valid answer when that is the visit.
 
 ## First use without help
 

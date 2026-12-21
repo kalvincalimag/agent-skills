@@ -7,7 +7,7 @@ Design for a smart person with no technical or product knowledge. They should un
 Use this priority order:
 
 1. The user understands what the product does.
-2. The user knows what to do next.
+2. The user finds what they came for, or knows what to do next.
 3. The user completes the main task with little effort.
 4. The user can understand, correct, and recover from mistakes.
 5. The product has a clear, memorable identity.
@@ -49,7 +49,7 @@ Define the beginner's goal in their own words, the first useful result, the mini
 Before exploring the visual direction, design the shortest understandable path from entry to useful result.
 
 - Use familiar navigation and controls.
-- Give each screen one purpose and one dominant next action.
+- Give each screen one purpose and one focus, set by the intent in section 2 of `../SKILL.md`. An action leads only when the person came to act.
 - Use short, specific labels that say what will happen.
 - Introduce information only when it becomes useful.
 - Show progress, status, results, and consequences in plain language.
@@ -78,7 +78,7 @@ Read [house-style.md](house-style.md) before choosing the visual system. Decide 
 
 The direction must show:
 
-- a first screen that makes the product's purpose and next action clear
+- a first screen that makes the product's purpose clear, and the next action when there is one
 - the main task from its visible start to a clear result
 - navigation and progress that keep the user oriented
 - a realistic mistake, empty state, or failure with recovery
@@ -152,7 +152,7 @@ Read and apply [native-feel.md](native-feel.md) for every screen of a phone app.
 
 ## Make it fun where it adds value
 
-After the identity is in place, read and apply [fun.md](fun.md). Run its chore test on every screen. Give each input, decision, empty state, wait, finish, repeated chore and mistake a fun move that adds value, or record why none fits. In a professional or safety-critical product, the usual answer is a crisp response and nothing more. Fun changes how a required task feels; it never adds scope, pressure or delay.
+After the identity is in place, read and apply [fun.md](fun.md). Run its chore test on every screen. Where it finds a chore, make the action itself easier or more satisfying, or record why nothing fits. No screen needs a decorative feature. In a professional or safety-critical product, the usual answer is a crisp response and nothing more. Fun changes how a required task feels; it never adds scope, pressure or delay.
 
 ## Add motion and feedback
 
@@ -178,9 +178,9 @@ Use common platform patterns when they improve familiarity. Break a convention o
 
 Before calling a direction approval-ready or a product polished, read and apply [polish-rubric.md](polish-rubric.md), then run [adversarial-review.md](adversarial-review.md). The adversarial review holds the rules for fresh reviewers and for reviewing again after changes.
 
-Inspect the real artifact at the target size with annotations hidden. Judge layout from a full-size screenshot, because a downscaled render can hide a problem or invent one. Do not claim a design is intuitive from the designer's own review.
+Inspect the real artifact at the target size with annotations hidden. Use a thumbnail only to see what draws the eye. Judge layout from a full-size screenshot, because a downscaled render can hide a problem or invent one. Do not claim a design is intuitive from the designer's own review.
 
-Do not present a direction for approval if it needs a spoken explanation, hides the next action, depends on a hidden gesture, assumes unexplained knowledge, leaves results unclear, uses polish to hide an unfinished journey, makes a required input or decision feel like a chore when a move from [fun.md](fun.md) fits, is cluttered enough to slow the task, camouflages an action against its background, crops content by accident, or has no recognizable identity beyond generic components.
+Do not present a direction for approval if it needs a spoken explanation, hides a needed action, lets an optional one outweigh what the person came for, depends on a hidden gesture, assumes unexplained knowledge, leaves results unclear, uses polish to hide an unfinished journey, makes a required input or decision feel like a chore when a move from [fun.md](fun.md) fits, is cluttered enough to slow the task, camouflages an action against its background, crops content by accident, or has no recognizable identity beyond generic components.
 
 ## Report
 

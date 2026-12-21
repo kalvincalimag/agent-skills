@@ -15,7 +15,7 @@ A full design has no applicable category below 2. Understanding, ease of use, in
 
 These caps apply whatever the visual quality, animation, or novelty.
 
-- If a fresh reviewer cannot say what the product does and what to do first, Product understanding scores 1 at most.
+- If a fresh reviewer cannot say what the product does and what to look at or do first, Product understanding scores 1 at most.
 - If they cannot complete the common task without coaching, Ease of use scores 1 at most.
 - If an essential action depends on discovering a gesture, Controls and interaction scores 1 at most.
 - If labels assume unexplained product or technical knowledge, Interface text scores 1 at most.
@@ -29,7 +29,7 @@ Score them in this order and fix failures before moving on.
 ### 1. Product understanding
 
 - The first screen makes the product's purpose and benefit clear.
-- The next action is obvious without instructions.
+- What the person came for is obvious without instructions, and so is the next action when there is one.
 - The product assumes no prior industry or technical knowledge.
 - Anything the product built automatically says what it was built from, on the screen where it appears, and each line of a generated list can show its own reason.
 - An AI feature shows one obvious action, with its limits already filled in as plain facts.
@@ -38,7 +38,7 @@ Score them in this order and fix failures before moving on.
 ### 2. Ease of use
 
 - The common path has no avoidable step, field, decision, or wait.
-- The user sees one dominant action at a time.
+- When the person came to act, one action leads. When they came to look, no optional action outweighs the content.
 - Defaults reduce work and stay easy to review or change.
 - Progress and context survive interruptions.
 
@@ -120,7 +120,7 @@ Score them in this order and fix failures before moving on.
 ### 13. Fun and lightness
 
 - Every screen passes the chore test in [fun.md](fun.md), or its record says why no fun move fits.
-- Inputs, decisions, empty states, waits, finishes, repeated chores and mistakes use a fun move that adds value.
+- Where there was a chore, the action itself became easier or more satisfying. A screen with no chore passes with nothing added.
 - No fun move breaks the guardrails in [fun.md](fun.md): it stays fast, clear, honest, accessible and free of pressure.
 - Where pictures help the choice, setup and choice screens show the real things, as "Turn forms into pictures" in [fun.md](fun.md) describes, not rows of labels and values.
 
