@@ -1,47 +1,58 @@
 ---
-name: ui-review
-description: "Use for any work that changes what a person sees or how they interact with a UI: a new screen or state, a visible fix, copy, a value shown on screen, layout, theming or design tokens, a shared control, navigation, selection, keyboard or focus behavior, or motion. Run it before editing and again before calling the work done, including for one-line fixes and behavior changes with no styling. Works out the product's own identity, design system, platforms and requirements for each task, compares the full view before and after, and challenges it on hierarchy, cohesion, structure, actions, behavior and accessibility. Also use when asked to review or critique an existing interface. Skip internal changes with no effect on the user's experience. Not for creating a new design direction, which is `go-all-out-design` and runs only when the user invokes it by name."
+name: ui
+description: "Use for all work on what a person sees or how they interact with a UI, in any product: a one-line visible fix, copy, a value shown on screen, layout, theming or design tokens, a shared control, navigation, selection, keyboard or focus behavior, motion, a new screen or state, a redesign, or the design of a new app, site or screen from scratch. Run it before editing and again before calling the work done. Picks the depth: a quick before-and-after check for small changes, two compared options for larger ones, and a full design process for a new product, a redesign, or a request to go all out. Follows the product's own identity, design system, platform and requirements, and uses the backup house style only where they are silent. Also use to review or critique an existing interface. Skip internal changes with no effect on the user's experience. Not for designing a mascot, which is `mascot-design`, or a logo, app icon or store images, which is `brand-kit`."
 ---
 
-# UI review
+# UI
 
-A change to an interface is finished when the whole view works for the person using it, not when the edited lines look right. This skill keeps one review method for every product and takes every visual decision from the product in front of you.
+An interface is finished when the whole view works for the person using it, not when the edited lines look right. This skill keeps one method for every product and takes every visual decision from the product in front of you.
 
 Run it twice: sections 1 to 4 before the first edit, sections 5 to 7 before you call the work done.
 
-`implement` shapes the code, `bugfix` finds the cause of a defect, and `verify` sets the evidence standard and proves the data flow. This skill judges the visible result and the interaction. It authorizes nothing beyond the task: a request for a review only is read-only, and problems outside the task are reported, not fixed.
+`implement` shapes the code, `bugfix` finds the cause of a defect, and `verify` sets the evidence standard and proves the data flow. This skill owns the visible result and the interaction. It authorizes nothing beyond the task, and problems outside the task are reported, not fixed.
 
-## 1. Decide whether it applies
+## 1. Pick the level
 
 Go by the effect on the person, not by the file type. Copy, data-driven states, interaction, keyboard behavior, motion, reusable controls, visual tokens and navigation all count. A wrong total is a UI change even when the fix is in a calculation.
 
-An internal change that leaves the experience the same skips this review. Say so in one line and move on. If you are unsure, trace the change to what is rendered or announced.
+An internal change that leaves the experience the same skips this skill. Say so in one line and move on. If you are unsure, trace the change to what is rendered or announced.
 
-Scale the effort to the risk:
+| Level | When | What to do |
+| --- | --- | --- |
+| **Check** | A fix or a small, local change | This file only. Cover the affected view, the state that changed, and the way back. |
+| **Change** | A new view or state, a shared control or token, or a substantial change to an existing product. Also one view in a product that has no style yet. | This file, plus the two options in section 4 when the design work is substantial. Trace every consumer of anything shared, and sample materially different uses, each in its own product and theme. Read [references/house-style.md](references/house-style.md) when the project has no design system. |
+| **Full design** | A whole new product, app or site, a redesign or new visual direction, or the user asks for it, such as "go all out" | Read [references/design-direction.md](references/design-direction.md) and follow it. It stops for the user's approval. Cover the complete journey in every supported condition. |
+| **Review only** | The user asks for a critique and no change | Read-only. For one view, use sections 2 and 6. For a product or a journey, follow "Review an existing product" in [references/adversarial-review.md](references/adversarial-review.md). |
 
-| Change | Coverage |
-| --- | --- |
-| Small and local | The affected view, the state that changed, and the way back |
-| Shared control, token or layout | Every consumer traced, and materially different uses sampled, each in its own product and theme |
-| New screen, new flow or redesign | The complete journey, in every supported condition that applies |
+Take the lowest level that covers the request. Never raise a fix or a single view to a full design on your own. If the work seems to need one, say why and let the user choose. When the user has decided on design feedback for a built product, use **Change** and follow "Apply design feedback to a built product" in [references/design-direction.md](references/design-direction.md).
+
+At any level, open one of these only when the work touches its subject, and only for what the project leaves open: [clean.md](references/clean.md) for a busy screen, [native-feel.md](references/native-feel.md) for a phone app, [aliveness.md](references/aliveness.md) for motion and gestures, [charts.md](references/charts.md) for a chart, [novice-usability.md](references/novice-usability.md) for first use.
 
 ## 2. Resolve the context, every time
 
 Work this out fresh for each task. Keep it in the task, not in this skill, and never ask for a project profile file.
 
 1. **Scope.** Name the product, package and surface from the request and the files involved. In a monorepo, resolve each affected application separately, even when the change is in one shared file.
-2. **Direction.** Read the instructions that apply there, the design system or tokens, the approved assets, and two or three comparable views already in production. The user's explicit direction comes first, then the project's instructions and requirements, then its design system, then nearby patterns that work, then section 3.
+2. **Sources.** Read the instructions that apply there, the design system or tokens, the approved assets, and two or three comparable views already in production.
 3. **Intent.** Write down the person's task, their next decision, and what must stay true after the change.
 4. **Conditions.** Find the platforms, inputs, window or viewport ranges, accessibility requirements, themes, languages and interaction states the product supports. Use only what applies.
 5. **Tools.** Find how this project renders, tests and stores visual evidence.
+
+When sources conflict, this order decides, at every level and in every reference file:
+
+1. Requirements, the person's needs, accessibility, safety and platform limits.
+2. The user's explicit direction for this task, then the taste recorded in the project's notes.
+3. The product's own instructions, design system and approved brand material: tokens, components, type, imagery and density. A redesign replaces these only where the user asked for that.
+4. Nearby patterns in production that work.
+5. The preferences in section 3, then [references/house-style.md](references/house-style.md).
 
 When local guidance is silent, infer from nearby patterns that work, state any assumption that matters, and pick the option that is easy to reverse. A new project starts from its brief, its platform's conventions and accessible fundamentals. Treat example images as hypotheses about appearance, never as a source of business rules.
 
 **Carry nothing over.** A palette, font, asset, navigation model, density, breakpoint or toolchain from another product is wrong here until this project's own files say otherwise. That includes products from earlier in the same session.
 
-## 3. Defaults, when the project leaves room
+## 3. Preferences, when the project leaves room
 
-These are the user's preferences. They fill gaps. They never override the brief, an established system, or a user need.
+These are the user's preferences, and the one source for the backup style. They fill gaps. They never override the brief, an established system, or a user need. Where a reference file seems to disagree with them, they win.
 
 - Aim for a soft, premium, clean composition on a neutral canvas with the approved brand colors.
 - Let one decision, or one coherent group, lead.
@@ -57,7 +68,7 @@ Apply them with judgment. A dense professional tool may need tight rows. A safet
 - Capture or inspect the full current view, not only the part you will change, with representative data that contains nothing sensitive. Record the data, viewport, theme and scroll position so the comparison later is like for like.
 - Note the expected action, the secondary paths, what the view saves and for what scope, how it is dismissed, and how a person recovers from a mistake.
 - A new surface has no baseline. Compare it with the task and the closest established pattern.
-- For substantial design work, sketch a restrained refinement and a structural alternative with the same content. Choose by clarity, effort, identity, accessibility and continuity, and say why. If the user invoked `go-all-out-design`, follow its one-direction rule instead.
+- For substantial design work, sketch a restrained refinement and a structural alternative with the same content. Choose by clarity, effort, identity, accessibility and continuity, and say why. At the full design level, make this comparison in words, then build one direction.
 
 If the view cannot be rendered, say so now, and read the code for the states you cannot see. That view stays unverified.
 

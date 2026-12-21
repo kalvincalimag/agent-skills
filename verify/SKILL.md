@@ -46,7 +46,7 @@ This does not override repository instructions or expand authorization for commi
 
 - Prefer real tests, builds, lint and typecheck, HTTP smoke, browser or device checks, generated artifact inspection, or source readback. `test-design` decides whether the test itself can fail for a defect.
 - Check the outcome the requirement names, not the mechanism that produces it today. Where a suite follows `test-design` section 8, a restructure leaves its spec files unchanged and still green. A changed spec assertion is a behavior change to declare, not a regression fix.
-- A compile or build alone does not prove runtime behavior. For visual, stateful, or user-facing work, inspect the actual screen or artifact when feasible. `ui-review` owns that inspection for any change to a UI.
+- A compile or build alone does not prove runtime behavior. For visual, stateful, or user-facing work, inspect the actual screen or artifact when feasible. `ui` owns that inspection for any change to a UI.
 - A picture from a headless renderer, such as a widget-test harness or a headless browser, is layout evidence only when it uses the real fonts at the device's scale. Many harnesses substitute a placeholder font that draws every glyph as a box. Load the real fonts before judging wrapping, truncation, or overflow.
 - A change to user-facing text is a visual change. A longer string can wrap, truncate, or leave one word alone on its last line. Render it at the narrowest supported width, and at the largest text size when the platform has one.
 - If a stage cannot be verified, label it unverified instead of implying confidence.
@@ -179,7 +179,7 @@ Common breaks at each boundary: a missing `await`; a method mismatch (GET handle
 
 **Stop when:** every boundary is confirmed with evidence; or you hit the **first** broken boundary — report it with evidence and a specific fix and do not continue past the break; or two consecutive layers return no useful signal, in which case flag the observability gap and recommend adding logging first.
 
-**Do not:** run the same check more than twice, continue past a confirmed broken boundary, verify unrelated features, or spend time on cosmetic issues unless asked. A regression this change caused in how a view looks or behaves is not cosmetic; it belongs to `ui-review`.
+**Do not:** run the same check more than twice, continue past a confirmed broken boundary, verify unrelated features, or spend time on cosmetic issues unless asked. A regression this change caused in how a view looks or behaves is not cosmetic; it belongs to `ui`.
 
 ---
 

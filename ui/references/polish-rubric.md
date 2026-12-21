@@ -9,7 +9,7 @@ Judge the real artifact at its target size with realistic content and annotation
 - **2, Strong.** Clear, coherent, and ready for serious review.
 - **3, Excellent.** Unusually thoughtful without adding effort or confusion.
 
-A go-all-out result has no applicable category below 2. Understanding, ease of use, interface text, and recovery should reach 3 before extra visual or interactive polish matters.
+A full design has no applicable category below 2. Understanding, ease of use, interface text, and recovery should reach 3 before extra visual or interactive polish matters.
 
 ## Beginner gate
 
@@ -63,7 +63,7 @@ Score them in this order and fix failures before moving on.
 
 ### 6. Identity and recognition
 
-- The screens pass the identity check and approval check in [art-direction.md](art-direction.md).
+- The screens pass the identity check and approval check in [house-style.md](house-style.md).
 - Logo, color, type, shape, icons, imagery, and voice feel related, and the product does not look like an unchanged component kit.
 - The name and logo stay understated while the product work carries the identity.
 - Placeholder identity work is marked, and a mascot, when used, has a useful recurring role.
@@ -94,7 +94,7 @@ Score them in this order and fix failures before moving on.
 ### 9. States and worst-case content
 
 - The main journey is designed from entry through success and return use.
-- The states and the worst-case content check in the main skill pass on every screen.
+- The states and the worst-case content check in [design-direction.md](design-direction.md) pass on every screen.
 
 ### 10. Accessibility and context
 
@@ -129,7 +129,7 @@ Score them in this order and fix failures before moving on.
 - Resting screens meet the targets in [clean.md](clean.md), or the record names the reason: strong edges 7% or less, quiet area 60% or more, pictures 4 or fewer, outlines 3 or fewer, text sizes 5 or fewer, one level of cards.
 - Each screen has one hero and one signature identity element, not several competing blocks.
 - Type follows "Soft type" and icons follow "Soft icons" in [clean.md](clean.md) on every screen, and settings rows have aligned leading icons. In each group one line leads, and what matters still stands out in a blurred screenshot.
-- Any full-screen color or item color follows "Color with a job" in [art-direction.md](art-direction.md): one hue on a rare screen, and an item's color only behind its picture and the same everywhere.
+- Any full-screen color or item color follows "Color with a job" in [house-style.md](house-style.md): one hue on a rare screen, and an item's color only behind its picture and the same everywhere.
 - A resting screen can be understood without reading a sentence: labels, numbers, pictures and structure carry the workflow.
 - No action is camouflaged against its background, and no picture is cropped by a mask, ring or card edge.
 - Every screen passes "Align and balance" in [clean.md](clean.md):
@@ -145,4 +145,4 @@ Score them in this order and fix failures before moving on.
 
 For an interactive product, static screens can support review but cannot prove interaction. Each important action must show its response loop, quiet or not. Decorative animation does not count. If the design tool cannot demonstrate an important behavior, build a small working prototype for that part, after the beginner gate passes.
 
-Then run [adversarial-review.md](adversarial-review.md), and report as the main skill describes.
+Then run [adversarial-review.md](adversarial-review.md), and report as [design-direction.md](design-direction.md) describes.

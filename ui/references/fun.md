@@ -49,7 +49,7 @@ Look at these moments first. For each one, apply one move from the table, or rec
 - **Objects from the metaphor.** Let the product's metaphor give controls their form, such as a stepper of plates, a jar that fills or a ticket that tears.
 - **Direct manipulation.** Drag, turn or tap the thing itself. Track the finger one to one, as [aliveness.md](aliveness.md) requires.
 - **Live preview.** Every control changes something visible at once, before the user commits.
-- **Character reactions.** Give the mascot a job in the moment, as the main skill describes, and use only its approved poses.
+- **Character reactions.** Give the mascot a job in the moment, as [design-direction.md](design-direction.md) describes, and use only its approved poses.
 - **Voice.** One warm, specific line beats a paragraph. Be playful, but never less precise about what an action does.
 - **Buttons that answer.** On a question, the button says the answer in the user's words, such as "I have no allergies" or "Somewhere else", instead of "Skip question" or "None". When a choice changes what the button does, its label changes too.
 - **Sound and haptics.** Optional and subtle, tied to an action, and off when the system says so.

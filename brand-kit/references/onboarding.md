@@ -2,7 +2,7 @@
 
 The first minute should make people like the character and land them in the real product. It should not teach them the product. If a screen needs a tour to be understood, fix the screen.
 
-The mascot story is one part of the personal introduction. A short personal quiz and a note from the maker may join it, and an optional walkthrough of the main task may be offered afterwards as a separate piece. The `go-all-out-design` skill's `references/novice-usability.md`, under "Introduction and walkthrough", sets the rules for those pieces and for keeping them apart. Read it from this skill's folder at `../go-all-out-design/references/novice-usability.md` when the work includes any of them.
+The mascot story is one part of the personal introduction. A short personal quiz and a note from the maker may join it, and an optional walkthrough of the main task may be offered afterwards as a separate piece. The `ui` skill's `references/novice-usability.md`, under "Introduction and walkthrough", sets the rules for those pieces and for keeping them apart. Read it from this skill's folder at `../ui/references/novice-usability.md` when the work includes any of them.
 
 ## What to take from character-led apps
 

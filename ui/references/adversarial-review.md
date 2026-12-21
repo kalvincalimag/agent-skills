@@ -47,7 +47,7 @@ Look for counterexamples to every claim the design makes.
 
 ### Data and edge conditions
 
-- Run the worst-case content check from the main skill on every screen.
+- Run the worst-case content check from [design-direction.md](design-direction.md) on every screen.
 - Add missing, unknown, zero, conflicting, and stale values, and the weakest supported device.
 - Check that no summary misleads, and that the interface never presents unknown information as zero or certain.
 
@@ -60,11 +60,11 @@ Look for counterexamples to every claim the design makes.
 
 ### Identity
 
-- Run the identity check and approval check in [art-direction.md](art-direction.md) on each screen.
+- Run the identity check and approval check in [house-style.md](house-style.md) on each screen.
 - Check whether the design could be mistaken for an unrelated product or a generic component kit. Remove decorative brand elements and name the product-specific character that remains.
 - Run a replica check against every named reference, side by side. Look for the same palette combination (canvas, contrast tile, and accent all matching), the same composition on an equivalent screen, and the same signature components or copy patterns. Someone who knows the reference must not mistake the product for it, or for its sibling.
 - Check every screen against the user's recorded taste, and look for any failing quality of their rejected examples.
-- Check every screen against the Guardrails in the main skill: added scope, mixed imagery, competing numbers, unreal content or typos, and copied reference material.
+- Check every screen against the Guardrails in [design-direction.md](design-direction.md): added scope, mixed imagery, competing numbers, unreal content or typos, and copied reference material.
 
 ### Clean
 

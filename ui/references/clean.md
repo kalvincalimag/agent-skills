@@ -1,6 +1,8 @@
 # Calm and clean
 
-Read this before adding identity and fun, and again in every review.
+Read this before adding identity and fun, and again in every review of a full design.
+
+The product's own design system comes first, then the preferences in section 3 of `../SKILL.md`. Try alignment, space and a short heading before a card. The card, corner and shadow rules below apply once a card is needed.
 
 A clean screen gives the eye one place to start and plenty of quiet space around it. Calm comes from removing things, not from adding them. Identity and fun still belong. They live in one signature element and in moments, not on every row.
 
@@ -34,7 +36,7 @@ The numbers come from consumer phone screens. On another kind of surface, keep t
 7. **Few, soft text styles.** Use four or five sizes per screen and two or three weights. Secondary text uses one grey. See "Soft type" below.
 8. **Few shapes.** Use two or three corner radii (card, control, pill), and one icon style per role, as "Soft icons" below describes.
 9. **Quiet space is a feature.** At least 60% of a resting screen should be quiet.
-10. **Show the workflow, don't explain it.** People skim; they do not read sentences. On a resting screen use no sentences and at most one short line of 8 words or fewer, only where it prevents a mistake. Titles are 1–4 words, labels and buttons 1–3 words, and metadata is short tokens ("2 servings · 25 min", "12 items"). Let structure, position, pictures, numbers, checkmarks and a step guide carry the meaning. Delete instructions such as "Tap a dish to…" when the control already shows it. Put no explanatory text above a search field or a picker. If a screen needs a paragraph to explain itself, the control is unclear, so fix the control. The one short line may say where an automatic result came from, as "Make the plain journey work first" in the main skill requires. Sheets get a short title and options of 2–5 words; money, health and safety keep each price, date, limit and consequence, as one short line, not a paragraph.
+10. **Show the workflow, don't explain it.** People skim; they do not read sentences. On a resting screen use no sentences and at most one short line of 8 words or fewer, only where it prevents a mistake. Titles are 1–4 words, labels and buttons 1–3 words, and metadata is short tokens ("2 servings · 25 min", "12 items"). Let structure, position, pictures, numbers, checkmarks and a step guide carry the meaning. Delete instructions such as "Tap a dish to…" when the control already shows it. Put no explanatory text above a search field or a picker. If a screen needs a paragraph to explain itself, the control is unclear, so fix the control. The one short line may say where an automatic result came from, as "Make the plain journey work first" in [design-direction.md](design-direction.md) requires. Sheets get a short title and options of 2–5 words; money, health and safety keep each price, date, limit and consequence, as one short line, not a paragraph.
 11. **Warning signs are for stopping someone.** A marker on content that informs, even about a clash with something the person told the product, such as a restriction or a limit they set, is not a warning. Show it calmly and unmistakably: the thing itself (its picture, its first letter or its name) with a clear "not this" treatment, such as a ring and slash in the accent colour, and its name where there is room. A marker that only describes, such as "made with Y", is a quiet indicator in the secondary grey. Keep the warning glyph for what really stops or fails: a destructive action, an error, a blocked step. A warning on every row teaches people to ignore the one that matters.
 
 ## Align and balance
@@ -149,7 +151,7 @@ When the product works out a list for the person, each line can say why it is th
 - **A floating tab bar.** A rounded capsule above the content with a hairline highlight on its edge. The selected tab sits on a soft neutral pill behind its icon and label, with the icon in the accent. The pill glides between tabs, as "Fluid navigation" in [aliveness.md](aliveness.md) describes.
 - **A custom main action at system quality.** A custom floating button, such as a centred add button, is a raised white circle with layered soft shadows and a crisp glyph in the accent colour. Never a flat disc inside a ring.
 - **Provider marks.** "Continue with" sign-in buttons show each provider's official mark. Platform rules require it, and people look for the mark.
-- **A mark for AI.** An entry point to an AI feature carries a recognisable AI mark, such as a sparkle, and looks like a button, not bare text. A mascot never fronts it. The screen it opens follows the AI rule under "Make the plain journey work first" in the main skill.
+- **A mark for AI.** An entry point to an AI feature carries a recognisable AI mark, such as a sparkle, and looks like a button, not bare text. A mascot never fronts it. The screen it opens follows the AI rule under "Make the plain journey work first" in [design-direction.md](design-direction.md).
 
 ## Keep identity while cleaning
 
@@ -170,7 +172,7 @@ Premium came from removing and aligning, not from adding effects.
 ## Things to avoid
 
 - A tinted canvas, warm or cool, under white cards.
-- More than one saturated block on a screen, or a dark slab on every screen. A rare one-hue screen is the exception; see "Color with a job" in [art-direction.md](art-direction.md).
+- More than one saturated block on a screen, or a dark slab on every screen. A rare one-hue screen is the exception; see "Color with a job" in [house-style.md](house-style.md).
 - Tags, pills or chips in a third colour that exists only to decorate.
 - Outlined chips, outlined amount pills, and dashed "add" boxes.
 - A picture or sticker on every row, unless the rows are the product's own items, such as a list of recipes; 3D pictures and line icons side by side in the same row.

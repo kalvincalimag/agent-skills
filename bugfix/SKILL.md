@@ -9,7 +9,7 @@ description: "Use when a user reports behavior that is broken, incorrect, or reg
 
 Turn a reported symptom into a verified repair without losing the exact state that exposed it, and without aiming the fix at the symptom instead of the cause.
 
-Compose with `verify` for claim discipline and evidence, `test-design` for whether the regression test can actually fail, `ui-review` when the symptom or the repair is something a person sees or interacts with, and `ship` when delivery or deployed QA is requested — from the beginning of the task, not bolted on after a local fix. Repository instructions and explicit user direction take precedence.
+Compose with `verify` for claim discipline and evidence, `test-design` for whether the regression test can actually fail, `ui` when the symptom or the repair is something a person sees or interacts with, and `ship` when delivery or deployed QA is requested — from the beginning of the task, not bolted on after a local fix. Repository instructions and explicit user direction take precedence.
 
 ## Boundaries
 

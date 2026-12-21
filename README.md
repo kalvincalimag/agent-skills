@@ -13,12 +13,11 @@ Reusable skills in the open [Agent Skills](https://agentskills.io) format. They 
 | `test-design` | Test design |
 | `bugfix` | Debugging and bug fixes |
 | `verify` | Verification and blast radius |
-| `ui-review` | Before-and-after review of any change a person can see or interact with, in the product's own design system |
 | `ship` | Shipping and pull-request mechanics |
 | `writing-discipline` | Writing quality |
 | `slack-reply` | Slack reply helper |
 | `plain` | Plain-English responses |
-| `go-all-out-design` | Explicit-only product design and polish workflow |
+| `ui` | Everything a person sees or interacts with: small fixes, new features, full design directions and reviews, in the product's own design system |
 | `mascot-design` | Product mascots held to a reference-character quality bar |
 | `brand-kit` | Logo, app icon, launch screen, mascot onboarding, store listing images and sign-in email, made from the mascot |
 | `product-naming` | Product and project names from metaphor territories, with checked availability |

@@ -15,7 +15,7 @@ The user wants three things from the result:
 - **Demoable, when the work has a user-facing result.** The planned demo path runs end to end on real code at the end of every milestone (1.11).
 - **Built to last and to extend.** Low reader load, one owner for each concept, durable choices for stored data and dependencies, and seams instead of speculative features (Part 1, 1.12).
 
-`plan` decides what to build. This decides what it looks like. `verify` decides whether you may call it done. When the change affects what a person sees or how they interact with a UI, run `ui-review` before the first edit and again before you call it done.
+`plan` decides what to build. This decides what it looks like. `verify` decides whether you may call it done. When the change affects what a person sees or how they interact with a UI, run `ui` before the first edit and again before you call it done.
 
 ## Boundaries
 

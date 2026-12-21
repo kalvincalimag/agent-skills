@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI"
+  short_description: "Design, change and review interfaces in each product's own style"
+  default_prompt: "Use $ui to make this interface change in the product's own design system, and compare the full view before and after."
