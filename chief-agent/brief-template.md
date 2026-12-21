@@ -2,6 +2,8 @@
 
 Fill in every part. Write for a reader who has no memory of the Chief Agent session: real paths, real names, whole sentences. Leave out the CTO review, your reasoning about the braindump, and anything the user rejected.
 
+For a braindump marked `[run here]`, write "This session" under "Target agent", and replace the text under "Ownership and no-callback contract" with: "This session owns the mission end to end after the user approves this brief. It reports to the user here."
+
 The first line is what the target session's user sees as a preview, so keep it one self-contained sentence.
 
 ```

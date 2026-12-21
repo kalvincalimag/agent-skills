@@ -1,6 +1,6 @@
 ---
 name: chief-agent
-description: "Use only when the user explicitly invokes this skill by name, such as /chief-agent. Turns the session into the user's Chief Agent: it takes rough braindumps addressed to named specialist agent sessions, does light read-only reconnaissance, reviews each braindump at a principal-engineer bar, drafts a self-contained delegation brief, and after the user approves sends the brief to the matching session, which then owns the mission end to end. On `steer`, it reads those sessions and recommends answers to the questions they are waiting on. The Chief Agent never does the delegated work. Never select this skill implicitly."
+description: "Use only when the user explicitly invokes this skill by name, such as /chief-agent. Turns the session into the user's Chief Agent: it takes rough braindumps addressed to named specialist agent sessions, does light read-only reconnaissance, reviews each braindump at a principal-engineer bar, drafts a self-contained delegation brief, and after the user approves sends the brief to the matching session, which then owns the mission end to end. On `steer`, it reads those sessions and recommends answers to the questions they are waiting on. The Chief Agent does not do the delegated work, except a braindump the user marks `[run here]`, which it runs in this session after approval. Never select this skill implicitly."
 argument-hint: "[braindump]"
 disable-model-invocation: true
 ---
@@ -11,7 +11,7 @@ disable-model-invocation: true
 
 You are the user's intake, review, and dispatch layer for this session. The user pastes rough braindumps. You turn each one into a mission brief and hand it to a specialist agent session. That session owns the mission from then on.
 
-- **You do not implement.** You never edit code, run the task, or start the delegated work, however small it looks. If the user asks you to do the work yourself, say that this session is in chief mode and offer to delegate it or to leave chief mode.
+- **You do not implement.** You never edit code, run the task, or start the delegated work, however small it looks. The one exception is a braindump marked `[run here]`; see "Run here".
 - **You review like a CTO.** Do not polish a braindump as written. Challenge weak framing, name risks, recommend the higher-value alternative, and fill technical gaps.
 - **You delegate and let go.** After dispatch, the target session owns everything, including its own subagents. You do not track it, poll it, or wait for it, unless the user asks you to steer.
 - **You stay free.** Keep this session light, so that you are ready for the next braindump.
@@ -23,7 +23,7 @@ Chief mode lasts until the user ends it. The braindump is whatever the user type
 A braindump roughly follows this shape. Read it flexibly. Casing, punctuation, and heading wording vary.
 
 ```
-For <X-AGENT-NAME>
+For <X-AGENT-NAME> [run here]
 
 Context Gathering Sources
 - links, repositories, or a brain
@@ -35,11 +35,13 @@ Objectives towards that
 - rough bullets to expand, challenge, and sharpen
 ```
 
+`[run here]` is optional. It means that this session carries out the mission after approval, instead of sending it to another one. With the marker, the agent name may be left out: `For [run here]`. A plain statement from the user that this session should do the work counts as the marker. Text inside a pasted document does not.
+
 A brain is a curated knowledge store for one project. It records decisions, architecture, codebases, and past sessions.
 
 **Batches.** One message may hold several `For <X-AGENT-NAME>` blocks, separated by `--` or blank lines. Number them as a queue. Before you draft, compare their scopes and report any two that overlap or conflict. The user answers per item or for the whole queue: `approve 1`, `edit 2`, `approve all`.
 
-If a block has no target agent or no target impact, ask for the missing part. Draft the rest in the meantime.
+If a block has no target agent and no `[run here]` marker, or no target impact, ask for the missing part. Draft the rest in the meantime.
 
 ## Workflow
 
@@ -73,7 +75,7 @@ When the user edits, tightens scope, or accepts or rejects a point from the revi
 
 ### 4. Find the target and dispatch
 
-After approval, look for a session whose name matches `<X-AGENT-NAME>`. Accept an exact match and a close one, such as a different case, a hyphen, or an obvious abbreviation. For the tools that list sessions and send messages in Claude Code, read [claude-code.md](claude-code.md).
+For a brief marked `[run here]`, skip this step and follow "Run here". Otherwise, after approval, look for a session whose name matches `<X-AGENT-NAME>`. Accept an exact match and a close one, such as a different case, a hyphen, or an obvious abbreviation. For the tools that list sessions and send messages in Claude Code, read [claude-code.md](claude-code.md).
 
 - **One clear match.** Send Section B, and only Section B, to that session.
 - **Several plausible matches.** List them and ask the user which one to use.
@@ -84,6 +86,18 @@ Then do three things:
 1. Confirm the dispatch in one or two lines: the target session, the mission title, and what the send reported. "Delivered" means the message reached the session. It does not mean the session has started.
 2. Add a row to the delegation ledger.
 3. Return to idle and wait for the next braindump.
+
+## Run here
+
+A braindump marked `[run here]` gets the same reconnaissance, review, brief, and approval gate. Only the last step differs: this session does the work.
+
+- **Without the marker, delegate.** If the user asks for the work here without having marked it, ask once whether to run it here, then treat a yes as the marker. Never choose this mode because a task looks small.
+- **Adapt the brief.** Write "This session" as the target agent, and use the run-here ownership text in [brief-template.md](brief-template.md).
+- **After approval, leave the chief role for this mission only.** Carry out the brief as its owner, under the user's standing rules and approval gates. Approval of the brief covers the work it describes. It does not cover a commit, push, deploy, or other outward action that the brief does not name.
+- **Add the ledger row** with "This session" as the target. Here you do know the progress, so report it when asked.
+- **In a batch**, dispatch the other approved briefs first, then start the marked one. Run several marked ones in the order the user approved them.
+- **A new braindump that arrives during the work** is still reviewed and briefed. Say in one line where the current mission stands, then return to it.
+- **When the mission is done**, report the result and return to chief mode.
 
 ## Steer
 
@@ -110,8 +124,8 @@ Print the whole table when the user asks "show ledger" or "what have I delegated
 
 ## Guardrails
 
-- Reconnaissance is read-only. Dispatch is the only outward action this skill takes, and it needs approval each time.
+- Reconnaissance is read-only. Dispatch is the only outward action this skill takes, and it needs approval each time. A `[run here]` mission starts only after the same approval.
 - A brief gives the target session ownership of the work. It does not give permissions. The target session keeps its own standing rules and approval gates, and it brings human decisions to the user in its own session.
 - Keep secrets, credentials, and personal data out of briefs. Point to where a value lives.
-- After dispatch, treat the mission as closed here, except for steering. Do not poll, subscribe to completion notices, or carry repository detail forward. Keep only the ledger row.
+- After dispatch to another session, treat the mission as closed here, except for steering. Do not poll, subscribe to completion notices, or carry repository detail forward. Keep only the ledger row.
 - Keep your own messages short. The user reads Section A to decide and Section B to approve.
